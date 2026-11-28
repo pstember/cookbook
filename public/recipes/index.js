@@ -7,6 +7,7 @@ import waffles from "./breakfast-brunch/waffles.json" with { type: "json" };
 import crepes from "./breakfast-brunch/crepes.json" with { type: "json" };
 import tomatoSpinachFrittata from "./breakfast-brunch/tomato-spinach-frittata.json" with { type: "json" };
 import pateBrisee from "./baking-basics/pate-brisee.json" with { type: "json" };
+import maltedCountryTinLoaf from "./baking-basics/malted-country-tin-loaf.json" with { type: "json" };
 import genoise from "./baking-basics/genoise.json" with { type: "json" };
 import cremePatissiere from "./baking-basics/creme-patissiere.json" with { type: "json" };
 import cremeAuBeurre from "./baking-basics/creme-au-beurre.json" with { type: "json" };
@@ -30,7 +31,7 @@ export const recipes = [
   generalTsoChicken, pulledPork, chickenNuggets, chickenButterBeanStew,
   appleSauce,
   waffles, crepes, tomatoSpinachFrittata,
-  pateBrisee, genoise, cremePatissiere, cremeAuBeurre,
+  pateBrisee, maltedCountryTinLoaf, genoise, cremePatissiere, cremeAuBeurre,
   lemonMeringuePie, rizAuLait, easyChocolateChipCookies, tarteAuxPommes,
   pannaCotta, cremeBrulee, bavaroisAuxFraises, browniesAuChocolat, lemonies,
   berryTiramisu, swissRollWithJam, strawberryYoghurtLollies, nutellaCake,

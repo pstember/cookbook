@@ -1,0 +1,653 @@
+{
+  "$schema": "../recipe.schema.json",
+  "schemaVersion": 1,
+  "id": "malted-country-tin-loaf",
+  "category": "Baking basics",
+  "thumbnail": "assets/illustrations/recipes/malted-country-tin-loaf.webp",
+  "image": {
+    "src": "assets/illustrations/recipes/malted-country-tin-loaf.webp",
+    "copy": {
+      "en": {
+        "alt": "A lightly malted tin loaf with sandwich slices and a slice of toast."
+      },
+      "fr": {
+        "alt": "Un pain de mie légèrement malté avec quelques tranches, dont une grillée."
+      }
+    }
+  },
+  "times": [
+    {
+      "icon": "clock",
+      "highlight": "total",
+      "copy": {
+        "en": {
+          "label": "Mixing to slicing",
+          "value": "About 4½–5¾ hours"
+        },
+        "fr": {
+          "label": "Du mélange à la découpe",
+          "value": "Environ 4 h 30 à 5 h 45"
+        }
+      }
+    },
+    {
+      "icon": "oven",
+      "highlight": "cook",
+      "copy": {
+        "en": {
+          "label": "Baking",
+          "value": "30–35 min"
+        },
+        "fr": {
+          "label": "Cuisson",
+          "value": "30 à 35 min"
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "tone": "oat",
+      "ingredients": [
+        {
+          "id": "country-flour",
+          "grams": 275,
+          "copy": {
+            "en": {
+              "name": "Malted country bread flour"
+            },
+            "fr": {
+              "name": "Farine de campagne aux céréales maltées"
+            }
+          }
+        },
+        {
+          "id": "white-flour",
+          "grams": 115,
+          "copy": {
+            "en": {
+              "name": "Strong white bread flour"
+            },
+            "fr": {
+              "name": "Farine blanche de force pour pain"
+            }
+          }
+        },
+        {
+          "id": "water",
+          "gramRange": [
+            245,
+            255
+          ],
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "Lukewarm water",
+              "note": "245–255 ml. Start with 245 ml and keep the rest for kneading."
+            },
+            "fr": {
+              "name": "Eau tiède",
+              "note": "245 à 255 ml. Commencez avec 245 ml et gardez le reste pour le pétrissage."
+            }
+          }
+        },
+        {
+          "id": "butter",
+          "grams": 15,
+          "copy": {
+            "en": {
+              "name": "Softened unsalted butter"
+            },
+            "fr": {
+              "name": "Beurre doux ramolli"
+            }
+          }
+        },
+        {
+          "id": "salt",
+          "grams": 7,
+          "copy": {
+            "en": {
+              "name": "Fine salt"
+            },
+            "fr": {
+              "name": "Sel fin"
+            }
+          }
+        },
+        {
+          "id": "yeast",
+          "grams": 4,
+          "copy": {
+            "en": {
+              "name": "Fast-action dried yeast"
+            },
+            "fr": {
+              "name": "Levure boulangère sèche instantanée"
+            }
+          }
+        }
+      ],
+      "copy": {
+        "en": {
+          "title": "Loaf dough"
+        },
+        "fr": {
+          "title": "Pâte à pain"
+        }
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "mix",
+      "activity": "prep",
+      "tone": "oat",
+      "uses": [
+        "country-flour",
+        "white-flour",
+        "water",
+        "butter",
+        "salt",
+        "yeast"
+      ],
+      "illustration": "assets/illustrations/steps/malted-country-tin-loaf/mix.webp",
+      "copy": {
+        "en": {
+          "title": "Mix the dough",
+          "instructions": [
+            "Stir both flours, the yeast and the salt together in a large bowl.",
+            "Add the softened butter and 245 ml of lukewarm water.",
+            "Mix until all the flour is moist."
+          ],
+          "caption": "The dough looks rough, with no dry patches of flour."
+        },
+        "fr": {
+          "title": "Mélanger la pâte",
+          "instructions": [
+            "Mélangez les deux farines, la levure et le sel dans un saladier.",
+            "Ajoutez le beurre ramolli et 245 ml d’eau tiède.",
+            "Mélangez jusqu’à ce que toute la farine soit humectée."
+          ],
+          "caption": "La pâte est encore grossière, sans trace de farine sèche."
+        }
+      }
+    },
+    {
+      "id": "rest",
+      "activity": "wait",
+      "tone": "oat",
+      "uses": [
+        "country-flour",
+        "white-flour",
+        "water",
+        "butter",
+        "salt",
+        "yeast"
+      ],
+      "illustration": "assets/illustrations/steps/malted-country-tin-loaf/rest.webp",
+      "copy": {
+        "en": {
+          "title": "Rest the dough",
+          "instructions": [
+            "Cover the bowl.",
+            "Leave the dough for 10 minutes before kneading."
+          ],
+          "caption": "A cloth covers the bowl while the wheat flakes soften.",
+          "wait": "10 minutes"
+        },
+        "fr": {
+          "title": "Laisser reposer la pâte",
+          "instructions": [
+            "Couvrez le saladier.",
+            "Laissez reposer la pâte 10 minutes avant de la pétrir."
+          ],
+          "caption": "Un linge couvre le saladier pendant que les flocons de blé ramollissent.",
+          "wait": "10 minutes"
+        }
+      },
+      "duration": [
+        10,
+        10
+      ],
+      "timers": [
+        {
+          "minutes": 10,
+          "afterInstruction": 2,
+          "copy": {
+            "en": {
+              "label": "Start kneading"
+            },
+            "fr": {
+              "label": "Commencer le pétrissage"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "knead",
+      "activity": "prep",
+      "tone": "oat",
+      "uses": [
+        "country-flour",
+        "white-flour",
+        "water",
+        "butter",
+        "salt",
+        "yeast"
+      ],
+      "illustration": "assets/illustrations/steps/malted-country-tin-loaf/knead.webp",
+      "copy": {
+        "en": {
+          "title": "Knead until elastic",
+          "instructions": [
+            "Check the dough after its rest. It should feel soft and slightly tacky.",
+            "Work in the reserved water only if the dough feels stiff, 5 ml at a time (up to 10 ml in all)."
+          ],
+          "caption": "The dough stretches under the heel of the hand.",
+          "timing": "8–10 min by hand or 6–8 min with a mixer"
+        },
+        "fr": {
+          "title": "Pétrir jusqu’à ce que la pâte soit élastique",
+          "instructions": [
+            "Vérifiez la consistance après le repos. La pâte doit être souple et légèrement collante.",
+            "Incorporez l’eau réservée seulement si la pâte est ferme, par ajouts de 5 ml (10 ml au maximum)."
+          ],
+          "caption": "La pâte s’étire sous la paume de la main.",
+          "timing": "8 à 10 min à la main ou 6 à 8 min au robot"
+        }
+      },
+      "duration": [
+        6,
+        10
+      ],
+      "options": [
+        {
+          "copy": {
+            "en": {
+              "title": "By hand",
+              "instructions": [
+                "Knead on a clean worktop for 8–10 minutes, until the dough stretches easily."
+              ]
+            },
+            "fr": {
+              "title": "À la main",
+              "instructions": [
+                "Pétrissez sur un plan de travail propre pendant 8 à 10 minutes, jusqu’à ce que la pâte s’étire facilement."
+              ]
+            }
+          },
+          "timers": [
+            {
+              "minutes": 8,
+              "afterInstruction": 1,
+              "copy": {
+                "en": {
+                  "label": "Check the dough by hand"
+                },
+                "fr": {
+                  "label": "Vérifier la pâte pétrie à la main"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "copy": {
+            "en": {
+              "title": "With a stand mixer",
+              "instructions": [
+                "Knead with the dough hook on low for 6–8 minutes, until the dough stretches easily."
+              ]
+            },
+            "fr": {
+              "title": "Au robot",
+              "instructions": [
+                "Pétrissez au crochet à vitesse lente pendant 6 à 8 minutes, jusqu’à ce que la pâte s’étire facilement."
+              ]
+            }
+          },
+          "timers": [
+            {
+              "minutes": 6,
+              "afterInstruction": 1,
+              "copy": {
+                "en": {
+                  "label": "Check the dough in the mixer"
+                },
+                "fr": {
+                  "label": "Vérifier la pâte dans le robot"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-rise",
+      "activity": "wait",
+      "tone": "oat",
+      "uses": [
+        "country-flour",
+        "white-flour",
+        "water",
+        "butter",
+        "salt",
+        "yeast"
+      ],
+      "illustration": "assets/illustrations/steps/malted-country-tin-loaf/first-rise.webp",
+      "copy": {
+        "en": {
+          "title": "Let the dough double",
+          "instructions": [
+            "Set the dough in the bowl.",
+            "Cover the bowl.",
+            "Leave for 60–90 minutes, until roughly doubled in size. Allow longer in a cool kitchen."
+          ],
+          "caption": "The dough forms a plump dome in the bowl.",
+          "wait": "Until doubled"
+        },
+        "fr": {
+          "title": "Laisser doubler de volume",
+          "instructions": [
+            "Déposez la pâte dans le saladier.",
+            "Couvrez le saladier.",
+            "Laissez lever 60 à 90 minutes, jusqu’à ce que la pâte ait à peu près doublé de volume. Comptez plus de temps si la pièce est fraîche."
+          ],
+          "caption": "La pâte gonflée forme un dôme dans le saladier.",
+          "wait": "Jusqu’au double du volume"
+        }
+      },
+      "duration": [
+        60,
+        90
+      ],
+      "timers": [
+        {
+          "minutes": 60,
+          "afterInstruction": 3,
+          "copy": {
+            "en": {
+              "label": "Check the first rise"
+            },
+            "fr": {
+              "label": "Vérifier la première levée"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "shape",
+      "activity": "prep",
+      "tone": "oat",
+      "uses": [
+        "country-flour",
+        "white-flour",
+        "water",
+        "butter",
+        "salt",
+        "yeast"
+      ],
+      "illustration": "assets/illustrations/steps/malted-country-tin-loaf/shape.webp",
+      "copy": {
+        "en": {
+          "title": "Shape the loaf",
+          "instructions": [
+            "Line a 2 lb loaf tin (about 21 × 11 cm) with baking parchment.",
+            "Ease the dough out onto the worktop.",
+            "Gently press it into a rectangle with the edge nearest you as long as the tin.",
+            "Roll it up snugly from that edge.",
+            "Pinch the seam closed.",
+            "Place the roll seam-side down in the tin."
+          ],
+          "caption": "Roll the flattened dough into a snug log."
+        },
+        "fr": {
+          "title": "Façonner le pain",
+          "instructions": [
+            "Chemisez un moule à cake d’environ 21 × 11 cm de papier cuisson.",
+            "Déposez délicatement la pâte sur le plan de travail.",
+            "Aplatissez-la doucement en un rectangle dont le bord devant vous mesure la longueur du moule.",
+            "Roulez la pâte à partir de ce bord en serrant légèrement.",
+            "Pincez la pâte le long de la soudure.",
+            "Déposez le pâton dans le moule, soudure en dessous."
+          ],
+          "caption": "Roulez la pâte sur elle-même en serrant légèrement."
+        }
+      }
+    },
+    {
+      "id": "prove",
+      "activity": "wait",
+      "tone": "oat",
+      "uses": [
+        "country-flour",
+        "white-flour",
+        "water",
+        "butter",
+        "salt",
+        "yeast"
+      ],
+      "illustration": "assets/illustrations/steps/malted-country-tin-loaf/prove.webp",
+      "copy": {
+        "en": {
+          "title": "Prove in the tin",
+          "instructions": [
+            "Cover the tin loosely.",
+            "Leave for 35–60 minutes, until the centre of the dough reaches roughly the rim.",
+            "Preheat the fan oven to 190 °C during this rise, with a shelf in the middle."
+          ],
+          "caption": "The centre of the pale dough is level with the tin rim.",
+          "wait": "Until level with the rim"
+        },
+        "fr": {
+          "title": "Laisser lever dans le moule",
+          "instructions": [
+            "Couvrez le moule sans serrer.",
+            "Laissez lever 35 à 60 minutes, jusqu’à ce que le centre de la pâte arrive à peu près au ras du moule.",
+            "Préchauffez le four à 190 °C en chaleur tournante pendant cette levée, avec une grille à mi-hauteur."
+          ],
+          "caption": "Le centre de la pâte crue arrive au ras du moule.",
+          "wait": "Jusqu’au bord du moule"
+        }
+      },
+      "duration": [
+        35,
+        60
+      ],
+      "timers": [
+        {
+          "minutes": 35,
+          "afterInstruction": 2,
+          "copy": {
+            "en": {
+              "label": "Check the height in the tin"
+            },
+            "fr": {
+              "label": "Vérifier la hauteur de la pâte"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bake",
+      "activity": "cooking",
+      "tone": "oat",
+      "uses": [
+        "country-flour",
+        "white-flour",
+        "water",
+        "butter",
+        "salt",
+        "yeast"
+      ],
+      "illustration": "assets/illustrations/steps/malted-country-tin-loaf/bake.webp",
+      "copy": {
+        "en": {
+          "title": "Bake until golden",
+          "instructions": [
+            "Uncover the tin.",
+            "Bake on the middle shelf at 190 °C fan for 30–35 minutes, until the crust is golden brown.",
+            "Check the centre if using a probe thermometer. Aim for 93–96 °C."
+          ],
+          "caption": "The loaf has a golden, gently domed crust.",
+          "heat": "190 °C fan"
+        },
+        "fr": {
+          "title": "Cuire jusqu’à coloration",
+          "instructions": [
+            "Retirez le linge.",
+            "Faites cuire à mi-hauteur à 190 °C en chaleur tournante pendant 30 à 35 minutes, jusqu’à ce que la croûte soit bien dorée.",
+            "Vérifiez la température à cœur si vous utilisez une sonde. Visez 93 à 96 °C."
+          ],
+          "caption": "Le pain présente une croûte dorée et légèrement bombée.",
+          "heat": "190 °C, chaleur tournante"
+        }
+      },
+      "duration": [
+        30,
+        35
+      ],
+      "timers": [
+        {
+          "minutes": 30,
+          "afterInstruction": 2,
+          "copy": {
+            "en": {
+              "label": "Check the crust"
+            },
+            "fr": {
+              "label": "Vérifier la cuisson"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cool",
+      "activity": "wait",
+      "tone": "oat",
+      "uses": [
+        "country-flour",
+        "white-flour",
+        "water",
+        "butter",
+        "salt",
+        "yeast"
+      ],
+      "illustration": "assets/illustrations/steps/malted-country-tin-loaf/cool.webp",
+      "copy": {
+        "en": {
+          "title": "Cool before slicing",
+          "instructions": [
+            "Turn the loaf out onto a wire rack straight away.",
+            "Peel off the parchment.",
+            "Leave for about 2 hours, until cool all the way through.",
+            "Cut into slices about 12 mm thick for toast."
+          ],
+          "caption": "The whole loaf cools out of its tin on a wire rack.",
+          "timing": "About 2 hours",
+          "wait": "Until cool throughout"
+        },
+        "fr": {
+          "title": "Laisser refroidir avant de trancher",
+          "instructions": [
+            "Démoulez immédiatement le pain sur une grille.",
+            "Retirez le papier cuisson.",
+            "Laissez refroidir environ 2 heures, jusqu’à ce que le centre soit froid.",
+            "Coupez des tranches d’environ 12 mm pour les faire griller."
+          ],
+          "caption": "Le pain démoulé refroidit entier sur une grille.",
+          "timing": "Environ 2 heures",
+          "wait": "Jusqu’à refroidissement complet"
+        }
+      },
+      "duration": [
+        120,
+        120
+      ],
+      "timers": [
+        {
+          "minutes": 120,
+          "afterInstruction": 3,
+          "copy": {
+            "en": {
+              "label": "Check before slicing"
+            },
+            "fr": {
+              "label": "Vérifier avant de trancher"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "copy": {
+        "en": {
+          "text": "The country flour used here contains malted wheat flakes, malted wheat and barley flours, and rye. The flakes give the pale crumb a little bite when toasted."
+        },
+        "fr": {
+          "text": "La farine de campagne utilisée ici contient des flocons de blé malté, des farines de blé et d’orge maltés et de la farine de seigle. Les flocons donnent un peu de croquant aux tranches grillées."
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "With 390 g of flour, 250 ml of water gives about 64% hydration. At 245 ml the dough is firmer and the crumb a little tighter. At 255 ml it feels stickier and can give a slightly more open crumb."
+        },
+        "fr": {
+          "text": "Pour 390 g de farine, 250 ml d’eau donnent environ 64 % d’hydratation. Avec 245 ml, la pâte est plus ferme et la mie un peu plus serrée. Avec 255 ml, la pâte est plus collante et la mie peut être un peu plus alvéolée."
+        }
+      }
+    }
+  ],
+  "source": {
+    "copy": {
+      "en": {
+        "label": "The Little Cookbook · original recipe"
+      },
+      "fr": {
+        "label": "Le petit livre de cuisine · recette originale"
+      }
+    }
+  },
+  "copy": {
+    "en": {
+      "title": "Malted country tin loaf",
+      "description": "A mild sandwich loaf with a soft crumb and little flecks of malted wheat. Cut a thick slice for toast.",
+      "yield": "1 loaf, about 600 g baked",
+      "allergens": [
+        "Wheat, barley and rye (gluten)",
+        "Milk (butter)"
+      ],
+      "setup": [
+        "Use a 2 lb loaf tin, about 21 × 11 cm, baking parchment and a wire rack."
+      ],
+      "storage": {
+        "freezer": "Freeze cooled slices in a sealed freezer bag. Toast straight from frozen."
+      }
+    },
+    "fr": {
+      "title": "Pain de mie de campagne au malt",
+      "description": "Un pain doux à la mie souple, parsemée de flocons de blé malté. Coupez-le en tranches épaisses pour les tartines grillées.",
+      "yield": "1 pain d’environ 600 g après cuisson",
+      "allergens": [
+        "Blé, orge et seigle (gluten)",
+        "Lait (beurre)"
+      ],
+      "setup": [
+        "Prévoyez un moule à cake d’environ 21 × 11 cm, du papier cuisson et une grille de refroidissement."
+      ],
+      "storage": {
+        "freezer": "Congelez les tranches refroidies dans un sac de congélation fermé. Passez-les directement au grille-pain."
+      }
+    }
+  }
+}
