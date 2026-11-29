@@ -22,11 +22,11 @@
       "copy": {
         "en": {
           "label": "Mixing to slicing",
-          "value": "About 4½–5¾ hours"
+          "value": "About 4½–6 hours"
         },
         "fr": {
           "label": "Du mélange à la découpe",
-          "value": "Environ 4 h 30 à 5 h 45"
+          "value": "Environ 4 h 30 à 6 h"
         }
       }
     },
@@ -36,11 +36,11 @@
       "copy": {
         "en": {
           "label": "Baking",
-          "value": "30–35 min"
+          "value": "30–35 min in a tin or about 35–40 min in a Dutch oven"
         },
         "fr": {
           "label": "Cuisson",
-          "value": "30 à 35 min"
+          "value": "30 à 35 min au moule ou environ 35 à 40 min en cocotte"
         }
       }
     }
@@ -404,7 +404,7 @@
       "illustration": "assets/illustrations/steps/malted-country-tin-loaf/first-rise.webp",
       "copy": {
         "en": {
-          "title": "Let the dough double",
+          "title": "First rise in the bowl",
           "instructions": [
             "Leave the dough in the mixer bowl, or return it to the mixing bowl if you kneaded by hand.",
             "Cover the bowl.",
@@ -414,7 +414,7 @@
           "wait": "Until doubled"
         },
         "fr": {
-          "title": "Laisser doubler de volume",
+          "title": "Première levée dans le bol",
           "instructions": [
             "Laissez la pâte dans la cuve du robot, ou remettez-la dans le saladier si vous l’avez pétrie à la main.",
             "Couvrez le saladier.",
@@ -460,28 +460,68 @@
         "en": {
           "title": "Shape the loaf",
           "instructions": [
-            "Line a 2 lb loaf tin (about 21 × 11 cm) with baking parchment.",
             "Ease the dough out onto the worktop.",
-            "Gently press it into a rectangle with the edge nearest you as long as the tin.",
-            "Roll it up snugly from that edge.",
-            "Pinch the seam closed.",
-            "Place the roll seam-side down in the tin."
+            "Choose the tin or Dutch oven method below."
           ],
-          "caption": "Roll the flattened dough into a snug log."
+          "caption": "Shape a short log for the tin or a round for the Dutch oven."
         },
         "fr": {
           "title": "Façonner le pain",
           "instructions": [
-            "Chemisez un moule à cake d’environ 21 × 11 cm de papier cuisson.",
             "Déposez délicatement la pâte sur le plan de travail.",
-            "Aplatissez-la doucement en un rectangle dont le bord devant vous mesure la longueur du moule.",
-            "Roulez la pâte à partir de ce bord en serrant légèrement.",
-            "Pincez la pâte le long de la soudure.",
-            "Déposez le pâton dans le moule, soudure en dessous."
+            "Choisissez la méthode au moule ou en cocotte ci-dessous."
           ],
-          "caption": "Roulez la pâte sur elle-même en serrant légèrement."
+          "caption": "Façonnez un pâton allongé pour le moule ou une boule pour la cocotte."
         }
-      }
+      },
+      "options": [
+        {
+          "copy": {
+            "en": {
+              "title": "Loaf tin",
+              "instructions": [
+                "Line a 2 lb loaf tin (about 21 × 11 cm) with baking parchment.",
+                "Gently press the dough into a thick rectangle as wide as the tin is long. This releases the largest air pockets and gives more even slices.",
+                "Roll the dough up snugly into a short log.",
+                "Pinch the seam closed.",
+                "Set the log seam-side down in the tin."
+              ]
+            },
+            "fr": {
+              "title": "Au moule",
+              "instructions": [
+                "Chemisez un moule à cake d’environ 21 × 11 cm de papier cuisson.",
+                "Aplatissez doucement la pâte en un rectangle épais dont la largeur correspond à la longueur du moule. Ce dégazage chasse les plus grosses bulles et donne des tranches plus régulières.",
+                "Roulez la pâte en un pâton court et serré.",
+                "Pincez la soudure.",
+                "Posez le pâton dans le moule, soudure en dessous."
+              ]
+            }
+          }
+        },
+        {
+          "copy": {
+            "en": {
+              "title": "Dutch oven",
+              "instructions": [
+                "Fold the edges gently towards the middle to form a round.",
+                "Turn the round seam-side down.",
+                "Cup your hands around it and draw it towards you in short strokes, turning it a little each time. Stop when the surface feels taut. Keep the dough puffy.",
+                "Set the round seam-side down on baking parchment rated for 210 °C."
+              ]
+            },
+            "fr": {
+              "title": "En cocotte",
+              "instructions": [
+                "Repliez délicatement les bords vers le centre pour former une boule.",
+                "Retournez la boule, soudure en dessous.",
+                "Ramenez la boule vers vous par petits mouvements en la faisant pivoter légèrement à chaque fois. Arrêtez quand la surface est tendue et la pâte encore gonflée.",
+                "Posez la boule, soudure en dessous, sur du papier cuisson adapté à 210 °C."
+              ]
+            }
+          }
+        }
+      ]
     },
     {
       "id": "prove",
@@ -498,42 +538,92 @@
       "illustration": "assets/illustrations/steps/malted-country-tin-loaf/prove.webp",
       "copy": {
         "en": {
-          "title": "Prove in the tin",
+          "title": "Second rise (final prove)",
           "instructions": [
-            "Cover the tin loosely.",
-            "Leave for 35–60 minutes, until the centre of the dough reaches roughly the rim.",
-            "Preheat the fan oven to 190 °C during this rise, with a shelf in the middle."
+            "Cover the shaped dough loosely."
           ],
-          "caption": "The centre of the pale dough is level with the tin rim.",
-          "wait": "Until level with the rim"
+          "caption": "The shaped dough rises in the tin or on parchment before baking.",
+          "wait": "Until puffy"
         },
         "fr": {
-          "title": "Laisser lever dans le moule",
+          "title": "Deuxième levée (apprêt)",
           "instructions": [
-            "Couvrez le moule sans serrer.",
-            "Laissez lever 35 à 60 minutes, jusqu’à ce que le centre de la pâte arrive à peu près au ras du moule.",
-            "Préchauffez le four à 190 °C en chaleur tournante pendant cette levée, avec une grille à mi-hauteur."
+            "Couvrez le pâton sans serrer."
           ],
-          "caption": "Le centre de la pâte crue arrive au ras du moule.",
-          "wait": "Jusqu’au bord du moule"
+          "caption": "Le pâton lève dans le moule ou sur le papier cuisson avant d’être enfourné.",
+          "wait": "Jusqu’à ce que la pâte soit gonflée"
         }
       },
       "duration": [
         35,
         60
       ],
-      "timers": [
+      "options": [
         {
-          "minutes": 35,
-          "afterInstruction": 2,
           "copy": {
             "en": {
-              "label": "Check the height in the tin"
+              "title": "Loaf tin",
+              "instructions": [
+                "Leave for 35–60 minutes, until the centre of the dough reaches roughly the tin rim.",
+                "Preheat the fan oven to 190 °C during this rise."
+              ]
             },
             "fr": {
-              "label": "Vérifier la hauteur de la pâte"
+              "title": "Au moule",
+              "instructions": [
+                "Laissez lever 35 à 60 minutes, jusqu’à ce que le centre du pâton arrive à peu près au ras du moule.",
+                "Préchauffez le four à 190 °C en chaleur tournante pendant cette levée."
+              ]
             }
-          }
+          },
+          "timers": [
+            {
+              "minutes": 35,
+              "afterInstruction": 1,
+              "copy": {
+                "en": {
+                  "label": "Check the height in the tin"
+                },
+                "fr": {
+                  "label": "Vérifier la hauteur dans le moule"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "copy": {
+            "en": {
+              "title": "Dutch oven",
+              "instructions": [
+                "Leave for about 35–60 minutes, until puffy. A light press with a floured finger should leave a dent that springs back slowly.",
+                "Preheat the fan oven to 210 °C during this rise.",
+                "Preheat the Dutch oven and its lid on the middle shelf only if the maker allows empty preheating. Otherwise, leave the pot at room temperature."
+              ]
+            },
+            "fr": {
+              "title": "En cocotte",
+              "instructions": [
+                "Laissez lever environ 35 à 60 minutes, jusqu’à ce que le pâton soit gonflé. Une légère pression du doigt fariné doit laisser une empreinte qui remonte lentement.",
+                "Préchauffez le four à 210 °C en chaleur tournante pendant cette levée.",
+                "Préchauffez la cocotte et son couvercle à mi-hauteur uniquement si le fabricant autorise le préchauffage à vide. Sinon, gardez la cocotte à température ambiante."
+              ]
+            }
+          },
+          "timers": [
+            {
+              "minutes": 35,
+              "afterInstruction": 1,
+              "copy": {
+                "en": {
+                  "label": "Check the dough round"
+                },
+                "fr": {
+                  "label": "Vérifier la levée de la boule"
+                }
+              }
+            }
+          ]
         }
       ]
     },
@@ -552,8 +642,9 @@
       "illustration": "assets/illustrations/steps/malted-country-tin-loaf/bake.webp",
       "copy": {
         "en": {
-          "title": "Bake until golden",
+          "title": "Bake in the tin",
           "instructions": [
+            "Follow this step for the tin loaf, then go straight to cooling.",
             "Uncover the tin.",
             "Bake on the middle shelf at 190 °C fan for 30–35 minutes, until the crust is golden brown.",
             "Check the centre if using a probe thermometer. Aim for 93–96 °C."
@@ -562,8 +653,9 @@
           "heat": "190 °C fan"
         },
         "fr": {
-          "title": "Cuire jusqu’à coloration",
+          "title": "Cuire le pain au moule",
           "instructions": [
+            "Suivez cette étape pour le pain au moule, puis passez directement au refroidissement.",
             "Retirez le linge.",
             "Faites cuire à mi-hauteur à 190 °C en chaleur tournante pendant 30 à 35 minutes, jusqu’à ce que la croûte soit bien dorée.",
             "Vérifiez la température à cœur si vous utilisez une sonde. Visez 93 à 96 °C."
@@ -579,7 +671,7 @@
       "timers": [
         {
           "minutes": 30,
-          "afterInstruction": 2,
+          "afterInstruction": 3,
           "copy": {
             "en": {
               "label": "Check the crust"
@@ -589,7 +681,124 @@
             }
           }
         }
-      ]
+      ],
+      "optional": true
+    },
+    {
+      "id": "dutch-covered",
+      "activity": "cooking",
+      "tone": "oat",
+      "uses": [
+        "country-flour",
+        "white-flour",
+        "water",
+        "butter",
+        "salt",
+        "yeast"
+      ],
+      "illustration": "assets/illustrations/steps/malted-country-tin-loaf/dutch-covered.webp",
+      "duration": [
+        20,
+        20
+      ],
+      "optional": true,
+      "timers": [
+        {
+          "minutes": 20,
+          "afterInstruction": 5,
+          "copy": {
+            "en": {
+              "label": "Check the covered loaf"
+            },
+            "fr": {
+              "label": "Vérifier le pain à couvert"
+            }
+          }
+        }
+      ],
+      "copy": {
+        "en": {
+          "title": "Bake covered in the Dutch oven",
+          "instructions": [
+            "Follow this step for the Dutch oven loaf.",
+            "Make one shallow slash across the top of the round with a sharp knife or bread lame.",
+            "Lower the dough into the pot by the parchment, using oven gloves if the pot is hot.",
+            "Put the lid on to trap the steam from the dough. The dough supplies all the steam needed.",
+            "Bake on the middle shelf for 20 minutes with the lid on. If you started with a room-temperature pot, allow it a little longer covered if the loaf has yet to expand and set."
+          ],
+          "caption": "The lid traps steam as the round starts to rise in the oven.",
+          "heat": "210 °C fan"
+        },
+        "fr": {
+          "title": "Cuire en cocotte à couvert",
+          "instructions": [
+            "Suivez cette étape pour le pain en cocotte.",
+            "Faites une entaille peu profonde sur le dessus de la boule avec un couteau bien aiguisé ou une lame de boulanger.",
+            "Descendez le pâton dans la cocotte en tenant le papier cuisson. Portez des gants de four si la cocotte est chaude.",
+            "Mettez le couvercle pour retenir la vapeur dégagée par la pâte. La pâte fournit toute la vapeur nécessaire.",
+            "Enfournez à mi-hauteur pour 20 minutes à couvert. Si la cocotte était à température ambiante au départ, prolongez un peu la cuisson à couvert si le pain n’a pas encore gonflé et pris."
+          ],
+          "caption": "Le couvercle retient la vapeur pendant que la boule gonfle dans le four.",
+          "heat": "210 °C, chaleur tournante"
+        }
+      }
+    },
+    {
+      "id": "dutch-uncovered",
+      "activity": "cooking",
+      "tone": "oat",
+      "uses": [
+        "country-flour",
+        "white-flour",
+        "water",
+        "butter",
+        "salt",
+        "yeast"
+      ],
+      "illustration": "assets/illustrations/steps/malted-country-tin-loaf/dutch-uncovered.webp",
+      "duration": [
+        15,
+        20
+      ],
+      "optional": true,
+      "timers": [
+        {
+          "minutes": 15,
+          "afterInstruction": 3,
+          "copy": {
+            "en": {
+              "label": "Check the crust"
+            },
+            "fr": {
+              "label": "Vérifier la croûte"
+            }
+          }
+        }
+      ],
+      "copy": {
+        "en": {
+          "title": "Finish uncovered in the Dutch oven",
+          "instructions": [
+            "Lift the hot lid away from your face with oven gloves to let the steam escape.",
+            "Lower the fan oven to 190 °C.",
+            "Bake uncovered for another 15–20 minutes, until the crust is well browned.",
+            "Check the centre if using a probe thermometer. Aim for 93–96 °C."
+          ],
+          "caption": "The scored round browns in the uncovered pot.",
+          "heat": "190 °C fan"
+        },
+        "fr": {
+          "title": "Terminer la cuisson en cocotte sans couvercle",
+          "instructions": [
+            "Soulevez le couvercle chaud avec des gants de four, en l’éloignant de votre visage pour laisser la vapeur s’échapper.",
+            "Baissez le four à 190 °C en chaleur tournante.",
+            "Poursuivez la cuisson sans couvercle pendant 15 à 20 minutes, jusqu’à ce que la croûte soit bien dorée.",
+            "Vérifiez la température à cœur si vous utilisez une sonde. Visez 93 à 96 °C."
+          ],
+          "caption": "La boule entaillée dore dans la cocotte sans couvercle.",
+          "heat": "190 °C, chaleur tournante"
+        }
+      }
     },
     {
       "id": "cool",
@@ -608,7 +817,7 @@
         "en": {
           "title": "Cool before slicing",
           "instructions": [
-            "Turn the loaf out onto a wire rack straight away.",
+            "Transfer the baked loaf from the tin or pot to a wire rack straight away.",
             "Peel off the parchment.",
             "Leave for about 2 hours, until cool all the way through.",
             "Cut into slices about 12 mm thick for toast."
@@ -620,7 +829,7 @@
         "fr": {
           "title": "Laisser refroidir avant de trancher",
           "instructions": [
-            "Démoulez immédiatement le pain sur une grille.",
+            "Sortez aussitôt le pain du moule ou de la cocotte et posez-le sur une grille.",
             "Retirez le papier cuisson.",
             "Laissez refroidir environ 2 heures, jusqu’à ce que le centre soit froid.",
             "Coupez des tranches d’environ 12 mm pour les faire griller."
@@ -680,6 +889,24 @@
           "text": "Pour une autre teneur en sel, multipliez par 0,15 la quantité de sel indiquée pour 100 g de beurre. Retranchez le résultat de 7 g pour obtenir la quantité de sel fin à ajouter. Par exemple, 15 g de beurre à 2 % de sel apportent 0,3 g de sel."
         }
       }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "Dutch oven timings are a starting point for this dough. Use the colour of the crust and, if available, the temperature in the middle to judge the finish. For the covered-to-uncovered method, see",
+          "source": {
+            "label": "King Arthur Baking’s guide to steam",
+            "url": "https://www.kingarthurbaking.com/blog/2024/04/26/baking-bread-with-steam-at-home"
+          }
+        },
+        "fr": {
+          "text": "Les temps de cuisson en cocotte sont indicatifs. Fiez-vous à la couleur de la croûte et, si possible, à la température à cœur. Pour la cuisson à couvert puis à découvert, consultez",
+          "source": {
+            "label": "le guide de King Arthur Baking sur la vapeur (en anglais)",
+            "url": "https://www.kingarthurbaking.com/blog/2024/04/26/baking-bread-with-steam-at-home"
+          }
+        }
+      }
     }
   ],
   "source": {
@@ -694,15 +921,15 @@
   },
   "copy": {
     "en": {
-      "title": "Malted country tin loaf",
-      "description": "A mild sandwich loaf with a soft crumb and little flecks of malted wheat. Cut a thick slice for toast.",
+      "title": "Malted country loaf",
+      "description": "A mild malted loaf with a soft crumb. Bake it in a tin for even sandwich slices or in a Dutch oven for a crustier round.",
       "yield": "1 loaf, about 600 g baked",
       "allergens": [
         "Wheat, barley and rye (gluten)",
         "Milk (butter)"
       ],
       "setup": [
-        "Use a 2 lb loaf tin, about 21 × 11 cm, baking parchment and a wire rack.",
+        "Use a 2 lb loaf tin (about 21 × 11 cm) or an oven-safe Dutch oven with its lid. Have baking parchment and a wire rack ready.",
         "For the mixer method, fit the dough hook and use the mixer bowl for the 10-minute rest and first rise."
       ],
       "storage": {
@@ -710,15 +937,15 @@
       }
     },
     "fr": {
-      "title": "Pain de mie de campagne au malt",
-      "description": "Un pain doux à la mie souple, parsemée de flocons de blé malté. Coupez-le en tranches épaisses pour les tartines grillées.",
+      "title": "Pain de campagne au malt",
+      "description": "Un pain doucement malté à la mie souple. Faites-le cuire au moule pour des tranches régulières ou en cocotte pour une boule à la croûte plus croustillante.",
       "yield": "1 pain d’environ 600 g après cuisson",
       "allergens": [
         "Blé, orge et seigle (gluten)",
         "Lait (beurre)"
       ],
       "setup": [
-        "Prévoyez un moule à cake d’environ 21 × 11 cm, du papier cuisson et une grille de refroidissement.",
+        "Prévoyez un moule à cake d’environ 21 × 11 cm ou une cocotte et son couvercle adaptés au four, ainsi que du papier cuisson et une grille.",
         "Pour la méthode au robot, installez le crochet pétrisseur et utilisez la cuve pour le repos de 10 minutes et la première levée."
       ],
       "storage": {
