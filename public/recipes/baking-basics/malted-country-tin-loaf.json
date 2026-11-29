@@ -96,24 +96,30 @@
           "grams": 15,
           "copy": {
             "en": {
-              "name": "Softened unsalted butter"
+              "name": "Softened butter, salted or unsalted"
             },
             "fr": {
-              "name": "Beurre doux ramolli"
+              "name": "Beurre ramolli, doux, demi-sel ou salé"
             }
           }
         },
         {
           "id": "salt",
-          "grams": 7,
           "copy": {
             "en": {
-              "name": "Fine salt"
+              "name": "Fine salt",
+              "note": "With unsalted butter, use 7 g. With salted butter, use 6.8 g if the label gives 1.5 g salt per 100 g, or 6.7 g if it gives 2 g."
             },
             "fr": {
-              "name": "Sel fin"
+              "name": "Sel fin",
+              "note": "Avec du beurre doux, comptez 7 g. Avec du beurre demi-sel, comptez 6,8 g si l’étiquette indique 1,5 g de sel pour 100 g, ou 6,7 g si elle en indique 2 g."
             }
-          }
+          },
+          "gramRange": [
+            6.7,
+            7
+          ],
+          "weightEstimate": true
         },
         {
           "id": "yeast",
@@ -156,6 +162,7 @@
         "en": {
           "title": "Mix the dough",
           "instructions": [
+            "Weigh out the fine salt for your butter using the ingredient list. If your scales only show whole grams, the amounts in the ingredient list all round to 7 g.",
             "Stir both flours, the yeast and the salt together in a large bowl.",
             "Add the softened butter and 245 ml of lukewarm water.",
             "Mix until all the flour is moist."
@@ -165,6 +172,7 @@
         "fr": {
           "title": "Mélanger la pâte",
           "instructions": [
+            "Pesez le sel fin selon le beurre choisi, en suivant la liste des ingrédients. Si votre balance pèse au gramme près, les quantités de sel indiquées dans la liste s’arrondissent toutes à 7 g.",
             "Mélangez les deux farines, la levure et le sel dans un saladier.",
             "Ajoutez le beurre ramolli et 245 ml d’eau tiède.",
             "Mélangez jusqu’à ce que toute la farine soit humectée."
@@ -604,6 +612,16 @@
         },
         "fr": {
           "text": "Pour 390 g de farine, 250 ml d’eau donnent environ 64 % d’hydratation. Avec 245 ml, la pâte est plus ferme et la mie un peu plus serrée. Avec 255 ml, la pâte est plus collante et la mie peut être un peu plus alvéolée."
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "For a different salt content, multiply the salt figure per 100 g on the butter label by 0.15. Subtract that amount from 7 g to get the fine salt to add. For example, 15 g of butter at 2% salt contributes 0.3 g."
+        },
+        "fr": {
+          "text": "Pour une autre teneur en sel, multipliez par 0,15 la quantité de sel indiquée pour 100 g de beurre. Retranchez le résultat de 7 g pour obtenir la quantité de sel fin à ajouter. Par exemple, 15 g de beurre à 2 % de sel apportent 0,3 g de sel."
         }
       }
     }
