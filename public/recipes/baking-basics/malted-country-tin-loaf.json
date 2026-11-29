@@ -163,23 +163,55 @@
           "title": "Mix the dough",
           "instructions": [
             "Weigh out the fine salt for your butter using the ingredient list. If your scales only show whole grams, the amounts in the ingredient list all round to 7 g.",
-            "Stir both flours, the yeast and the salt together in a large bowl.",
-            "Add the softened butter and 245 ml of lukewarm water.",
-            "Mix until all the flour is moist."
+            "Put both flours, the yeast and the measured salt in the mixer bowl or a large mixing bowl.",
+            "Add the softened butter and 245 ml of lukewarm water."
           ],
-          "caption": "The dough looks rough, with no dry patches of flour."
+          "caption": "The dough hook brings the flour together into a rough dough."
         },
         "fr": {
           "title": "Mélanger la pâte",
           "instructions": [
             "Pesez le sel fin selon le beurre choisi, en suivant la liste des ingrédients. Si votre balance pèse au gramme près, les quantités de sel indiquées dans la liste s’arrondissent toutes à 7 g.",
-            "Mélangez les deux farines, la levure et le sel dans un saladier.",
-            "Ajoutez le beurre ramolli et 245 ml d’eau tiède.",
-            "Mélangez jusqu’à ce que toute la farine soit humectée."
+            "Versez les deux farines, la levure et le sel pesé dans la cuve du robot ou dans un grand saladier.",
+            "Ajoutez le beurre ramolli et 245 ml d’eau tiède."
           ],
-          "caption": "La pâte est encore grossière, sans trace de farine sèche."
+          "caption": "Le crochet rassemble la farine en une pâte encore grossière."
         }
-      }
+      },
+      "options": [
+        {
+          "copy": {
+            "en": {
+              "title": "With a stand mixer",
+              "instructions": [
+                "Mix with the dough hook on low until no dry flour remains."
+              ]
+            },
+            "fr": {
+              "title": "Au robot",
+              "instructions": [
+                "Mélangez au crochet à vitesse lente jusqu’à ce qu’il ne reste plus de farine sèche."
+              ]
+            }
+          }
+        },
+        {
+          "copy": {
+            "en": {
+              "title": "By hand",
+              "instructions": [
+                "Stir with a sturdy spoon until no dry flour remains."
+              ]
+            },
+            "fr": {
+              "title": "À la main",
+              "instructions": [
+                "Mélangez avec une cuillère solide jusqu’à ce qu’il ne reste plus de farine sèche."
+              ]
+            }
+          }
+        }
+      ]
     },
     {
       "id": "rest",
@@ -198,6 +230,7 @@
         "en": {
           "title": "Rest the dough",
           "instructions": [
+            "Switch off the mixer if using one.",
             "Cover the bowl.",
             "Leave the dough for 10 minutes before kneading."
           ],
@@ -207,7 +240,8 @@
         "fr": {
           "title": "Laisser reposer la pâte",
           "instructions": [
-            "Couvrez le saladier.",
+            "Arrêtez le robot si vous en utilisez un.",
+            "Couvrez le bol.",
             "Laissez reposer la pâte 10 minutes avant de la pétrir."
           ],
           "caption": "Un linge couvre le saladier pendant que les flocons de blé ramollissent.",
@@ -221,7 +255,7 @@
       "timers": [
         {
           "minutes": 10,
-          "afterInstruction": 2,
+          "afterInstruction": 3,
           "copy": {
             "en": {
               "label": "Start kneading"
@@ -250,20 +284,18 @@
         "en": {
           "title": "Knead until elastic",
           "instructions": [
-            "Check the dough after its rest. It should feel soft and slightly tacky.",
-            "Work in the reserved water only if the dough feels stiff, 5 ml at a time (up to 10 ml in all)."
+            "Check the dough after its rest. It should feel soft and slightly tacky."
           ],
-          "caption": "The dough stretches under the heel of the hand.",
-          "timing": "8–10 min by hand or 6–8 min with a mixer"
+          "caption": "Stretch a small piece until light shows through the thin centre.",
+          "timing": "6–8 min with a mixer or 8–10 min by hand"
         },
         "fr": {
           "title": "Pétrir jusqu’à ce que la pâte soit élastique",
           "instructions": [
-            "Vérifiez la consistance après le repos. La pâte doit être souple et légèrement collante.",
-            "Incorporez l’eau réservée seulement si la pâte est ferme, par ajouts de 5 ml (10 ml au maximum)."
+            "Vérifiez la consistance après le repos. La pâte doit être souple et légèrement collante."
           ],
-          "caption": "La pâte s’étire sous la paume de la main.",
-          "timing": "8 à 10 min à la main ou 6 à 8 min au robot"
+          "caption": "Étirez un petit morceau jusqu’à voir la lumière à travers le centre de la pâte.",
+          "timing": "6 à 8 min au robot ou 8 à 10 min à la main"
         }
       },
       "duration": [
@@ -274,45 +306,27 @@
         {
           "copy": {
             "en": {
-              "title": "By hand",
-              "instructions": [
-                "Knead on a clean worktop for 8–10 minutes, until the dough stretches easily."
-              ]
-            },
-            "fr": {
-              "title": "À la main",
-              "instructions": [
-                "Pétrissez sur un plan de travail propre pendant 8 à 10 minutes, jusqu’à ce que la pâte s’étire facilement."
-              ]
-            }
-          },
-          "timers": [
-            {
-              "minutes": 8,
-              "afterInstruction": 1,
-              "copy": {
-                "en": {
-                  "label": "Check the dough by hand"
-                },
-                "fr": {
-                  "label": "Vérifier la pâte pétrie à la main"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "copy": {
-            "en": {
               "title": "With a stand mixer",
               "instructions": [
-                "Knead with the dough hook on low for 6–8 minutes, until the dough stretches easily."
+                "Knead with the dough hook on low for 6–8 minutes.",
+                "Trickle in 5 ml of the reserved water while the mixer runs if the dough feels stiff.",
+                "Let the first addition mix in before adding the last 5 ml if needed.",
+                "Switch off the mixer.",
+                "Stretch a walnut-sized piece slowly between lightly damp fingers. The dough is ready when the centre stretches thin enough to let light through before it tears. The wheat flakes can leave small holes at the edges.",
+                "Knead for 1–2 minutes more if the dough tears straight away while still thick.",
+                "Test again after the extra kneading."
               ]
             },
             "fr": {
               "title": "Au robot",
               "instructions": [
-                "Pétrissez au crochet à vitesse lente pendant 6 à 8 minutes, jusqu’à ce que la pâte s’étire facilement."
+                "Pétrissez au crochet à vitesse lente pendant 6 à 8 minutes.",
+                "Versez 5 ml de l’eau réservée en filet, robot en marche, si la pâte est ferme.",
+                "Laissez la pâte absorber ce premier ajout avant de verser les 5 derniers ml si nécessaire.",
+                "Arrêtez le robot.",
+                "Étirez doucement un morceau de la taille d’une noix entre vos doigts légèrement humides. La pâte est prête quand le centre s’amincit assez pour laisser passer la lumière avant de se déchirer. Les flocons de blé peuvent laisser de petits trous sur les bords.",
+                "Pétrissez encore 1 à 2 minutes si la pâte se déchire tout de suite, alors qu’elle est encore épaisse.",
+                "Refaites le test après ce pétrissage supplémentaire."
               ]
             }
           },
@@ -326,6 +340,48 @@
                 },
                 "fr": {
                   "label": "Vérifier la pâte dans le robot"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "copy": {
+            "en": {
+              "title": "By hand",
+              "instructions": [
+                "Knead on a clean worktop for 8–10 minutes.",
+                "Work in 5 ml of the reserved water if the dough feels stiff.",
+                "Let the first addition mix in before adding the last 5 ml if needed.",
+                "Take a small piece of dough for the stretch test.",
+                "Stretch a walnut-sized piece slowly between lightly damp fingers. The dough is ready when the centre stretches thin enough to let light through before it tears. The wheat flakes can leave small holes at the edges.",
+                "Knead for 1–2 minutes more if the dough tears straight away while still thick.",
+                "Test again after the extra kneading."
+              ]
+            },
+            "fr": {
+              "title": "À la main",
+              "instructions": [
+                "Pétrissez sur un plan de travail propre pendant 8 à 10 minutes.",
+                "Incorporez 5 ml de l’eau réservée si la pâte est ferme.",
+                "Laissez la pâte absorber ce premier ajout avant de verser les 5 derniers ml si nécessaire.",
+                "Prélevez un petit morceau de pâte pour le test d’étirement.",
+                "Étirez doucement un morceau de la taille d’une noix entre vos doigts légèrement humides. La pâte est prête quand le centre s’amincit assez pour laisser passer la lumière avant de se déchirer. Les flocons de blé peuvent laisser de petits trous sur les bords.",
+                "Pétrissez encore 1 à 2 minutes si la pâte se déchire tout de suite, alors qu’elle est encore épaisse.",
+                "Refaites le test après ce pétrissage supplémentaire."
+              ]
+            }
+          },
+          "timers": [
+            {
+              "minutes": 8,
+              "afterInstruction": 1,
+              "copy": {
+                "en": {
+                  "label": "Check the dough by hand"
+                },
+                "fr": {
+                  "label": "Vérifier la pâte pétrie à la main"
                 }
               }
             }
@@ -350,7 +406,7 @@
         "en": {
           "title": "Let the dough double",
           "instructions": [
-            "Set the dough in the bowl.",
+            "Leave the dough in the mixer bowl, or return it to the mixing bowl if you kneaded by hand.",
             "Cover the bowl.",
             "Leave for 60–90 minutes, until roughly doubled in size. Allow longer in a cool kitchen."
           ],
@@ -360,7 +416,7 @@
         "fr": {
           "title": "Laisser doubler de volume",
           "instructions": [
-            "Déposez la pâte dans le saladier.",
+            "Laissez la pâte dans la cuve du robot, ou remettez-la dans le saladier si vous l’avez pétrie à la main.",
             "Couvrez le saladier.",
             "Laissez lever 60 à 90 minutes, jusqu’à ce que la pâte ait à peu près doublé de volume. Comptez plus de temps si la pièce est fraîche."
           ],
@@ -646,7 +702,8 @@
         "Milk (butter)"
       ],
       "setup": [
-        "Use a 2 lb loaf tin, about 21 × 11 cm, baking parchment and a wire rack."
+        "Use a 2 lb loaf tin, about 21 × 11 cm, baking parchment and a wire rack.",
+        "For the mixer method, fit the dough hook and use the mixer bowl for the 10-minute rest and first rise."
       ],
       "storage": {
         "freezer": "Freeze cooled slices in a sealed freezer bag. Toast straight from frozen."
@@ -661,7 +718,8 @@
         "Lait (beurre)"
       ],
       "setup": [
-        "Prévoyez un moule à cake d’environ 21 × 11 cm, du papier cuisson et une grille de refroidissement."
+        "Prévoyez un moule à cake d’environ 21 × 11 cm, du papier cuisson et une grille de refroidissement.",
+        "Pour la méthode au robot, installez le crochet pétrisseur et utilisez la cuve pour le repos de 10 minutes et la première levée."
       ],
       "storage": {
         "freezer": "Congelez les tranches refroidies dans un sac de congélation fermé. Passez-les directement au grille-pain."
