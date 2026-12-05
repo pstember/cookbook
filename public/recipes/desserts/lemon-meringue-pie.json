@@ -3,6 +3,7 @@
   "schemaVersion": 1,
   "id": "lemon-meringue-pie",
   "category": "Desserts",
+  "thumbnail": "assets/illustrations/recipes/lemon-meringue-pie.webp",
   "image": {
     "src": "assets/illustrations/lemon-meringue-pie.webp",
     "copy": {
