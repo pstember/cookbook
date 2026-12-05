@@ -1,0 +1,516 @@
+{
+  "$schema": "../recipe.schema.json",
+  "schemaVersion": 1,
+  "id": "new-year-galettes",
+  "category": "Desserts",
+  "thumbnail": "assets/illustrations/recipes/new-year-galettes.webp",
+  "groups": [
+    {
+      "tone": "yellow",
+      "ingredients": [
+        {
+          "id": "sugar",
+          "grams": 1000,
+          "copy": {
+            "en": {
+              "name": "granulated sugar"
+            },
+            "fr": {
+              "name": "de sucre cristallisé"
+            }
+          }
+        },
+        {
+          "id": "vanilla-sugar",
+          "grams": 100,
+          "copy": {
+            "en": {
+              "name": "vanilla sugar"
+            },
+            "fr": {
+              "name": "de sucre vanillé"
+            }
+          }
+        },
+        {
+          "id": "yolks",
+          "grams": 306,
+          "weightEstimate": true,
+          "quantity": 18,
+          "copy": {
+            "en": {
+              "name": "egg yolks"
+            },
+            "fr": {
+              "name": "de jaunes d’œufs"
+            }
+          }
+        },
+        {
+          "id": "butter",
+          "grams": 1000,
+          "copy": {
+            "en": {
+              "name": "butter"
+            },
+            "fr": {
+              "name": "de beurre"
+            }
+          }
+        },
+        {
+          "id": "flour",
+          "grams": 1000,
+          "copy": {
+            "en": {
+              "name": "wheat pastry flour"
+            },
+            "fr": {
+              "name": "de farine de blé pour pâtisserie"
+            }
+          }
+        }
+      ],
+      "copy": {
+        "en": {
+          "title": "Batter"
+        },
+        "fr": {
+          "title": "Pâte"
+        }
+      }
+    },
+    {
+      "tone": "blue",
+      "ingredients": [
+        {
+          "id": "whites",
+          "grams": 594,
+          "weightEstimate": true,
+          "quantity": 18,
+          "copy": {
+            "en": {
+              "name": "egg whites"
+            },
+            "fr": {
+              "name": "de blancs d’œufs"
+            }
+          }
+        },
+        {
+          "id": "salt",
+          "grams": 6,
+          "quantity": 1,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "fine salt",
+              "unit": "tsp"
+            },
+            "fr": {
+              "name": "de sel fin",
+              "unit": "c. à café"
+            }
+          }
+        }
+      ],
+      "copy": {
+        "en": {
+          "title": "Whipped egg whites"
+        },
+        "fr": {
+          "title": "Blancs en neige"
+        }
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "sugars",
+      "tone": "yellow",
+      "activity": "prep",
+      "uses": [
+        "sugar",
+        "vanilla-sugar"
+      ],
+      "illustration": "assets/illustrations/steps/new-year-galettes/sugars.webp",
+      "copy": {
+        "en": {
+          "title": "Mix the sugars",
+          "instructions": [
+            "Stir the granulated sugar and vanilla sugar together in a large mixing bowl."
+          ],
+          "caption": "Mix the two sugars before adding the yolks."
+        },
+        "fr": {
+          "title": "Mélanger les sucres",
+          "instructions": [
+            "Mélangez le sucre cristallisé et le sucre vanillé dans un grand saladier."
+          ],
+          "caption": "Réunissez les deux sucres avant d’ajouter les jaunes."
+        }
+      }
+    },
+    {
+      "id": "butter",
+      "tone": "yellow",
+      "activity": "cooking",
+      "uses": [
+        "butter"
+      ],
+      "during": "sugars",
+      "illustration": "assets/illustrations/steps/new-year-galettes/butter.webp",
+      "copy": {
+        "en": {
+          "title": "Melt the butter",
+          "instructions": [
+            "Melt the butter gently in a saucepan while you mix the sugars."
+          ],
+          "caption": "The butter is ready when the last piece has melted.",
+          "heat": "Low heat"
+        },
+        "fr": {
+          "title": "Faire fondre le beurre",
+          "instructions": [
+            "Faites fondre le beurre à feu doux dans une casserole pendant que vous mélangez les sucres."
+          ],
+          "caption": "Le beurre est prêt quand le dernier morceau a fondu.",
+          "heat": "Feu doux"
+        }
+      }
+    },
+    {
+      "id": "separate",
+      "tone": "oat",
+      "activity": "prep",
+      "uses": [
+        "yolks",
+        "whites"
+      ],
+      "illustration": "assets/illustrations/steps/new-year-galettes/separate.webp",
+      "copy": {
+        "en": {
+          "title": "Separate the eggs",
+          "instructions": [
+            "Separate the eggs one at a time over a clean bowl to collect the whites.",
+            "Drop each yolk directly onto the sugars."
+          ],
+          "caption": "Keep all the whites in their own bowl for whisking."
+        },
+        "fr": {
+          "title": "Séparer les œufs",
+          "instructions": [
+            "Cassez les œufs un à un en recueillant les blancs dans un saladier propre.",
+            "Déposez chaque jaune directement sur le sucre."
+          ],
+          "caption": "Réservez tous les blancs dans le même saladier pour les monter en neige."
+        }
+      }
+    },
+    {
+      "id": "yolks",
+      "tone": "yellow",
+      "activity": "prep",
+      "uses": [
+        "sugar",
+        "vanilla-sugar",
+        "yolks"
+      ],
+      "illustration": "assets/illustrations/steps/new-year-galettes/yolks.webp",
+      "copy": {
+        "en": {
+          "title": "Beat the yolks with the sugars",
+          "instructions": [
+            "Beat the yolks and sugars with an electric mixer until evenly blended."
+          ],
+          "caption": "Work the beaters around the bowl until no streaks of yolk remain."
+        },
+        "fr": {
+          "title": "Battre les jaunes avec les sucres",
+          "instructions": [
+            "Battez les jaunes et les sucres au batteur électrique jusqu’à obtenir un mélange homogène."
+          ],
+          "caption": "Passez les fouets dans tout le saladier pour bien mélanger les jaunes au sucre."
+        }
+      }
+    },
+    {
+      "id": "batter",
+      "tone": "yellow",
+      "activity": "prep",
+      "uses": [
+        "sugar",
+        "vanilla-sugar",
+        "yolks",
+        "butter",
+        "flour"
+      ],
+      "illustration": "assets/illustrations/steps/new-year-galettes/batter.webp",
+      "copy": {
+        "en": {
+          "title": "Alternate the butter and flour",
+          "instructions": [
+            "Mix a little melted butter into the yolk mixture.",
+            "Sift a little flour over the bowl.",
+            "Mix in the flour.",
+            "Repeat these additions until all the butter and flour are incorporated."
+          ],
+          "caption": "Sift the flour into the bowl a little at a time, alternating with melted butter."
+        },
+        "fr": {
+          "title": "Incorporer le beurre et la farine en alternance",
+          "instructions": [
+            "Incorporez un peu de beurre fondu au mélange de jaunes et de sucres.",
+            "Tamisez un peu de farine au-dessus du saladier.",
+            "Incorporez la farine.",
+            "Répétez ces ajouts jusqu’à épuisement du beurre et de la farine."
+          ],
+          "caption": "Ajoutez la farine au tamis par petites quantités, en alternant avec le beurre fondu."
+        }
+      }
+    },
+    {
+      "id": "whites",
+      "tone": "blue",
+      "activity": "prep",
+      "uses": [
+        "whites",
+        "salt"
+      ],
+      "illustration": "assets/illustrations/steps/new-year-galettes/whites.webp",
+      "copy": {
+        "en": {
+          "title": "Whisk the egg whites",
+          "instructions": [
+            "Add the teaspoon of salt to the reserved whites.",
+            "Whisk with clean beaters until the whites hold a peak when you lift the beaters."
+          ],
+          "caption": "The whisk leaves a peak in the bowl."
+        },
+        "fr": {
+          "title": "Monter les blancs en neige",
+          "instructions": [
+            "Ajoutez la cuillère à café de sel aux blancs réservés.",
+            "Fouettez avec des fouets propres jusqu’à ce que les blancs forment une pointe quand vous les soulevez."
+          ],
+          "caption": "Une pointe se dessine dans les blancs au retrait des fouets."
+        }
+      }
+    },
+    {
+      "id": "fold",
+      "tone": "oat",
+      "activity": "prep",
+      "uses": [
+        "sugar",
+        "vanilla-sugar",
+        "yolks",
+        "butter",
+        "flour",
+        "whites",
+        "salt"
+      ],
+      "illustration": "assets/illustrations/steps/new-year-galettes/fold.webp",
+      "copy": {
+        "en": {
+          "title": "Fold in the whites",
+          "instructions": [
+            "Fold the whipped whites into the batter with a spatula, lifting the batter from the bottom of the bowl.",
+            "Stop as soon as the last white streak disappears."
+          ],
+          "caption": "Lift the batter over the whites to keep the mixture airy."
+        },
+        "fr": {
+          "title": "Incorporer les blancs en neige",
+          "instructions": [
+            "Incorporez délicatement les blancs à la spatule en soulevant la pâte depuis le fond du saladier.",
+            "Arrêtez dès que la dernière trace de blanc disparaît."
+          ],
+          "caption": "Soulevez la pâte par-dessus les blancs pour garder leur volume."
+        }
+      }
+    },
+    {
+      "id": "rest",
+      "tone": "oat",
+      "activity": "chill",
+      "uses": [
+        "sugar",
+        "vanilla-sugar",
+        "yolks",
+        "butter",
+        "flour",
+        "whites",
+        "salt"
+      ],
+      "illustration": "assets/illustrations/steps/new-year-galettes/rest.webp",
+      "copy": {
+        "en": {
+          "title": "Chill overnight",
+          "instructions": [
+            "Cover the bowl.",
+            "Refrigerate the batter overnight."
+          ],
+          "caption": "The covered batter stays in the fridge until the next day.",
+          "wait": "Overnight in the fridge"
+        },
+        "fr": {
+          "title": "Laisser reposer une nuit",
+          "instructions": [
+            "Couvrez le saladier.",
+            "Laissez reposer la pâte une nuit au réfrigérateur."
+          ],
+          "caption": "Gardez la pâte couverte au frais jusqu’au lendemain.",
+          "wait": "Une nuit au réfrigérateur"
+        }
+      }
+    },
+    {
+      "id": "cook",
+      "tone": "oat",
+      "activity": "cooking",
+      "uses": [
+        "sugar",
+        "vanilla-sugar",
+        "yolks",
+        "butter",
+        "flour",
+        "whites",
+        "salt"
+      ],
+      "illustration": "assets/illustrations/steps/new-year-galettes/cook.webp",
+      "copy": {
+        "en": {
+          "title": "Cook a round of five hearts",
+          "instructions": [
+            "Preheat the heart-shaped waffle iron according to its instructions.",
+            "Spoon batter onto the lower plate, leaving a little room around the edge.",
+            "Close the iron.",
+            "Cook until the round is golden.",
+            "Lift it onto a board with a wooden or silicone spatula."
+          ],
+          "caption": "The five golden hearts come out of the iron joined in a round.",
+          "heat": "Preheated waffle iron"
+        },
+        "fr": {
+          "title": "Cuire une rosace de cinq cœurs",
+          "instructions": [
+            "Préchauffez le gaufrier à cœurs en suivant sa notice.",
+            "Déposez la pâte sur la plaque inférieure en laissant un peu de place au bord.",
+            "Refermez le gaufrier.",
+            "Laissez cuire jusqu’à ce que la rosace soit dorée.",
+            "Déposez-la sur une planche à l’aide d’une spatule en bois ou en silicone."
+          ],
+          "caption": "Les cinq cœurs dorés sortent du gaufrier en une seule rosace.",
+          "heat": "Gaufrier préchauffé"
+        }
+      }
+    },
+    {
+      "id": "cut",
+      "tone": "oat",
+      "activity": "prep",
+      "uses": [
+        "sugar",
+        "vanilla-sugar",
+        "yolks",
+        "butter",
+        "flour",
+        "whites",
+        "salt"
+      ],
+      "illustration": "assets/illustrations/steps/new-year-galettes/cut.webp",
+      "copy": {
+        "en": {
+          "title": "Cut the hearts apart",
+          "instructions": [
+            "Cut along the joins to separate the five hearts.",
+            "Repeat the cooking and cutting with the remaining batter."
+          ],
+          "caption": "Follow the grooves from the centre to keep the hearts intact."
+        },
+        "fr": {
+          "title": "Découper les cœurs",
+          "instructions": [
+            "Découpez la rosace le long des rainures pour séparer les cinq cœurs.",
+            "Recommencez la cuisson et le découpage avec le reste de la pâte."
+          ],
+          "caption": "Suivez les rainures depuis le centre pour garder les cœurs entiers."
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "copy": {
+        "en": {
+          "text": "The family recipe has a reminder for the overnight wait. “Don’t forget the washing-up!”"
+        },
+        "fr": {
+          "text": "Le temps du repos, un petit rappel de la recette familiale. « Très important de ne pas oublier de faire la vaisselle. »"
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "Use the first round to judge the amount of batter and the browning on your iron. The 2004 recipe gives no cooking time."
+        },
+        "fr": {
+          "text": "Ajustez la quantité de pâte et la coloration d’après la première rosace. La recette de 2004 ne précise pas de temps de cuisson."
+        }
+      },
+      "source": {
+        "url": "https://images.thdstatic.com/catalog/pdfImages/e0/e04a09d8-67ee-4481-b630-b5ec02e1cecc.pdf#page=5",
+        "copy": {
+          "en": {
+            "label": "Five-heart waffle iron instructions"
+          },
+          "fr": {
+            "label": "Notice d’un gaufrier à cinq cœurs"
+          }
+        }
+      }
+    }
+  ],
+  "source": {
+    "copy": {
+      "en": {
+        "label": "Recette des galettes, family recipe, December 2004."
+      },
+      "fr": {
+        "label": "Recette des galettes, recette familiale, décembre 2004."
+      }
+    }
+  },
+  "copy": {
+    "en": {
+      "title": "New Year Galettes",
+      "description": "Buttery vanilla galettes from the family’s December 2004 recipe. Make the batter on New Year’s Eve and cook it in a five-heart waffle iron the next day.",
+      "restTime": "Overnight",
+      "setup": [
+        "Set out about 18 eggs in total. The yolks go into the batter and the whites are whipped separately.",
+        "Use a large mixing bowl, a second bowl for the whites, a sieve, an electric mixer and a five-heart waffle iron."
+      ],
+      "allergens": [
+        "Wheat (gluten)",
+        "Eggs",
+        "Milk (butter)"
+      ]
+    },
+    "fr": {
+      "title": "Galettes du Nouvel An",
+      "description": "Les galettes au beurre et au sucre vanillé de la recette familiale de décembre 2004. Préparez la pâte le soir du réveillon et faites cuire les galettes le lendemain dans un gaufrier à cinq cœurs.",
+      "restTime": "Une nuit",
+      "setup": [
+        "Prévoyez environ 18 œufs en tout. Les jaunes vont dans la pâte et les blancs se montent en neige à part.",
+        "Préparez un grand saladier, un second saladier pour les blancs, un tamis, un batteur électrique et un gaufrier à cinq cœurs."
+      ],
+      "allergens": [
+        "Blé (gluten)",
+        "Œufs",
+        "Lait (beurre)"
+      ]
+    }
+  }
+}

@@ -11,6 +11,7 @@ import maltedCountryTinLoaf from "./baking-basics/malted-country-tin-loaf.json" 
 import genoise from "./baking-basics/genoise.json" with { type: "json" };
 import cremePatissiere from "./baking-basics/creme-patissiere.json" with { type: "json" };
 import cremeAuBeurre from "./baking-basics/creme-au-beurre.json" with { type: "json" };
+import newYearGalettes from "./desserts/new-year-galettes.json" with { type: "json" };
 import lemonMeringuePie from "./desserts/lemon-meringue-pie.json" with { type: "json" };
 import rizAuLait from "./desserts/riz-au-lait.json" with { type: "json" };
 import easyChocolateChipCookies from "./desserts/easy-chocolate-chip-cookies.json" with { type: "json" };
@@ -32,7 +33,7 @@ export const recipes = [
   appleSauce,
   waffles, crepes, tomatoSpinachFrittata,
   pateBrisee, maltedCountryTinLoaf, genoise, cremePatissiere, cremeAuBeurre,
-  lemonMeringuePie, rizAuLait, easyChocolateChipCookies, tarteAuxPommes,
+  lemonMeringuePie, newYearGalettes, rizAuLait, easyChocolateChipCookies, tarteAuxPommes,
   pannaCotta, cremeBrulee, bavaroisAuxFraises, browniesAuChocolat, lemonies,
   berryTiramisu, swissRollWithJam, strawberryYoghurtLollies, nutellaCake,
   strawberryRaspberryMuffins, twoDayBirthdayCake,
