@@ -637,18 +637,22 @@
       "illustration": "assets/illustrations/steps/lemon-meringue-pie/melt-butter.webp",
       "copy": {
         "en": {
-          "title": "Melt the salted butter",
+          "title": "Melt and cool the salted butter",
           "instructions": [
-            "Melt the salted butter for the filling."
+            "Melt the salted butter for the filling.",
+            "Set the melted butter aside off the heat to cool until just warm."
           ],
-          "caption": "Melt the salted butter before whisking it into the lemon filling."
+          "caption": "Melt the salted butter before whisking it into the lemon filling.",
+          "wait": "Let the melted butter cool until just warm"
         },
         "fr": {
-          "title": "Faire fondre le beurre salé",
+          "title": "Faire fondre le beurre salé et le laisser tiédir",
           "instructions": [
-            "Faites fondre le beurre salé de la crème."
+            "Faites fondre le beurre salé de la crème.",
+            "Laissez tiédir le beurre fondu hors du feu."
           ],
-          "caption": "Faites fondre le beurre salé avant de l’incorporer à la crème au citron."
+          "caption": "Faites fondre le beurre salé avant de l’incorporer à la crème au citron.",
+          "wait": "Laisser tiédir le beurre fondu"
         }
       }
     },
@@ -667,9 +671,7 @@
         "en": {
           "title": "Whisk the egg base",
           "timing": "Whisk for 30–45 sec",
-          "wait": "Let the melted butter cool until just warm",
           "instructions": [
-            "Set the melted butter aside off the heat to cool until just warm.",
             "Stir the caster sugar and cornflour together in a mixing bowl.",
             "Add the whole eggs and extra yolk.",
             "Whisk gently for 30–45 seconds until smooth."
@@ -679,9 +681,7 @@
         "fr": {
           "title": "Fouetter les œufs",
           "timing": "Fouetter 30 à 45 s",
-          "wait": "Laisser tiédir le beurre fondu",
           "instructions": [
-            "Laissez tiédir le beurre fondu hors du feu.",
             "Mélangez le sucre et la fécule de maïs dans un saladier.",
             "Ajoutez les œufs entiers et le jaune supplémentaire.",
             "Fouettez doucement pendant 30 à 45 secondes jusqu’à obtenir un mélange lisse."
