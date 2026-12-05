@@ -1,0 +1,767 @@
+{
+  "$schema": "../recipe.schema.json",
+  "schemaVersion": 1,
+  "id": "raspberry-curd-tart",
+  "category": "Desserts",
+  "thumbnail": "assets/illustrations/recipes/raspberry-curd-tart.webp",
+  "groups": [
+    {
+      "tone": "yellow",
+      "ingredients": [
+        {
+          "id": "flour",
+          "grams": 175,
+          "copy": {
+            "en": {
+              "name": "plain wheat flour"
+            },
+            "fr": {
+              "name": "de farine de blé"
+            }
+          }
+        },
+        {
+          "id": "pastry-butter",
+          "grams": 100,
+          "copy": {
+            "en": {
+              "name": "cold unsalted butter, cubed"
+            },
+            "fr": {
+              "name": "de beurre doux froid en dés"
+            }
+          }
+        },
+        {
+          "id": "pastry-sugar",
+          "grams": 12,
+          "copy": {
+            "en": {
+              "name": "caster sugar"
+            },
+            "fr": {
+              "name": "de sucre en poudre"
+            }
+          }
+        },
+        {
+          "id": "pastry-yolk",
+          "grams": 18,
+          "quantity": 1,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "egg yolk"
+            },
+            "fr": {
+              "name": "de jaune d’œuf"
+            }
+          }
+        },
+        {
+          "id": "water",
+          "grams": 15,
+          "copy": {
+            "en": {
+              "name": "cold water"
+            },
+            "fr": {
+              "name": "d’eau froide"
+            }
+          }
+        }
+      ],
+      "copy": {
+        "en": {
+          "title": "Shortcrust pastry"
+        },
+        "fr": {
+          "title": "Pâte brisée"
+        }
+      }
+    },
+    {
+      "tone": "pink",
+      "ingredients": [
+        {
+          "id": "raspberries",
+          "grams": 400,
+          "copy": {
+            "en": {
+              "name": "frozen raspberries",
+              "note": "Use 300 g of the strained purée in the filling."
+            },
+            "fr": {
+              "name": "de framboises surgelées",
+              "note": "Pesez 300 g de purée tamisée pour le crémeux."
+            }
+          }
+        },
+        {
+          "id": "eggs",
+          "grams": 100,
+          "quantity": 2,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "whole eggs"
+            },
+            "fr": {
+              "name": "d’œufs entiers"
+            }
+          }
+        },
+        {
+          "id": "yolks",
+          "grams": 36,
+          "quantity": 2,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "egg yolks"
+            },
+            "fr": {
+              "name": "de jaunes d’œufs"
+            }
+          }
+        },
+        {
+          "id": "sugar",
+          "grams": 80,
+          "copy": {
+            "en": {
+              "name": "caster sugar"
+            },
+            "fr": {
+              "name": "de sucre en poudre"
+            }
+          }
+        },
+        {
+          "id": "cornflour",
+          "grams": 15,
+          "copy": {
+            "en": {
+              "name": "cornflour (cornstarch)"
+            },
+            "fr": {
+              "name": "de fécule de maïs"
+            }
+          }
+        },
+        {
+          "id": "curd-butter",
+          "grams": 60,
+          "copy": {
+            "en": {
+              "name": "cold unsalted butter, cubed"
+            },
+            "fr": {
+              "name": "de beurre doux froid en dés"
+            }
+          }
+        }
+      ],
+      "copy": {
+        "en": {
+          "title": "Raspberry curd"
+        },
+        "fr": {
+          "title": "Crémeux de framboise"
+        }
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "dough",
+      "tone": "yellow",
+      "activity": "prep",
+      "uses": [
+        "flour",
+        "pastry-butter",
+        "pastry-sugar",
+        "pastry-yolk",
+        "water"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/dough.webp",
+      "copy": {
+        "en": {
+          "title": "Make the shortcrust dough",
+          "instructions": [
+            "Rub the cold butter into the flour and sugar with your fingertips until the mixture resembles fine crumbs.",
+            "Add the yolk and cold water.",
+            "Gently press the dough together."
+          ],
+          "caption": "Rub the butter in with your fingertips to make fine crumbs."
+        },
+        "fr": {
+          "title": "Préparer la pâte brisée",
+          "instructions": [
+            "Sablez du bout des doigts le beurre froid avec la farine et le sucre jusqu’à obtenir de fines miettes.",
+            "Ajoutez le jaune d’œuf et l’eau froide.",
+            "Rassemblez délicatement la pâte."
+          ],
+          "caption": "Frottez le beurre et la farine du bout des doigts pour obtenir une texture sableuse."
+        }
+      }
+    },
+    {
+      "id": "tin",
+      "tone": "yellow",
+      "activity": "prep",
+      "uses": [
+        "flour",
+        "pastry-butter",
+        "pastry-sugar",
+        "pastry-yolk",
+        "water"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/tin.webp",
+      "copy": {
+        "en": {
+          "title": "Line the tart tin",
+          "instructions": [
+            "Roll the pastry to about 3 mm thick.",
+            "Line a 23 cm tart tin with the pastry.",
+            "Trim the rim.",
+            "Prick the base with a fork."
+          ],
+          "caption": "Ease the pastry into the fluted edge of the tin."
+        },
+        "fr": {
+          "title": "Foncer le moule",
+          "instructions": [
+            "Étalez la pâte sur environ 3 mm d’épaisseur.",
+            "Garnissez un moule à tarte de 23 cm avec la pâte.",
+            "Arasez les bords.",
+            "Piquez le fond à la fourchette."
+          ],
+          "caption": "Faites épouser à la pâte les cannelures du moule."
+        }
+      }
+    },
+    {
+      "id": "chill-shell",
+      "tone": "yellow",
+      "activity": "chill",
+      "uses": [
+        "flour",
+        "pastry-butter",
+        "pastry-sugar",
+        "pastry-yolk",
+        "water"
+      ],
+      "duration": [
+        30,
+        30
+      ],
+      "timers": [
+        {
+          "minutes": 30,
+          "afterInstruction": 1,
+          "copy": {
+            "en": {
+              "label": "Blind bake the shell"
+            },
+            "fr": {
+              "label": "Cuire le fond à blanc"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/chill-shell.webp",
+      "copy": {
+        "en": {
+          "title": "Chill the unbaked shell",
+          "instructions": [
+            "Refrigerate the lined tin for 30 minutes before blind baking.",
+            "Meanwhile, preheat the oven to 200°C conventional or 180°C fan with a baking tray inside."
+          ],
+          "caption": "Chill the pastry in its tin before baking.",
+          "wait": "30 min in the fridge"
+        },
+        "fr": {
+          "title": "Réfrigérer le fond de tarte",
+          "instructions": [
+            "Placez le moule garni au réfrigérateur pendant 30 minutes avant la cuisson à blanc.",
+            "Pendant ce temps, préchauffez le four à 200 °C en chaleur statique ou 180 °C en chaleur tournante, avec une plaque à l’intérieur."
+          ],
+          "caption": "La pâte repose au frais dans son moule avant la cuisson.",
+          "wait": "30 min au réfrigérateur"
+        }
+      }
+    },
+    {
+      "id": "bake-shell",
+      "tone": "yellow",
+      "activity": "cooking",
+      "uses": [
+        "flour",
+        "pastry-butter",
+        "pastry-sugar",
+        "pastry-yolk",
+        "water"
+      ],
+      "duration": [
+        20,
+        25
+      ],
+      "timers": [
+        {
+          "minutes": 15,
+          "afterInstruction": 4,
+          "copy": {
+            "en": {
+              "label": "Remove the baking beans"
+            },
+            "fr": {
+              "label": "Retirer les billes de cuisson"
+            }
+          }
+        },
+        {
+          "minutes": 5,
+          "afterInstruction": 6,
+          "copy": {
+            "en": {
+              "label": "Check the pastry base"
+            },
+            "fr": {
+              "label": "Vérifier la coloration du fond"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/bake-shell.webp",
+      "copy": {
+        "en": {
+          "title": "Blind bake the shell",
+          "instructions": [
+            "Line the cold pastry with baking parchment.",
+            "Fill with baking beans.",
+            "Set the tin on the hot tray.",
+            "Bake for 15 minutes.",
+            "Remove the parchment and beans.",
+            "Bake uncovered for another 5–10 minutes, until the base is dry and golden."
+          ],
+          "caption": "Lift out the beans in their parchment so the base can brown.",
+          "heat": "200°C conventional / 180°C fan"
+        },
+        "fr": {
+          "title": "Cuire le fond à blanc",
+          "instructions": [
+            "Tapissez la pâte froide de papier cuisson.",
+            "Remplissez de billes de cuisson.",
+            "Posez le moule sur la plaque chaude.",
+            "Enfournez pour 15 minutes.",
+            "Retirez ensemble le papier et les billes.",
+            "Poursuivez la cuisson à découvert pendant 5 à 10 minutes, jusqu’à ce que le fond soit sec et doré."
+          ],
+          "caption": "Soulevez le papier avec les billes pour que le fond puisse dorer.",
+          "heat": "200 °C statique / 180 °C chaleur tournante"
+        }
+      }
+    },
+    {
+      "id": "cool-shell",
+      "tone": "yellow",
+      "activity": "wait",
+      "uses": [
+        "flour",
+        "pastry-butter",
+        "pastry-sugar",
+        "pastry-yolk",
+        "water"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/cool-shell.webp",
+      "copy": {
+        "en": {
+          "title": "Cool the shell",
+          "instructions": [
+            "Set the baked shell on a rack.",
+            "Leave it to cool completely before filling."
+          ],
+          "caption": "Let the heat escape through a wire rack.",
+          "wait": "Until completely cool"
+        },
+        "fr": {
+          "title": "Laisser refroidir le fond",
+          "instructions": [
+            "Posez le fond de tarte cuit sur une grille.",
+            "Laissez-le refroidir complètement avant de le garnir."
+          ],
+          "caption": "La grille laisse s’échapper la chaleur du fond de tarte.",
+          "wait": "Jusqu’à complet refroidissement"
+        }
+      }
+    },
+    {
+      "id": "berries",
+      "tone": "pink",
+      "activity": "cooking",
+      "uses": [
+        "raspberries"
+      ],
+      "timers": [
+        {
+          "minutes": 1,
+          "afterInstruction": 4,
+          "copy": {
+            "en": {
+              "label": "Pass the berries through a sieve"
+            },
+            "fr": {
+              "label": "Passer les framboises au tamis"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/berries.webp",
+      "copy": {
+        "en": {
+          "title": "Cook the frozen raspberries",
+          "instructions": [
+            "Put the frozen berries into a saucepan without adding water.",
+            "Heat gently until the berries release their juice.",
+            "Bring to the boil.",
+            "Boil for 1 minute."
+          ],
+          "caption": "The raspberries soften and bubble in their own juice.",
+          "timing": "1 min once boiling"
+        },
+        "fr": {
+          "title": "Cuire les framboises surgelées",
+          "instructions": [
+            "Mettez les framboises encore surgelées dans une casserole, sans ajouter d’eau.",
+            "Chauffez doucement jusqu’à ce qu’elles rendent leur jus.",
+            "Portez à ébullition.",
+            "Laissez bouillir 1 minute."
+          ],
+          "caption": "Les framboises cuisent dans leur propre jus.",
+          "timing": "1 min à partir de l’ébullition"
+        }
+      }
+    },
+    {
+      "id": "sieve",
+      "tone": "pink",
+      "activity": "prep",
+      "uses": [
+        "raspberries"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/sieve.webp",
+      "copy": {
+        "en": {
+          "title": "Strain and weigh the purée",
+          "instructions": [
+            "Crush the hot raspberries.",
+            "Press them through a fine sieve into a bowl, leaving the seeds behind.",
+            "Weigh out 300 g of the warm seedless purée for the curd."
+          ],
+          "caption": "Press the pulp against the mesh to extract the purée."
+        },
+        "fr": {
+          "title": "Tamiser et peser la purée",
+          "instructions": [
+            "Écrasez les framboises chaudes.",
+            "Pressez-les à travers un tamis fin au-dessus d’un saladier pour retenir les pépins.",
+            "Pesez 300 g de purée chaude sans pépins pour le crémeux."
+          ],
+          "caption": "Pressez la pulpe contre les mailles pour récupérer la purée."
+        }
+      }
+    },
+    {
+      "id": "eggs",
+      "tone": "pink",
+      "activity": "prep",
+      "uses": [
+        "sugar",
+        "cornflour",
+        "eggs",
+        "yolks"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/eggs.webp",
+      "copy": {
+        "en": {
+          "title": "Whisk the eggs",
+          "instructions": [
+            "Mix the sugar and cornflour in a bowl.",
+            "Add the two whole eggs and two yolks.",
+            "Whisk until smooth."
+          ],
+          "caption": "Whisk until no lumps of cornflour remain."
+        },
+        "fr": {
+          "title": "Fouetter les œufs",
+          "instructions": [
+            "Mélangez le sucre et la fécule dans un saladier.",
+            "Ajoutez les deux œufs entiers et les deux jaunes.",
+            "Fouettez jusqu’à obtenir un mélange lisse."
+          ],
+          "caption": "Fouettez pour éliminer les grumeaux de fécule."
+        }
+      }
+    },
+    {
+      "id": "temper",
+      "tone": "pink",
+      "activity": "prep",
+      "uses": [
+        "raspberries",
+        "sugar",
+        "cornflour",
+        "eggs",
+        "yolks"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/temper.webp",
+      "copy": {
+        "en": {
+          "title": "Whisk in the raspberry purée",
+          "instructions": [
+            "Pour the 300 g of warm purée gradually into the egg mixture, whisking constantly."
+          ],
+          "caption": "Add the purée in a thin stream while whisking."
+        },
+        "fr": {
+          "title": "Incorporer la purée de framboise",
+          "instructions": [
+            "Versez progressivement les 300 g de purée chaude sur les œufs en fouettant sans arrêt."
+          ],
+          "caption": "Versez la purée en filet tout en fouettant."
+        }
+      }
+    },
+    {
+      "id": "thicken",
+      "tone": "pink",
+      "activity": "cooking",
+      "uses": [
+        "raspberries",
+        "sugar",
+        "cornflour",
+        "eggs",
+        "yolks"
+      ],
+      "timers": [
+        {
+          "minutes": 1,
+          "afterInstruction": 3,
+          "copy": {
+            "en": {
+              "label": "Take the curd off the heat"
+            },
+            "fr": {
+              "label": "Retirer le crémeux du feu"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/thicken.webp",
+      "copy": {
+        "en": {
+          "title": "Thicken the curd",
+          "instructions": [
+            "Pour the mixture back into the saucepan.",
+            "Cook over medium heat, whisking right into the edges, until large bubbles break the surface.",
+            "Keep whisking for 1 minute from the first large bubbles."
+          ],
+          "caption": "The whisk leaves visible tracks in the thickened curd.",
+          "heat": "Medium heat",
+          "timing": "1 min from the first large bubbles"
+        },
+        "fr": {
+          "title": "Faire épaissir le crémeux",
+          "instructions": [
+            "Reversez le mélange dans la casserole.",
+            "Chauffez à feu moyen en fouettant jusque dans les bords, jusqu’à ce que de grosses bulles éclatent à la surface.",
+            "Poursuivez la cuisson 1 minute à partir des premières grosses bulles, toujours en fouettant."
+          ],
+          "caption": "Le fouet laisse des traces visibles dans le crémeux épaissi.",
+          "heat": "Feu moyen",
+          "timing": "1 min dès les premières grosses bulles"
+        }
+      }
+    },
+    {
+      "id": "butter",
+      "tone": "pink",
+      "activity": "prep",
+      "uses": [
+        "raspberries",
+        "sugar",
+        "cornflour",
+        "eggs",
+        "yolks",
+        "curd-butter"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/butter.webp",
+      "copy": {
+        "en": {
+          "title": "Stir in the cold butter",
+          "instructions": [
+            "Take the pan off the heat.",
+            "Stir in the cold butter a few cubes at a time until the curd is smooth and glossy."
+          ],
+          "caption": "Stir in each addition of butter off the heat."
+        },
+        "fr": {
+          "title": "Incorporer le beurre froid",
+          "instructions": [
+            "Retirez la casserole du feu.",
+            "Incorporez le beurre froid en plusieurs fois, en remuant jusqu’à ce que le crémeux soit lisse et brillant."
+          ],
+          "caption": "Incorporez les dés de beurre hors du feu."
+        }
+      }
+    },
+    {
+      "id": "fill",
+      "tone": "oat",
+      "activity": "prep",
+      "uses": [
+        "flour",
+        "pastry-butter",
+        "pastry-sugar",
+        "pastry-yolk",
+        "water",
+        "raspberries",
+        "sugar",
+        "cornflour",
+        "eggs",
+        "yolks",
+        "curd-butter"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/fill.webp",
+      "copy": {
+        "en": {
+          "title": "Fill the tart shell",
+          "instructions": [
+            "Immediately pour the curd into the completely cooled tart shell.",
+            "Smooth the surface with a spatula."
+          ],
+          "caption": "The raspberry curd goes straight into the baked shell."
+        },
+        "fr": {
+          "title": "Garnir le fond de tarte",
+          "instructions": [
+            "Versez aussitôt le crémeux dans le fond de tarte complètement refroidi.",
+            "Lissez la surface à la spatule."
+          ],
+          "caption": "Versez le crémeux de framboise directement dans le fond cuit."
+        }
+      }
+    },
+    {
+      "id": "chill-tart",
+      "tone": "oat",
+      "activity": "chill",
+      "uses": [
+        "flour",
+        "pastry-butter",
+        "pastry-sugar",
+        "pastry-yolk",
+        "water",
+        "raspberries",
+        "sugar",
+        "cornflour",
+        "eggs",
+        "yolks",
+        "curd-butter"
+      ],
+      "duration": [
+        240,
+        240
+      ],
+      "durationMinimum": true,
+      "timers": [
+        {
+          "minutes": 240,
+          "afterInstruction": 1,
+          "copy": {
+            "en": {
+              "label": "Check that the curd has set"
+            },
+            "fr": {
+              "label": "Vérifier la prise du crémeux"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-curd-tart/chill-tart.webp",
+      "copy": {
+        "en": {
+          "title": "Chill until set",
+          "instructions": [
+            "Refrigerate the filled tart for at least 4 hours.",
+            "Slice when the cold filling holds its shape."
+          ],
+          "caption": "Chill the filled tart until a slice holds its shape.",
+          "wait": "At least 4 hr in the fridge"
+        },
+        "fr": {
+          "title": "Faire prendre la tarte au frais",
+          "instructions": [
+            "Réfrigérez la tarte garnie pendant au moins 4 heures.",
+            "Découpez-la lorsque le crémeux froid se tient à la coupe."
+          ],
+          "caption": "Le crémeux se raffermit au frais et tient à la découpe.",
+          "wait": "Au moins 4 h au réfrigérateur"
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "copy": {
+        "en": {
+          "text": "Check the texture before adding the butter. The eggs and cornflour thicken the purée on the hob, leaving visible whisk tracks. The butter makes the curd smoother and firms up as it chills."
+        },
+        "fr": {
+          "text": "Vérifiez la texture avant d’ajouter le beurre. Les œufs et la fécule épaississent la purée sur le feu, jusqu’à ce que le fouet y laisse des traces. Le beurre apporte du fondant et se raffermit au frais."
+        }
+      }
+    }
+  ],
+  "source": {
+    "copy": {
+      "en": {
+        "label": "Raspberry curd tart adapted from the cookbook’s lemon tart shell."
+      },
+      "fr": {
+        "label": "Tarte au crémeux de framboise, avec la pâte brisée de la tarte au citron du livre."
+      }
+    }
+  },
+  "copy": {
+    "en": {
+      "title": "Raspberry Curd Tart",
+      "description": "A golden shortcrust shell filled with silky curd made from frozen raspberries. Cook the filling on the hob, then chill the tart until it slices cleanly.",
+      "yield": "One 23 cm tart (6–8 slices)",
+      "restTime": "30 min for the pastry, cooling time, then at least 4 hr for the filled tart",
+      "setup": [
+        "Use a 23 cm loose-bottomed tart tin, baking beans and a fine sieve."
+      ],
+      "allergens": [
+        "Wheat (gluten)",
+        "Eggs",
+        "Milk (butter)"
+      ]
+    },
+    "fr": {
+      "title": "Tarte au crémeux de framboise",
+      "description": "Un fond de pâte brisée doré et un crémeux lisse aux framboises surgelées. La garniture cuit à la casserole puis prend au frais pour une découpe nette.",
+      "yield": "Une tarte de 23 cm (6 à 8 parts)",
+      "restTime": "30 min pour la pâte, refroidissement du fond, puis au moins 4 h pour la tarte garnie",
+      "setup": [
+        "Prévoyez un moule à tarte de 23 cm à fond amovible, des billes de cuisson et un tamis fin."
+      ],
+      "allergens": [
+        "Blé (gluten)",
+        "Œufs",
+        "Lait (beurre)"
+      ]
+    }
+  }
+}
