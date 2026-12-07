@@ -102,57 +102,53 @@ export function renderChart(container, recipe, amountRows) {
   const rows = recipe.groups.flatMap(group => group.ingredients.map(ingredient => ({ ingredient, group })));
   const columns = chartColumns(recipe.steps);
   const stepNumbers = new Map(recipe.steps.map((step, i) => [step.id, i + 1]));
-  // Break long flows into bands. Screen and print expose the same actions in order.
-  for (let offset = 0; offset < columns.length; offset += 4) {
-    const band = columns.slice(offset, offset + 4);
-    const table = element("table", "recipe-chart");
-    const head = table.createTHead();
-    const row = head.insertRow();
-    const names = [ui("Component", "Élément"), ui("Ingredient", "Ingrédient"), ui("Weight", "Poids"),
-      ...band.map((_, i) => ui("Action ", "Action ") + (offset + i + 1))];
-    for (const name of names) {
-      const th = element("th", null, name);
-      th.scope = "col";
-      row.append(th);
-    }
-    const body = table.createTBody();
-    const visible = rows.filter(({ group }) => group.ingredients.some(ingredient => band.some(col => col.has(ingredient.id))));
-    visible.forEach(({ ingredient, group }, rowIndex) => {
-      const tr = body.insertRow();
-      tr.className = `tone-${group.tone}`;
-      if (group !== visible[rowIndex - 1]?.group) {
-        tr.classList.add("component-start");
-        const cell = element("th", "chart-group", group.title);
-        cell.rowSpan = group.ingredients.length;
-        tr.append(cell);
-      }
-      const name = element("th", "chart-ingredient", ingredient.name);
-      name.scope = "row";
-      const amount = element("td", "chart-amount");
-      amountRows.push({ ingredient, amount });
-      tr.append(name, amount);
-      for (const col of band) {
-        const action = col.get(ingredient.id);
-        if (rowIndex && col.get(visible[rowIndex - 1].ingredient.id) === action) continue;
-        let end = rowIndex + 1;
-        while (end < visible.length && col.get(visible[end].ingredient.id) === action) end++;
-        const cell = element("td", action ? "chart-action" : "chart-idle");
-        cell.rowSpan = end - rowIndex;
-        for (const step of action?.steps ?? []) {
-          const link = element("a", null, `${stepNumbers.get(step.id)}. ${step.title}`);
-          link.href = `#step-${step.id}`;
-          cell.append(link);
-        }
-        tr.append(cell);
-      }
-    });
-    const scroll = element("div", "chart-scroll");
-    scroll.tabIndex = 0;
-    scroll.setAttribute("role", "region");
-    scroll.setAttribute("aria-label", ui("Ingredient and action chart", "Tableau des ingrédients et des actions"));
-    scroll.append(table);
-    container.append(scroll);
+  if (!columns.length) return;
+  const table = element("table", "recipe-chart");
+  const head = table.createTHead();
+  const row = head.insertRow();
+  const names = [ui("Component", "Élément"), ui("Ingredient", "Ingrédient"), ui("Weight", "Poids"),
+    ...columns.map((_, i) => `Action ${i + 1}`)];
+  for (const name of names) {
+    const th = element("th", null, name);
+    th.scope = "col";
+    row.append(th);
   }
+  const body = table.createTBody();
+  rows.forEach(({ ingredient, group }, rowIndex) => {
+    const tr = body.insertRow();
+    tr.className = `tone-${group.tone}`;
+    if (group !== rows[rowIndex - 1]?.group) {
+      tr.classList.add("component-start");
+      const cell = element("th", "chart-group", group.title);
+      cell.rowSpan = group.ingredients.length;
+      tr.append(cell);
+    }
+    const name = element("th", "chart-ingredient", ingredient.name);
+    name.scope = "row";
+    const amount = element("td", "chart-amount");
+    amountRows.push({ ingredient, amount });
+    tr.append(name, amount);
+    for (const col of columns) {
+      const action = col.get(ingredient.id);
+      if (rowIndex && col.get(rows[rowIndex - 1].ingredient.id) === action) continue;
+      let end = rowIndex + 1;
+      while (end < rows.length && col.get(rows[end].ingredient.id) === action) end++;
+      const cell = element("td", action ? "chart-action" : "chart-idle");
+      cell.rowSpan = end - rowIndex;
+      for (const step of action?.steps ?? []) {
+        const link = element("a", null, `${stepNumbers.get(step.id)}. ${step.title}`);
+        link.href = `#step-${step.id}`;
+        cell.append(link);
+      }
+      tr.append(cell);
+    }
+  });
+  const scroll = element("div", "chart-scroll");
+  scroll.tabIndex = 0;
+  scroll.setAttribute("role", "region");
+  scroll.setAttribute("aria-label", ui("Ingredient and action chart", "Tableau des ingrédients et des actions"));
+  scroll.append(table);
+  container.append(scroll);
 }
 
 export function pills(stage) {

@@ -90,6 +90,11 @@
 .chart-action a { display: block; text-decoration-color: #b4a28c; }
 .chart-action a + a { margin-top: .45rem; }
 .chart-idle { background: #eadfcb; }
+@media screen {
+  .chart-action { min-width: 6rem; }
+  .recipe-chart .chart-ingredient { width: 10rem; }
+  .chart-ingredient, .recipe-chart thead th:nth-child(2) { position: sticky; left: 0; z-index: 1; }
+}
 .ingredient:has(.ingredient-volume:not([hidden])) { grid-template-columns: auto fit-content(44%) minmax(0, 1fr) auto; }
 .ingredient-volume { background: var(--sage); color: var(--green); padding: .12rem .48rem; border-radius: 1rem; align-self: baseline; font-size: .8rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .step-illustration img { aspect-ratio: 4 / 3; }
@@ -159,6 +164,7 @@
   .timeline a { font: 700 8pt/1.15 var(--body); margin-bottom: 1pt; text-decoration: none; }
   .timeline small { margin-top: 1pt; }
   .timeline-legend { margin: 2pt 0; font-size: 7pt; }
+  #recipe-plan { break-inside: avoid; }
   .chart-setup, .chart-scroll { border: .75pt solid var(--category-ink); border-radius: 0; }
   .chart-setup { padding: 3pt 5pt; background: #fff; }
   .chart-setup p, .chart-setup .setup-fact { font-size: 8pt; }
