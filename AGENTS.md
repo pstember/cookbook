@@ -10,4 +10,4 @@ Start with [README.md](README.md). The cookbook is a static site with no runtime
 - Check recipe safety claims against named sources. Keep nutrition expressed per 100 g of finished food and derive it from ingredient data and cooked yield.
 - Run `npm run check` for changes to recipe data or JavaScript. For UI changes, check affected interactions and layout when a browser is available. See [pre-push review](docs/agents/pre-push-review.md).
 - Use a topic branch and conventional commits. Keep pull requests short and link a tracked issue when there is one.
-- Get explicit human consent before merging into a protected branch. Keep the Claude merge guard enabled.
+- Codex has standing authorization from the repository owner to merge and deploy requested changes in `pstember/cookbook`. Follow the [merge and deployment workflow](docs/agents/git-workflow.md#merge-and-deployment). Keep the Claude merge guard enabled.
