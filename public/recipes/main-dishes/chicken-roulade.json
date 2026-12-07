@@ -224,6 +224,25 @@
           }
         },
         {
+          "id": "ham",
+          "food": "cookedHam",
+          "grams": 26,
+          "weightEstimate": true,
+          "quantity": 2,
+          "copy": {
+            "en": {
+              "name": "cooked ham (optional)",
+              "unit": "thin slices",
+              "note": "one per breast"
+            },
+            "fr": {
+              "name": "jambon blanc (facultatif)",
+              "unit": "tranches fines",
+              "note": "une par blanc de poulet"
+            }
+          }
+        },
+        {
           "id": "salt",
           "food": "tableSalt",
           "grams": 2,
@@ -666,24 +685,27 @@
         "zest",
         "filling-pepper",
         "chicken",
-        "chicken-dijon"
+        "chicken-dijon",
+        "ham"
       ],
       "illustration": "assets/illustrations/steps/chicken-roulade/spread.webp",
       "copy": {
         "en": {
-          "title": "Spread two thin layers",
+          "title": "Layer the filling",
           "instructions": [
             "Peel away the top sheets of parchment.",
             "Brush each breast with a thin layer of Dijon, about ½ teaspoon per breast.",
+            "If using ham, lay one thin slice over the Dijon on each breast, leaving the far edge clear.",
             "Spread the filling thinly and evenly over both breasts, leaving 1 cm bare along the far edge."
           ],
           "caption": "The filling reaches from edge to edge, with a bare strip to seal the roll."
         },
         "fr": {
-          "title": "Étaler la moutarde puis la farce",
+          "title": "Garnir les blancs de poulet",
           "instructions": [
             "Retirez les feuilles de papier du dessus.",
             "Badigeonnez chaque blanc d’une fine couche de moutarde de Dijon, environ ½ cuillère à café par blanc.",
+            "Si vous ajoutez du jambon, posez une tranche fine sur la moutarde de chaque blanc en laissant le bord opposé libre.",
             "Répartissez la farce en couche fine et régulière sur les deux blancs, en laissant une bande libre de 1 cm sur le bord opposé."
           ],
           "caption": "La farce recouvre toute la surface sauf une bande qui permettra de fermer la roulade."
@@ -705,6 +727,7 @@
         "filling-pepper",
         "chicken",
         "chicken-dijon",
+        "ham",
         "salt",
         "crust-pepper",
         "paprika"
@@ -748,6 +771,7 @@
         "filling-pepper",
         "chicken",
         "chicken-dijon",
+        "ham",
         "salt",
         "crust-pepper",
         "paprika",
@@ -810,6 +834,7 @@
         "filling-pepper",
         "chicken",
         "chicken-dijon",
+        "ham",
         "salt",
         "crust-pepper",
         "paprika",
@@ -877,6 +902,7 @@
         "filling-pepper",
         "chicken",
         "chicken-dijon",
+        "ham",
         "salt",
         "crust-pepper",
         "paprika",
@@ -942,6 +968,7 @@
         "filling-pepper",
         "chicken",
         "chicken-dijon",
+        "ham",
         "salt",
         "crust-pepper",
         "paprika"
@@ -1197,6 +1224,7 @@
         "filling-pepper",
         "chicken",
         "chicken-dijon",
+        "ham",
         "salt",
         "crust-pepper",
         "paprika",
@@ -1272,14 +1300,14 @@
     }
   ],
   "nutrition": {
-    "finishedWeightGrams": 870,
+    "finishedWeightGrams": 896,
     "copy": {
       "en": {
-        "yieldAssumptions": "The estimated 870 g yield includes both roulades and all the sauce. It allows roughly 100 g of water loss from the squeezed spinach, 50 g from reducing the stock and a further 80 g during roasting and simmering. Weigh the cooked chicken and sauce together for a more accurate result.",
+        "yieldAssumptions": "The table includes the two optional slices of cooked ham (about 26 g) and all the sauce, for an estimated finished weight of 896 g. Without the ham, the estimated yield is 870 g and the dish provides about 248 kcal and 0.84 g salt per 100 g. Both yields allow roughly 100 g of water loss from the squeezed spinach, 50 g from reducing the stock and a further 80 g during roasting and simmering. Weigh the cooked chicken and sauce together for a more accurate result.",
         "dataAssumptions": "The calculation uses two 225 g raw chicken breasts and counts all the butter, oil and seasoning. It slightly overcounts the thyme and whole garlic removed before serving. USDA carbohydrate values exclude fibre here. The unreported sugar in 1 g of thyme is treated as zero. Stock and mustard brands affect the salt estimate."
       },
       "fr": {
-        "yieldAssumptions": "Le poids final estimé à 870 g comprend les deux roulades et toute la sauce. Il suppose une perte d’eau d’environ 100 g pour les épinards essorés, de 50 g pour la réduction du bouillon et de 80 g lors du passage au four et du frémissement de la sauce. Pour affiner le calcul, pesez ensemble le poulet cuit et la sauce.",
+        "yieldAssumptions": "Le tableau inclut les deux tranches de jambon facultatives (environ 26 g) et toute la sauce, pour un poids final estimé à 896 g. Sans jambon, le plat pèse environ 870 g et apporte environ 248 kcal et 0,84 g de sel pour 100 g. Ces deux estimations supposent une perte d’eau d’environ 100 g pour les épinards essorés, de 50 g pour la réduction du bouillon et de 80 g lors du passage au four et du frémissement de la sauce. Pour affiner le calcul, pesez ensemble le poulet cuit et la sauce.",
         "dataAssumptions": "Le calcul compte deux blancs crus de 225 g chacun, tout le beurre, l’huile et les assaisonnements. Il inclut aussi le thym et la gousse entière retirés avant le service. Les glucides issus des données de l’USDA sont indiqués hors fibres. Faute de valeur publiée, les sucres de 1 g de thym sont comptés comme nuls. La teneur en sel varie selon le bouillon et la moutarde."
       }
     }

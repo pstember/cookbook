@@ -89,6 +89,12 @@ export const foodData = {
     url: "https://fdc.nal.usda.gov/food-details/171077/nutrients",
     kj: 501, kcal: 120, fat: 2.62, saturates: 0.563, carbs: 0, sugars: 0, fibre: 0, protein: 22.5, salt: 0.1125,
   },
+  cookedHam: {
+    source: "USDA FoodData Central · lean sliced deli ham",
+    sourceFr: "USDA FoodData Central · jambon cuit maigre en tranches",
+    url: "https://fdc.nal.usda.gov/food-details/173863/nutrients",
+    kj: 446, kcal: 107, fat: 4.04, saturates: 1.227, carbs: 0.7, sugars: 0, fibre: 0, protein: 16.85, salt: 945 * 0.0025,
+  },
   spinach: {
     source: "USDA FoodData Central · raw spinach",
     sourceFr: "USDA FoodData Central · épinards crus",
