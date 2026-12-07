@@ -1,0 +1,1374 @@
+{
+  "$schema": "../recipe.schema.json",
+  "schemaVersion": 1,
+  "id": "chicken-roulade",
+  "category": "Main dishes",
+  "thumbnail": "assets/illustrations/recipes/chicken-roulade.webp",
+  "image": {
+    "src": "assets/illustrations/recipes/chicken-roulade.webp",
+    "copy": {
+      "en": {
+        "alt": "Slices of golden chicken with a spinach spiral on lemon and Dijon cream."
+      },
+      "fr": {
+        "alt": "Tranches de poulet doré en spirale aux épinards sur une crème au citron et à la moutarde."
+      }
+    }
+  },
+  "servings": 2,
+  "times": [
+    {
+      "icon": "oven",
+      "highlight": "cook",
+      "copy": {
+        "en": {
+          "label": "Cook",
+          "value": "15–20 min in the oven, plus hob time"
+        },
+        "fr": {
+          "label": "Cuisson",
+          "value": "15 à 20 min au four, plus la cuisson à la poêle"
+        }
+      }
+    },
+    {
+      "icon": "clock",
+      "highlight": "rest",
+      "copy": {
+        "en": {
+          "label": "Rest",
+          "value": "At least 5 min"
+        },
+        "fr": {
+          "label": "Repos",
+          "value": "Au moins 5 min"
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "tone": "green",
+      "ingredients": [
+        {
+          "id": "spinach",
+          "food": "spinach",
+          "grams": 150,
+          "copy": {
+            "en": {
+              "name": "fresh spinach",
+              "note": "weigh before wilting"
+            },
+            "fr": {
+              "name": "épinards frais",
+              "note": "peser avant cuisson"
+            }
+          }
+        },
+        {
+          "id": "filling-butter",
+          "food": "butter",
+          "grams": 5,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "unsalted butter",
+              "note": "a small knob for softening the garlic"
+            },
+            "fr": {
+              "name": "beurre doux",
+              "note": "une noisette pour faire revenir l’ail"
+            }
+          }
+        },
+        {
+          "id": "filling-garlic",
+          "food": "garlic",
+          "grams": 3,
+          "weightEstimate": true,
+          "quantity": 1,
+          "copy": {
+            "en": {
+              "name": "garlic",
+              "note": "finely chopped",
+              "unit": "clove"
+            },
+            "fr": {
+              "name": "ail",
+              "note": "finement haché",
+              "unit": "gousse"
+            }
+          }
+        },
+        {
+          "id": "philadelphia",
+          "food": "philadelphia",
+          "grams": 100,
+          "copy": {
+            "en": {
+              "name": "Philadelphia Original cream cheese"
+            },
+            "fr": {
+              "name": "fromage frais Philadelphia Original"
+            }
+          }
+        },
+        {
+          "id": "filling-parmesan",
+          "food": "parmesan",
+          "grams": 25,
+          "copy": {
+            "en": {
+              "name": "Parmesan",
+              "note": "finely grated"
+            },
+            "fr": {
+              "name": "parmesan",
+              "note": "râpé finement"
+            }
+          }
+        },
+        {
+          "id": "tomatoes",
+          "food": "sunDriedTomatoes",
+          "grams": 30,
+          "copy": {
+            "en": {
+              "name": "sun-dried tomatoes in oil",
+              "note": "drained weight, finely chopped"
+            },
+            "fr": {
+              "name": "tomates séchées à l’huile",
+              "note": "poids égoutté, finement hachées"
+            }
+          }
+        },
+        {
+          "id": "zest",
+          "food": "zest",
+          "grams": 3,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "lemon zest",
+              "note": "finely grated zest of ½ lemon"
+            },
+            "fr": {
+              "name": "zeste de citron",
+              "note": "zeste de ½ citron, râpé finement"
+            }
+          }
+        },
+        {
+          "id": "filling-pepper",
+          "food": "blackPepper",
+          "grams": 0.3,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "black pepper",
+              "note": "a few grinds, to taste"
+            },
+            "fr": {
+              "name": "poivre noir",
+              "note": "quelques tours de moulin, selon le goût"
+            }
+          }
+        }
+      ],
+      "copy": {
+        "en": {
+          "title": "Spinach filling"
+        },
+        "fr": {
+          "title": "Farce aux épinards"
+        }
+      }
+    },
+    {
+      "tone": "yellow",
+      "ingredients": [
+        {
+          "id": "chicken",
+          "food": "chickenBreast",
+          "grams": 450,
+          "weightEstimate": true,
+          "quantity": 2,
+          "copy": {
+            "en": {
+              "name": "skinless, boneless chicken breasts",
+              "note": "two large breasts, about 225 g each"
+            },
+            "fr": {
+              "name": "blancs de poulet sans peau ni os",
+              "note": "deux gros blancs d’environ 225 g chacun"
+            }
+          }
+        },
+        {
+          "id": "chicken-dijon",
+          "food": "dijon",
+          "grams": 5,
+          "weightEstimate": true,
+          "quantity": 1,
+          "volumeMl": 5,
+          "copy": {
+            "en": {
+              "name": "Dijon mustard",
+              "unit": "tsp"
+            },
+            "fr": {
+              "name": "moutarde de Dijon",
+              "unit": "c. à café"
+            }
+          }
+        },
+        {
+          "id": "salt",
+          "food": "tableSalt",
+          "grams": 2,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "fine salt",
+              "note": "suggested amount, to taste"
+            },
+            "fr": {
+              "name": "sel fin",
+              "note": "quantité indicative, selon le goût"
+            }
+          }
+        },
+        {
+          "id": "crust-pepper",
+          "food": "blackPepper",
+          "grams": 0.3,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "black pepper",
+              "note": "a few grinds, to taste"
+            },
+            "fr": {
+              "name": "poivre noir",
+              "note": "quelques tours de moulin, selon le goût"
+            }
+          }
+        },
+        {
+          "id": "paprika",
+          "food": "paprika",
+          "grams": 1,
+          "weightEstimate": true,
+          "quantity": "½",
+          "copy": {
+            "en": {
+              "name": "sweet paprika",
+              "unit": "tsp"
+            },
+            "fr": {
+              "name": "paprika doux",
+              "unit": "c. à café"
+            }
+          }
+        },
+        {
+          "id": "oil",
+          "food": "oliveOil",
+          "grams": 13.5,
+          "weightEstimate": true,
+          "quantity": 1,
+          "volumeMl": 15,
+          "copy": {
+            "en": {
+              "name": "olive oil",
+              "unit": "tbsp"
+            },
+            "fr": {
+              "name": "huile d’olive",
+              "unit": "c. à soupe"
+            }
+          }
+        },
+        {
+          "id": "basting-butter",
+          "food": "butter",
+          "grams": 20,
+          "copy": {
+            "en": {
+              "name": "unsalted butter"
+            },
+            "fr": {
+              "name": "beurre doux"
+            }
+          }
+        },
+        {
+          "id": "basting-garlic",
+          "food": "garlic",
+          "grams": 3,
+          "weightEstimate": true,
+          "quantity": 1,
+          "copy": {
+            "en": {
+              "name": "garlic",
+              "note": "crushed once, left whole",
+              "unit": "clove"
+            },
+            "fr": {
+              "name": "ail",
+              "note": "écrasée du plat du couteau, laissée entière",
+              "unit": "gousse"
+            }
+          }
+        },
+        {
+          "id": "thyme",
+          "food": "thyme",
+          "grams": 1,
+          "weightEstimate": true,
+          "quantity": 2,
+          "copy": {
+            "en": {
+              "name": "fresh thyme",
+              "unit": "sprigs"
+            },
+            "fr": {
+              "name": "thym frais",
+              "unit": "brins"
+            }
+          }
+        }
+      ],
+      "copy": {
+        "en": {
+          "title": "Chicken & thyme butter"
+        },
+        "fr": {
+          "title": "Poulet et beurre au thym"
+        }
+      }
+    },
+    {
+      "tone": "blue",
+      "ingredients": [
+        {
+          "id": "sauce-butter",
+          "food": "butter",
+          "grams": 10,
+          "copy": {
+            "en": {
+              "name": "unsalted butter"
+            },
+            "fr": {
+              "name": "beurre doux"
+            }
+          }
+        },
+        {
+          "id": "sauce-garlic",
+          "food": "garlic",
+          "grams": 3,
+          "weightEstimate": true,
+          "quantity": 1,
+          "copy": {
+            "en": {
+              "name": "garlic",
+              "note": "minced",
+              "unit": "clove"
+            },
+            "fr": {
+              "name": "ail",
+              "note": "finement hachée",
+              "unit": "gousse"
+            }
+          }
+        },
+        {
+          "id": "stock",
+          "food": "chickenStock",
+          "grams": 100,
+          "weightEstimate": true,
+          "quantity": 100,
+          "copy": {
+            "en": {
+              "name": "chicken stock",
+              "note": "ready to use, made without wine"
+            },
+            "fr": {
+              "name": "bouillon de volaille",
+              "note": "prêt à l’emploi, sans vin"
+            }
+          },
+          "unit": "ml"
+        },
+        {
+          "id": "cream",
+          "food": "doubleCream",
+          "grams": 141,
+          "weightEstimate": true,
+          "quantity": 150,
+          "copy": {
+            "en": {
+              "name": "double cream"
+            },
+            "fr": {
+              "name": "crème double"
+            }
+          },
+          "unit": "ml"
+        },
+        {
+          "id": "sauce-dijon",
+          "food": "dijon",
+          "grams": 5,
+          "weightEstimate": true,
+          "quantity": 1,
+          "volumeMl": 5,
+          "copy": {
+            "en": {
+              "name": "Dijon mustard",
+              "unit": "tsp"
+            },
+            "fr": {
+              "name": "moutarde de Dijon",
+              "unit": "c. à café"
+            }
+          }
+        },
+        {
+          "id": "sauce-parmesan",
+          "food": "parmesan",
+          "grams": 20,
+          "copy": {
+            "en": {
+              "name": "Parmesan",
+              "note": "finely grated"
+            },
+            "fr": {
+              "name": "parmesan",
+              "note": "râpé finement"
+            }
+          }
+        },
+        {
+          "id": "juice",
+          "food": "juice",
+          "grams": 10,
+          "weightEstimate": true,
+          "quantity": 2,
+          "volumeMl": 10,
+          "copy": {
+            "en": {
+              "name": "fresh lemon juice",
+              "unit": "tsp"
+            },
+            "fr": {
+              "name": "jus de citron frais",
+              "unit": "c. à café"
+            }
+          }
+        },
+        {
+          "id": "sauce-pepper",
+          "food": "blackPepper",
+          "grams": 0.3,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "black pepper",
+              "note": "a few grinds, to taste"
+            },
+            "fr": {
+              "name": "poivre noir",
+              "note": "quelques tours de moulin, selon le goût"
+            }
+          }
+        }
+      ],
+      "copy": {
+        "en": {
+          "title": "Lemon & Dijon pan sauce"
+        },
+        "fr": {
+          "title": "Sauce au citron et à la moutarde de Dijon"
+        }
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "wilt",
+      "activity": "cooking",
+      "tone": "green",
+      "uses": [
+        "spinach"
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/wilt.webp",
+      "copy": {
+        "en": {
+          "title": "Wilt the spinach",
+          "heat": "Medium hob",
+          "instructions": [
+            "Put the rinsed spinach in a frying pan with the water clinging to the leaves.",
+            "Turn the leaves over medium heat until they have all wilted."
+          ],
+          "caption": "The leaves soften and collapse."
+        },
+        "fr": {
+          "title": "Faire tomber les épinards",
+          "heat": "Feu moyen",
+          "instructions": [
+            "Déposez les épinards rincés dans une poêle, encore humides.",
+            "Remuez à feu moyen jusqu’à ce que toutes les feuilles soient tombées."
+          ],
+          "caption": "Les feuilles s’assouplissent et perdent leur volume."
+        }
+      }
+    },
+    {
+      "id": "squeeze-spinach",
+      "activity": "prep",
+      "tone": "green",
+      "uses": [
+        "spinach"
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/squeeze-spinach.webp",
+      "copy": {
+        "en": {
+          "title": "Squeeze the spinach dry",
+          "instructions": [
+            "Tip the spinach into a sieve to cool.",
+            "Squeeze the cooled leaves in handfuls until no more water drips out.",
+            "Chop the spinach finely."
+          ],
+          "caption": "Squeeze out the last drops over a bowl."
+        },
+        "fr": {
+          "title": "Essorer les épinards",
+          "instructions": [
+            "Versez les épinards dans une passoire pour les laisser refroidir.",
+            "Pressez les feuilles refroidies par poignées jusqu’à ce que l’eau cesse de couler.",
+            "Hachez finement les épinards."
+          ],
+          "caption": "Pressez les feuilles au-dessus d’un bol pour en extraire les dernières gouttes."
+        }
+      }
+    },
+    {
+      "id": "soften-garlic",
+      "activity": "cooking",
+      "tone": "green",
+      "uses": [
+        "filling-butter",
+        "filling-garlic"
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/soften-garlic.webp",
+      "copy": {
+        "en": {
+          "title": "Soften the filling garlic",
+          "heat": "Low hob",
+          "instructions": [
+            "Melt the small knob of butter over low heat.",
+            "Gently fry the chopped garlic until fragrant and still pale."
+          ],
+          "caption": "The garlic stays pale in the butter."
+        },
+        "fr": {
+          "title": "Faire revenir l’ail de la farce",
+          "heat": "Feu doux",
+          "instructions": [
+            "Faites fondre la noisette de beurre à feu doux.",
+            "Faites revenir doucement l’ail haché jusqu’à ce qu’il parfume le beurre, en le gardant blond pâle."
+          ],
+          "caption": "L’ail reste pâle dans le beurre."
+        }
+      }
+    },
+    {
+      "id": "mix-filling",
+      "activity": "prep",
+      "tone": "green",
+      "uses": [
+        "spinach",
+        "filling-butter",
+        "filling-garlic",
+        "philadelphia",
+        "filling-parmesan",
+        "tomatoes",
+        "zest",
+        "filling-pepper"
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/mix-filling.webp",
+      "copy": {
+        "en": {
+          "title": "Mix the filling",
+          "instructions": [
+            "Scrape the softened garlic and its butter into a bowl.",
+            "Mix in the Philadelphia, chopped spinach, filling Parmesan, tomatoes and lemon zest.",
+            "Season with black pepper."
+          ],
+          "caption": "Small flecks of spinach and tomato run through the cream cheese."
+        },
+        "fr": {
+          "title": "Mélanger la farce",
+          "instructions": [
+            "Versez l’ail et son beurre dans un bol.",
+            "Incorporez le Philadelphia, les épinards hachés, le parmesan de la farce, les tomates et le zeste de citron.",
+            "Poivrez au moulin."
+          ],
+          "caption": "Les épinards et les tomates se répartissent dans le fromage frais."
+        }
+      }
+    },
+    {
+      "id": "flatten",
+      "activity": "prep",
+      "tone": "yellow",
+      "uses": [
+        "chicken"
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/flatten.webp",
+      "copy": {
+        "en": {
+          "title": "Butterfly and flatten the chicken",
+          "instructions": [
+            "Slice each breast horizontally from the thick side, leaving the opposite edge joined.",
+            "Open each breast like a book.",
+            "Lay it between two sheets of baking parchment.",
+            "Gently pound the thick spots with the flat face of a meat mallet until the whole sheet is about 5 mm thick."
+          ],
+          "caption": "An even sheet of chicken will roll into several layers."
+        },
+        "fr": {
+          "title": "Ouvrir les blancs en portefeuille",
+          "instructions": [
+            "Incisez chaque blanc à l’horizontale en partant du côté épais et en gardant le bord opposé attaché.",
+            "Ouvrez chaque blanc comme un livre.",
+            "Glissez-le entre deux feuilles de papier cuisson.",
+            "Aplatissez doucement les parties épaisses avec le côté plat d’un maillet pour obtenir une épaisseur régulière d’environ 5 mm."
+          ],
+          "caption": "Une escalope fine et régulière permet de former plusieurs tours."
+        }
+      }
+    },
+    {
+      "id": "spread",
+      "activity": "prep",
+      "tone": "green",
+      "uses": [
+        "spinach",
+        "filling-butter",
+        "filling-garlic",
+        "philadelphia",
+        "filling-parmesan",
+        "tomatoes",
+        "zest",
+        "filling-pepper",
+        "chicken",
+        "chicken-dijon"
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/spread.webp",
+      "copy": {
+        "en": {
+          "title": "Spread two thin layers",
+          "instructions": [
+            "Peel away the top sheets of parchment.",
+            "Brush each breast with a thin layer of Dijon, about ½ teaspoon per breast.",
+            "Spread the filling thinly and evenly over both breasts, leaving 1 cm bare along the far edge."
+          ],
+          "caption": "The filling reaches from edge to edge, with a bare strip to seal the roll."
+        },
+        "fr": {
+          "title": "Étaler la moutarde puis la farce",
+          "instructions": [
+            "Retirez les feuilles de papier du dessus.",
+            "Badigeonnez chaque blanc d’une fine couche de moutarde de Dijon, environ ½ cuillère à café par blanc.",
+            "Répartissez la farce en couche fine et régulière sur les deux blancs, en laissant une bande libre de 1 cm sur le bord opposé."
+          ],
+          "caption": "La farce recouvre toute la surface sauf une bande qui permettra de fermer la roulade."
+        }
+      }
+    },
+    {
+      "id": "roll",
+      "activity": "prep",
+      "tone": "yellow",
+      "uses": [
+        "spinach",
+        "filling-butter",
+        "filling-garlic",
+        "philadelphia",
+        "filling-parmesan",
+        "tomatoes",
+        "zest",
+        "filling-pepper",
+        "chicken",
+        "chicken-dijon",
+        "salt",
+        "crust-pepper",
+        "paprika"
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/roll.webp",
+      "copy": {
+        "en": {
+          "title": "Roll tightly and tie",
+          "instructions": [
+            "Tuck the near short edge of each breast over the filling to start a small, tight coil.",
+            "Roll towards the bare edge, keeping the layers snug.",
+            "Tie each roulade at intervals with kitchen string to hold the seam closed.",
+            "Season the outside with salt, black pepper and paprika."
+          ],
+          "caption": "Loops of string keep the rolled breasts closed."
+        },
+        "fr": {
+          "title": "Rouler et ficeler",
+          "instructions": [
+            "Rabattez le petit côté le plus proche sur la farce pour amorcer une spirale serrée.",
+            "Roulez vers le bord libre en maintenant les couches bien serrées.",
+            "Ficelez chaque roulade à intervalles réguliers pour la maintenir fermée.",
+            "Assaisonnez l’extérieur de sel, de poivre noir et de paprika."
+          ],
+          "caption": "La ficelle maintient les blancs bien enroulés."
+        }
+      }
+    },
+    {
+      "id": "sear",
+      "activity": "cooking",
+      "tone": "yellow",
+      "uses": [
+        "spinach",
+        "filling-butter",
+        "filling-garlic",
+        "philadelphia",
+        "filling-parmesan",
+        "tomatoes",
+        "zest",
+        "filling-pepper",
+        "chicken",
+        "chicken-dijon",
+        "salt",
+        "crust-pepper",
+        "paprika",
+        "oil"
+      ],
+      "duration": [
+        6,
+        8
+      ],
+      "timers": [
+        {
+          "minutes": 6,
+          "afterInstruction": 3,
+          "copy": {
+            "en": {
+              "label": "Check the crust"
+            },
+            "fr": {
+              "label": "Vérifier la coloration"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/sear.webp",
+      "copy": {
+        "en": {
+          "title": "Sear on all sides",
+          "heat": "Medium-high hob",
+          "instructions": [
+            "Heat the olive oil in the ovenproof frying pan over medium-high heat.",
+            "Set the roulades in the pan seam-side down.",
+            "Sear for 6–8 minutes in total, turning with tongs until golden all around."
+          ],
+          "caption": "Turn each roll to brown the sides as well as the seam."
+        },
+        "fr": {
+          "title": "Dorer sur toutes les faces",
+          "heat": "Feu moyen-vif",
+          "instructions": [
+            "Chauffez l’huile d’olive à feu moyen-vif dans la poêle allant au four.",
+            "Déposez les roulades dans la poêle, fermeture en dessous.",
+            "Faites dorer pendant 6 à 8 minutes en tout, en tournant les roulades à la pince pour colorer toutes les faces."
+          ],
+          "caption": "Tournez chaque roulade pour dorer les côtés comme la fermeture."
+        }
+      }
+    },
+    {
+      "id": "baste",
+      "activity": "cooking",
+      "tone": "yellow",
+      "uses": [
+        "spinach",
+        "filling-butter",
+        "filling-garlic",
+        "philadelphia",
+        "filling-parmesan",
+        "tomatoes",
+        "zest",
+        "filling-pepper",
+        "chicken",
+        "chicken-dijon",
+        "salt",
+        "crust-pepper",
+        "paprika",
+        "oil",
+        "basting-butter",
+        "basting-garlic",
+        "thyme"
+      ],
+      "duration": [
+        1,
+        2
+      ],
+      "timers": [
+        {
+          "minutes": 1,
+          "afterInstruction": 4,
+          "copy": {
+            "en": {
+              "label": "Check the basting butter"
+            },
+            "fr": {
+              "label": "Vérifier le beurre d’arrosage"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/baste.webp",
+      "copy": {
+        "en": {
+          "title": "Baste with thyme butter",
+          "heat": "Medium hob",
+          "instructions": [
+            "Lower the heat to medium.",
+            "Add the basting butter, crushed garlic clove and thyme sprigs.",
+            "Tilt the pan to pool the foaming butter.",
+            "Spoon the butter over the roulades for 1–2 minutes before roasting."
+          ],
+          "caption": "The spoon carries the garlic and thyme butter over the browned chicken."
+        },
+        "fr": {
+          "title": "Arroser de beurre au thym",
+          "heat": "Feu moyen",
+          "instructions": [
+            "Baissez à feu moyen.",
+            "Ajoutez le beurre de cuisson, la gousse d’ail écrasée et les brins de thym.",
+            "Inclinez la poêle pour rassembler le beurre mousseux.",
+            "Arrosez les roulades de beurre à la cuillère pendant 1 à 2 minutes avant de les enfourner."
+          ],
+          "caption": "Le beurre parfumé à l’ail et au thym nappe le poulet doré."
+        }
+      }
+    },
+    {
+      "id": "roast",
+      "activity": "cooking",
+      "tone": "yellow",
+      "uses": [
+        "spinach",
+        "filling-butter",
+        "filling-garlic",
+        "philadelphia",
+        "filling-parmesan",
+        "tomatoes",
+        "zest",
+        "filling-pepper",
+        "chicken",
+        "chicken-dijon",
+        "salt",
+        "crust-pepper",
+        "paprika",
+        "oil",
+        "basting-butter",
+        "basting-garlic",
+        "thyme"
+      ],
+      "duration": [
+        15,
+        20
+      ],
+      "timers": [
+        {
+          "minutes": 15,
+          "afterInstruction": 1,
+          "copy": {
+            "en": {
+              "label": "Probe both roulades"
+            },
+            "fr": {
+              "label": "Sonder les deux roulades"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/roast.webp",
+      "copy": {
+        "en": {
+          "title": "Roast to 75°C at the centre",
+          "heat": "180°C fan oven",
+          "instructions": [
+            "Roast in the preheated oven at 180°C fan for about 15–20 minutes.",
+            "At 15 minutes, insert a clean probe into the centre of the thickest part of each roulade.",
+            "Check that each centre holds at least 75°C for 30 seconds, cooking longer if needed."
+          ],
+          "caption": "Probe the centre of each roll."
+        },
+        "fr": {
+          "title": "Cuire au four jusqu’à 75 °C à cœur",
+          "heat": "Four à 180 °C, chaleur tournante",
+          "instructions": [
+            "Enfournez dans le four préchauffé à 180 °C chaleur tournante pour environ 15 à 20 minutes.",
+            "Au bout de 15 minutes, enfoncez une sonde propre au centre de la partie la plus épaisse de chaque roulade.",
+            "Vérifiez que chaque roulade atteint au moins 75 °C à cœur pendant 30 secondes, en prolongeant la cuisson si nécessaire."
+          ],
+          "caption": "Placez la sonde au cœur de chaque roulade."
+        }
+      }
+    },
+    {
+      "id": "rest",
+      "activity": "wait",
+      "tone": "yellow",
+      "uses": [
+        "spinach",
+        "filling-butter",
+        "filling-garlic",
+        "philadelphia",
+        "filling-parmesan",
+        "tomatoes",
+        "zest",
+        "filling-pepper",
+        "chicken",
+        "chicken-dijon",
+        "salt",
+        "crust-pepper",
+        "paprika"
+      ],
+      "duration": [
+        5,
+        5
+      ],
+      "timers": [
+        {
+          "minutes": 5,
+          "afterInstruction": 2,
+          "copy": {
+            "en": {
+              "label": "Minimum rest before slicing"
+            },
+            "fr": {
+              "label": "Repos minimum avant la découpe"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/rest.webp",
+      "copy": {
+        "en": {
+          "title": "Rest the roulades",
+          "wait": "Rest before slicing",
+          "instructions": [
+            "Lift the roulades onto a warm plate, leaving the pan juices, garlic and thyme in the pan.",
+            "Rest for at least 5 minutes before slicing, while you make the sauce."
+          ],
+          "caption": "Keep the twine on while the roulades rest."
+        },
+        "fr": {
+          "title": "Laisser reposer les roulades",
+          "wait": "Repos avant la découpe",
+          "instructions": [
+            "Déposez les roulades sur une assiette chaude en gardant le jus, l’ail et le thym dans la poêle.",
+            "Laissez reposer au moins 5 minutes avant de trancher, le temps de préparer la sauce."
+          ],
+          "caption": "Gardez la ficelle pendant le repos."
+        }
+      },
+      "durationMinimum": true
+    },
+    {
+      "id": "sauce-garlic",
+      "activity": "cooking",
+      "tone": "blue",
+      "uses": [
+        "oil",
+        "basting-butter",
+        "basting-garlic",
+        "thyme",
+        "sauce-butter",
+        "sauce-garlic"
+      ],
+      "during": "rest",
+      "duration": [
+        0.5,
+        0.5
+      ],
+      "timers": [
+        {
+          "minutes": 0.5,
+          "afterInstruction": 3,
+          "copy": {
+            "en": {
+              "label": "Add the stock"
+            },
+            "fr": {
+              "label": "Ajouter le bouillon"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/sauce-garlic.webp",
+      "copy": {
+        "en": {
+          "title": "Soften the sauce garlic",
+          "heat": "Low hob",
+          "instructions": [
+            "Set the same pan over low heat with its juices, crushed garlic and thyme.",
+            "Add the sauce butter and minced garlic.",
+            "Fry gently for 30 seconds, just until fragrant."
+          ],
+          "caption": "Fresh garlic softens in the buttery pan juices."
+        },
+        "fr": {
+          "title": "Faire revenir l’ail de la sauce",
+          "heat": "Feu doux",
+          "instructions": [
+            "Remettez la même poêle à feu doux avec le jus, la gousse écrasée et le thym.",
+            "Ajoutez le beurre de la sauce et l’ail finement haché.",
+            "Faites revenir doucement pendant 30 secondes, juste le temps de parfumer le beurre."
+          ],
+          "caption": "L’ail haché s’attendrit dans le beurre et le jus de cuisson."
+        }
+      }
+    },
+    {
+      "id": "deglaze",
+      "activity": "cooking",
+      "tone": "blue",
+      "uses": [
+        "oil",
+        "basting-butter",
+        "basting-garlic",
+        "thyme",
+        "sauce-butter",
+        "sauce-garlic",
+        "stock"
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/deglaze.webp",
+      "copy": {
+        "en": {
+          "title": "Deglaze with chicken stock",
+          "heat": "Medium-high hob",
+          "instructions": [
+            "Pour the stock into the pan.",
+            "Scrape the browned bits from the bottom with a wooden spoon.",
+            "Bubble over medium-high heat until the stock has reduced by half."
+          ],
+          "caption": "The stock lifts the golden-brown juices from the bottom of the pan."
+        },
+        "fr": {
+          "title": "Déglacer au bouillon de volaille",
+          "heat": "Feu moyen-vif",
+          "instructions": [
+            "Versez le bouillon dans la poêle.",
+            "Décollez les sucs avec une cuillère en bois.",
+            "Faites réduire à feu moyen-vif jusqu’à ce qu’il reste la moitié du bouillon."
+          ],
+          "caption": "Le bouillon dissout les sucs dorés au fond de la poêle."
+        }
+      }
+    },
+    {
+      "id": "simmer",
+      "activity": "cooking",
+      "tone": "blue",
+      "uses": [
+        "oil",
+        "basting-butter",
+        "basting-garlic",
+        "thyme",
+        "sauce-butter",
+        "sauce-garlic",
+        "stock",
+        "cream",
+        "sauce-dijon"
+      ],
+      "duration": [
+        3,
+        5
+      ],
+      "timers": [
+        {
+          "minutes": 3,
+          "afterInstruction": 3,
+          "copy": {
+            "en": {
+              "label": "Check the sauce on a spoon"
+            },
+            "fr": {
+              "label": "Vérifier si la sauce nappe la cuillère"
+            }
+          }
+        }
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/simmer.webp",
+      "copy": {
+        "en": {
+          "title": "Simmer the Dijon cream",
+          "heat": "Low hob",
+          "instructions": [
+            "Turn the heat down to low.",
+            "Stir in the double cream and the sauce Dijon.",
+            "Simmer gently for 3–5 minutes, until the sauce lightly coats the back of a spoon."
+          ],
+          "caption": "Small bubbles break around the edge of the cream."
+        },
+        "fr": {
+          "title": "Faire frémir la crème à la moutarde",
+          "heat": "Feu doux",
+          "instructions": [
+            "Baissez le feu.",
+            "Incorporez la crème double et la moutarde de Dijon réservée à la sauce.",
+            "Laissez frémir pendant 3 à 5 minutes, jusqu’à ce que la sauce nappe légèrement le dos d’une cuillère."
+          ],
+          "caption": "De petites bulles se forment sur les bords de la poêle."
+        }
+      }
+    },
+    {
+      "id": "finish-sauce",
+      "activity": "prep",
+      "tone": "blue",
+      "uses": [
+        "oil",
+        "basting-butter",
+        "basting-garlic",
+        "thyme",
+        "sauce-butter",
+        "sauce-garlic",
+        "stock",
+        "cream",
+        "sauce-dijon",
+        "sauce-parmesan",
+        "juice",
+        "sauce-pepper"
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/finish-sauce.webp",
+      "copy": {
+        "en": {
+          "title": "Finish with Parmesan and lemon",
+          "heat": "Off the heat",
+          "instructions": [
+            "Take the pan off the heat.",
+            "Lift out the thyme sprigs and the whole crushed garlic clove.",
+            "Stir in the sauce Parmesan until melted.",
+            "Stir in the lemon juice.",
+            "Season with black pepper to taste."
+          ],
+          "caption": "The finely grated Parmesan melts into the warm sauce."
+        },
+        "fr": {
+          "title": "Ajouter le parmesan et le citron hors du feu",
+          "heat": "Hors du feu",
+          "instructions": [
+            "Retirez la poêle du feu.",
+            "Retirez les brins de thym et la gousse d’ail entière.",
+            "Incorporez le parmesan de la sauce jusqu’à ce qu’il fonde.",
+            "Incorporez le jus de citron.",
+            "Poivrez selon votre goût."
+          ],
+          "caption": "Le parmesan finement râpé fond dans la sauce chaude."
+        }
+      }
+    },
+    {
+      "id": "serve",
+      "activity": "prep",
+      "tone": "oat",
+      "uses": [
+        "spinach",
+        "filling-butter",
+        "filling-garlic",
+        "philadelphia",
+        "filling-parmesan",
+        "tomatoes",
+        "zest",
+        "filling-pepper",
+        "chicken",
+        "chicken-dijon",
+        "salt",
+        "crust-pepper",
+        "paprika",
+        "oil",
+        "basting-butter",
+        "basting-garlic",
+        "thyme",
+        "sauce-butter",
+        "sauce-garlic",
+        "stock",
+        "cream",
+        "sauce-dijon",
+        "sauce-parmesan",
+        "juice",
+        "sauce-pepper"
+      ],
+      "illustration": "assets/illustrations/steps/chicken-roulade/serve.webp",
+      "copy": {
+        "en": {
+          "title": "Slice across the spiral",
+          "instructions": [
+            "Snip off all the string after the roulades have rested.",
+            "Cut each roulade crosswise into thick rounds with a sharp knife.",
+            "Spoon the sauce onto warm plates.",
+            "Arrange the slices on top, cut faces up so the spirals show."
+          ],
+          "caption": "Each slice reveals a ribbon of spinach and tomato inside the golden crust."
+        },
+        "fr": {
+          "title": "Trancher les roulades",
+          "instructions": [
+            "Retirez toute la ficelle après le repos des roulades.",
+            "Découpez chaque roulade en tranches épaisses avec un couteau bien aiguisé.",
+            "Répartissez la sauce sur des assiettes chaudes.",
+            "Disposez les tranches sur la sauce, face coupée vers le haut pour laisser voir les spirales."
+          ],
+          "caption": "Chaque tranche dévoile un ruban d’épinards et de tomates sous la croûte dorée."
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "copy": {
+        "en": {
+          "text": "Keep the filling thin all the way to the first turn. A thick ridge in the middle makes a pocket and pushes filling out as you roll."
+        },
+        "fr": {
+          "text": "Étalez la farce en couche fine dès le premier tour. Un amas au milieu forme une poche et fait déborder la farce quand vous roulez."
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "Cool leftovers in shallow containers before refrigerating."
+        },
+        "fr": {
+          "text": "Faites refroidir les restes dans des récipients peu profonds avant de les réfrigérer."
+        }
+      },
+      "source": {
+        "url": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+        "copy": {
+          "en": {
+            "label": "Food Standards Agency · Chilling leftovers"
+          },
+          "fr": {
+            "label": "Food Standards Agency · Conservation des restes"
+          }
+        }
+      }
+    }
+  ],
+  "nutrition": {
+    "finishedWeightGrams": 870,
+    "copy": {
+      "en": {
+        "yieldAssumptions": "The estimated 870 g yield includes both roulades and all the sauce. It allows roughly 100 g of water loss from the squeezed spinach, 50 g from reducing the stock and a further 80 g during roasting and simmering. Weigh the cooked chicken and sauce together for a more accurate result.",
+        "dataAssumptions": "The calculation uses two 225 g raw chicken breasts and counts all the butter, oil and seasoning. It slightly overcounts the thyme and whole garlic removed before serving. USDA carbohydrate values exclude fibre here. The unreported sugar in 1 g of thyme is treated as zero. Stock and mustard brands affect the salt estimate."
+      },
+      "fr": {
+        "yieldAssumptions": "Le poids final estimé à 870 g comprend les deux roulades et toute la sauce. Il suppose une perte d’eau d’environ 100 g pour les épinards essorés, de 50 g pour la réduction du bouillon et de 80 g lors du passage au four et du frémissement de la sauce. Pour affiner le calcul, pesez ensemble le poulet cuit et la sauce.",
+        "dataAssumptions": "Le calcul compte deux blancs crus de 225 g chacun, tout le beurre, l’huile et les assaisonnements. Il inclut aussi le thym et la gousse entière retirés avant le service. Les glucides issus des données de l’USDA sont indiqués hors fibres. Faute de valeur publiée, les sucres de 1 g de thym sont comptés comme nuls. La teneur en sel varie selon le bouillon et la moutarde."
+      }
+    }
+  },
+  "safety": {
+    "copy": {
+      "en": {
+        "title": "Checking the centre"
+      },
+      "fr": {
+        "title": "Vérifier la cuisson à cœur"
+      }
+    },
+    "notes": [
+      {
+        "copy": {
+          "en": {
+            "text": "Test both roulades, especially if one is thicker. Hold the probe in the centre to check for 75°C for 30 seconds."
+          },
+          "fr": {
+            "text": "Sondez les deux roulades, surtout si l’une est plus épaisse. Gardez la sonde au centre pour vérifier que la température y reste à 75 °C pendant 30 secondes."
+          }
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food",
+        "copy": {
+          "en": {
+            "label": "Food Standards Agency · Cooking temperatures and times"
+          },
+          "fr": {
+            "label": "Food Standards Agency · Températures et durées de cuisson"
+          }
+        }
+      }
+    ]
+  },
+  "storage": {
+    "copy": {
+      "en": {
+        "counter": "Refrigerate within 2 hours of cooking.",
+        "fridge": "Eat within 48 hours at 0–5°C."
+      },
+      "fr": {
+        "counter": "Réfrigérez dans les 2 heures suivant la cuisson.",
+        "fridge": "À consommer dans les 48 heures, en conservant le plat entre 0 et 5 °C."
+      }
+    }
+  },
+  "source": {
+    "copy": {
+      "en": {
+        "label": "The author’s recipe notes"
+      },
+      "fr": {
+        "label": "Carnet de recettes de l’auteur"
+      }
+    }
+  },
+  "copy": {
+    "en": {
+      "title": "Spinach & Philadelphia Chicken Roulades",
+      "description": "Each golden slice reveals a spiral of spinach, Parmesan and sun-dried tomato. Serve the slices on a pool of creamy lemon and Dijon pan sauce.",
+      "setup": [
+        "Preheat the fan oven to 180°C.",
+        "Use an ovenproof frying pan that fits both roulades side by side, kitchen string and a probe thermometer.",
+        "For the alcohol-free sauce, choose chicken stock made without wine and Dijon made with spirit vinegar."
+      ],
+      "allergens": [
+        "Milk (Philadelphia, Parmesan, butter and cream)",
+        "Mustard",
+        "Check the mustard and tomatoes for sulphites, and the stock for celery, wheat or other allergens."
+      ]
+    },
+    "fr": {
+      "title": "Roulades de poulet aux épinards et au Philadelphia",
+      "description": "Chaque tranche dorée dévoile une spirale d’épinards, de parmesan et de tomates séchées. Servez les roulades sur une crème au citron et à la moutarde de Dijon, préparée avec les sucs de cuisson.",
+      "setup": [
+        "Préchauffez le four à 180 °C en chaleur tournante.",
+        "Prévoyez une poêle allant au four assez grande pour les deux roulades, de la ficelle de cuisine et un thermomètre à sonde.",
+        "Pour une sauce sans alcool, choisissez un bouillon de volaille sans vin et une moutarde de Dijon au vinaigre d’alcool."
+      ],
+      "allergens": [
+        "Lait (Philadelphia, parmesan, beurre et crème)",
+        "Moutarde",
+        "Vérifiez les étiquettes de la moutarde et des tomates pour les sulfites, et celle du bouillon pour le céleri, le blé ou d’autres allergènes."
+      ]
+    }
+  }
+}
