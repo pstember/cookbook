@@ -1,0 +1,452 @@
+{
+  "$schema": "../recipe.schema.json",
+  "schemaVersion": 1,
+  "id": "american-pancakes",
+  "category": "Breakfast & brunch",
+  "image": {
+    "src": "assets/illustrations/recipes/american-pancakes.webp",
+    "copy": {
+      "en": {
+        "alt": "A stack of thick golden pancakes."
+      },
+      "fr": {
+        "alt": "Une pile de pancakes épais et dorés."
+      }
+    }
+  },
+  "groups": [
+    {
+      "tone": "yellow",
+      "copy": {
+        "en": {
+          "title": "Dry ingredients"
+        },
+        "fr": {
+          "title": "Ingrédients secs"
+        }
+      },
+      "ingredients": [
+        {
+          "id": "flour",
+          "grams": 150,
+          "copy": {
+            "en": {
+              "name": "plain flour"
+            },
+            "fr": {
+              "name": "de farine de blé"
+            }
+          }
+        },
+        {
+          "id": "baking-powder",
+          "grams": 6,
+          "copy": {
+            "en": {
+              "name": "baking powder (1½ tsp)"
+            },
+            "fr": {
+              "name": "de levure chimique (1½ c. à café)"
+            }
+          }
+        },
+        {
+          "id": "salt",
+          "grams": 0.3,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "fine salt (1 small pinch)"
+            },
+            "fr": {
+              "name": "de sel fin (1 petite pincée)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tone": "blue",
+      "copy": {
+        "en": {
+          "title": "Wet ingredients"
+        },
+        "fr": {
+          "title": "Ingrédients liquides"
+        }
+      },
+      "ingredients": [
+        {
+          "id": "milk",
+          "grams": 186,
+          "weightEstimate": true,
+          "quantity": 180,
+          "unit": "ml",
+          "copy": {
+            "en": {
+              "name": "milk"
+            },
+            "fr": {
+              "name": "de lait"
+            }
+          }
+        },
+        {
+          "id": "egg",
+          "grams": 50,
+          "weightEstimate": true,
+          "quantity": 1,
+          "copy": {
+            "en": {
+              "name": "egg, without shell"
+            },
+            "fr": {
+              "name": "d’œuf sans coquille"
+            }
+          }
+        },
+        {
+          "id": "butter",
+          "grams": 25,
+          "copy": {
+            "en": {
+              "name": "melted butter, lukewarm"
+            },
+            "fr": {
+              "name": "de beurre fondu tiède"
+            }
+          }
+        },
+        {
+          "id": "vanilla",
+          "grams": 0.2,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "vanilla extract (a few drops, optional)"
+            },
+            "fr": {
+              "name": "d’extrait de vanille (quelques gouttes, facultatif)"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "dry",
+      "tone": "yellow",
+      "activity": "prep",
+      "uses": [
+        "flour",
+        "baking-powder",
+        "salt"
+      ],
+      "illustration": "assets/illustrations/steps/american-pancakes/dry.webp",
+      "copy": {
+        "en": {
+          "title": "Mix the dry ingredients",
+          "caption": "Whisk right to the edges of the bowl.",
+          "instructions": [
+            "Put the flour, baking powder and salt in a bowl.",
+            "Whisk thoroughly to distribute the baking powder.",
+            "Make a well in the centre."
+          ]
+        },
+        "fr": {
+          "title": "Mélanger les ingrédients secs",
+          "caption": "Passez le fouet jusque sur les bords du saladier.",
+          "instructions": [
+            "Versez la farine, la levure chimique et le sel dans un saladier.",
+            "Mélangez au fouet pour bien répartir la levure.",
+            "Creusez un puits au centre."
+          ]
+        }
+      }
+    },
+    {
+      "id": "wet",
+      "tone": "blue",
+      "activity": "prep",
+      "uses": [
+        "milk",
+        "egg",
+        "butter",
+        "vanilla"
+      ],
+      "illustration": "assets/illustrations/steps/american-pancakes/wet.webp",
+      "copy": {
+        "en": {
+          "title": "Whisk the liquids",
+          "caption": "Pour the lukewarm butter in a thin stream.",
+          "instructions": [
+            "Beat the egg with the milk in a jug until no streaks of egg remain.",
+            "Add the vanilla if using.",
+            "Whisk in the melted butter gradually."
+          ]
+        },
+        "fr": {
+          "title": "Fouetter les liquides",
+          "caption": "Versez le beurre tiède en filet.",
+          "instructions": [
+            "Battez l’œuf avec le lait dans un pichet jusqu’à obtenir un mélange homogène.",
+            "Ajoutez la vanille si vous le souhaitez.",
+            "Incorporez progressivement le beurre fondu au fouet."
+          ]
+        }
+      }
+    },
+    {
+      "id": "batter",
+      "tone": "pink",
+      "activity": "prep",
+      "uses": [
+        "flour",
+        "baking-powder",
+        "salt",
+        "milk",
+        "egg",
+        "butter",
+        "vanilla"
+      ],
+      "illustration": "assets/illustrations/steps/american-pancakes/batter.webp",
+      "copy": {
+        "en": {
+          "title": "Fold gently and rest",
+          "caption": "A few small lumps can stay in the batter.",
+          "instructions": [
+            "Pour the liquid into the well.",
+            "Fold gently with a spatula just until the last streak of dry flour disappears.",
+            "Leave the batter undisturbed for 5 minutes before cooking."
+          ],
+          "wait": "5 min at room temperature"
+        },
+        "fr": {
+          "title": "Incorporer et laisser reposer",
+          "caption": "Quelques petits grumeaux peuvent rester dans la pâte.",
+          "instructions": [
+            "Versez les liquides dans le puits.",
+            "Incorporez-les délicatement à la spatule jusqu’à ce que la farine ne soit plus visible.",
+            "Laissez reposer la pâte 5 minutes sans la remuer avant la cuisson."
+          ],
+          "wait": "5 min à température ambiante"
+        }
+      },
+      "duration": [
+        5,
+        5
+      ],
+      "timers": [
+        {
+          "minutes": 5,
+          "afterInstruction": 3,
+          "copy": {
+            "en": {
+              "label": "Start the first pancake"
+            },
+            "fr": {
+              "label": "Cuire le premier pancake"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bubbles",
+      "tone": "pink",
+      "activity": "cooking",
+      "uses": [
+        "flour",
+        "baking-powder",
+        "salt",
+        "milk",
+        "egg",
+        "butter",
+        "vanilla"
+      ],
+      "illustration": "assets/illustrations/steps/american-pancakes/bubbles.webp",
+      "copy": {
+        "en": {
+          "title": "Watch for bubbles",
+          "caption": "Look for little holes that stay open near the edge.",
+          "instructions": [
+            "Pour about 60 g of batter into one spot in the warm pan without spreading it.",
+            "Cook for 1–2 minutes until bubbles burst on top and the rim looks dry.",
+            "Lift one edge to check that the underside is golden."
+          ],
+          "heat": "Medium heat",
+          "timing": "1–2 min per batch"
+        },
+        "fr": {
+          "title": "Guetter les bulles",
+          "caption": "De petits trous restent ouverts près du bord.",
+          "instructions": [
+            "Versez environ 60 g de pâte au même endroit dans la poêle chaude, sans l’étaler.",
+            "Laissez cuire 1 à 2 minutes, jusqu’à ce que les bulles éclatent et que le bord soit mat.",
+            "Soulevez un bord pour vérifier que le dessous est doré."
+          ],
+          "heat": "Feu moyen",
+          "timing": "1 à 2 min par fournée"
+        }
+      },
+      "duration": [
+        1,
+        2
+      ],
+      "durationPerBatch": true,
+      "timers": [
+        {
+          "minutes": 1,
+          "afterInstruction": 2,
+          "copy": {
+            "en": {
+              "label": "Check the bubbles and the base"
+            },
+            "fr": {
+              "label": "Vérifier les bulles et le dessous"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "flip",
+      "tone": "pink",
+      "activity": "cooking",
+      "uses": [
+        "flour",
+        "baking-powder",
+        "salt",
+        "milk",
+        "egg",
+        "butter",
+        "vanilla"
+      ],
+      "illustration": "assets/illustrations/steps/american-pancakes/flip.webp",
+      "copy": {
+        "en": {
+          "title": "Turn once",
+          "caption": "Lift the pancake gently to keep its thick, soft edge.",
+          "instructions": [
+            "Turn the pancake with a wide spatula.",
+            "Cook for another 1–2 minutes without pressing down, until golden and cooked through.",
+            "Split the first pancake to check that the centre is fluffy with no wet batter.",
+            "Transfer to a plate.",
+            "Repeat both sides with the remaining batter."
+          ],
+          "heat": "Medium heat",
+          "timing": "1–2 min per batch"
+        },
+        "fr": {
+          "title": "Retourner une seule fois",
+          "caption": "Soulevez le pancake délicatement pour préserver son épaisseur.",
+          "instructions": [
+            "Retournez le pancake avec une large spatule.",
+            "Poursuivez la cuisson 1 à 2 minutes sans appuyer, jusqu’à ce que le pancake soit doré et cuit à cœur.",
+            "Ouvrez le premier pancake pour vérifier que la mie est moelleuse, sans pâte crue au centre.",
+            "Déposez le pancake sur une assiette.",
+            "Faites cuire le reste de la pâte de la même façon sur les deux faces."
+          ],
+          "heat": "Feu moyen",
+          "timing": "1 à 2 min par fournée"
+        }
+      },
+      "duration": [
+        1,
+        2
+      ],
+      "durationPerBatch": true,
+      "timers": [
+        {
+          "minutes": 1,
+          "afterInstruction": 2,
+          "copy": {
+            "en": {
+              "label": "Check the second side"
+            },
+            "fr": {
+              "label": "Vérifier la seconde face"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "copy": {
+        "en": {
+          "text": "The quantities and five-minute rest come from our family recipe. Use the cooking times as a guide. The bubbles and dry edges tell you when to turn."
+        },
+        "fr": {
+          "text": "Les quantités et les cinq minutes de repos viennent de notre recette familiale. Les temps de cuisson sont indicatifs. Fiez-vous aux bulles et aux bords mats pour retourner les pancakes."
+        }
+      },
+      "source": {
+        "url": "https://www.inspiredtaste.net/24593/essential-pancake-recipe/",
+        "copy": {
+          "en": {
+            "label": "Inspired Taste · Easy Fluffy Pancakes"
+          },
+          "fr": {
+            "label": "Inspired Taste · Easy Fluffy Pancakes"
+          }
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "If the underside darkens before bubbles appear, lower the heat to medium-low for the next pancake."
+        },
+        "fr": {
+          "text": "Si le dessous brunit avant que les bulles apparaissent, passez à feu moyen-doux pour le pancake suivant."
+        }
+      },
+      "source": {
+        "url": "https://www.kingarthurbaking.com/blog/2019/01/21/how-to-make-fluffy-pancakes",
+        "copy": {
+          "en": {
+            "label": "King Arthur Baking · How to make fluffy pancakes"
+          },
+          "fr": {
+            "label": "King Arthur Baking · How to make fluffy pancakes"
+          }
+        }
+      }
+    }
+  ],
+  "copy": {
+    "en": {
+      "title": "Thick American Pancakes",
+      "qualifier": "Family Favourite",
+      "description": "Soft, thick pancakes with golden edges and no added sugar.",
+      "yield": "About 7 pancakes",
+      "restTime": "5 min",
+      "setup": [
+        "Use a non-stick frying pan. Warm it over medium heat during the last 2 minutes of the rest."
+      ],
+      "allergens": [
+        "Wheat (gluten)",
+        "Egg",
+        "Milk"
+      ]
+    },
+    "fr": {
+      "title": "Pancakes américains épais",
+      "qualifier": "Recette familiale",
+      "description": "Des pancakes bien moelleux aux bords dorés, sans sucre ajouté.",
+      "yield": "Environ 7 pancakes",
+      "restTime": "5 min",
+      "setup": [
+        "Utilisez une poêle antiadhésive. Préchauffez-la à feu moyen pendant les 2 dernières minutes de repos."
+      ],
+      "allergens": [
+        "Blé (gluten)",
+        "Œuf",
+        "Lait"
+      ]
+    }
+  }
+}

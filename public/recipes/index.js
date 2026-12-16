@@ -6,6 +6,7 @@ import chickenRoulade from "./main-dishes/chicken-roulade.json" with { type: "js
 import appleSauce from "./sides/apple-sauce.json" with { type: "json" };
 import waffles from "./breakfast-brunch/waffles.json" with { type: "json" };
 import crepes from "./breakfast-brunch/crepes.json" with { type: "json" };
+import americanPancakes from "./breakfast-brunch/american-pancakes.json" with { type: "json" };
 import tomatoSpinachFrittata from "./breakfast-brunch/tomato-spinach-frittata.json" with { type: "json" };
 import pateBrisee from "./baking-basics/pate-brisee.json" with { type: "json" };
 import maltedCountryTinLoaf from "./baking-basics/malted-country-tin-loaf.json" with { type: "json" };
@@ -33,7 +34,7 @@ import twoDayBirthdayCake from "./desserts/two-day-birthday-cake.json" with { ty
 export const recipes = [
   generalTsoChicken, pulledPork, chickenNuggets, chickenButterBeanStew, chickenRoulade,
   appleSauce,
-  waffles, crepes, tomatoSpinachFrittata,
+  waffles, crepes, americanPancakes, tomatoSpinachFrittata,
   pateBrisee, maltedCountryTinLoaf, genoise, cremePatissiere, cremeAuBeurre,
   lemonMeringuePie, raspberryCurdTart, newYearGalettes, rizAuLait, easyChocolateChipCookies, tarteAuxPommes,
   pannaCotta, cremeBrulee, bavaroisAuxFraises, browniesAuChocolat, lemonies,
