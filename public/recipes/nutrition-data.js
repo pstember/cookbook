@@ -3,6 +3,8 @@
 const cofid = "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid";
 const usdaFruit = "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf";
 
+const milkDensity = 186 / 180; // g per ml
+
 export const foodData = {
   flour: {
     source: "McDougalls plain flour label",
@@ -172,6 +174,23 @@ export const foodData = {
     sourceFr: "Étiquette de la moutarde de Dijon Originale Maille",
     url: "https://www.asda.com/groceries/product/mustard/maille-mustard-dijon-original-215-g/3667609",
     kj: 631, kcal: 151, fat: 11, saturates: 0.6, carbs: 3.5, sugars: 1.9, fibre: 2, protein: 7, salt: 4.9,
+  },
+  // Tesco lists whole milk per 100 ml. The recipe uses 186 g for 180 ml.
+  wholeMilk: {
+    source: "Tesco British whole milk label", sourceFr: "Étiquette du lait entier Tesco",
+    url: "https://www.tesco.com/shop/en-GB/products/254656399",
+    kj: 276 / milkDensity, kcal: 66 / milkDensity, fat: 3.7 / milkDensity, saturates: 2.4 / milkDensity,
+    carbs: 4.7 / milkDensity, sugars: 4.7 / milkDensity, fibre: 0, protein: 3.5 / milkDensity, salt: 0.11 / milkDensity,
+  },
+  borwicksBakingPowder: {
+    source: "Borwick’s baking powder label", sourceFr: "Étiquette de la levure chimique Borwick’s",
+    url: "https://www.tesco.com/shop/en-GB/products/314311739",
+    kj: 590, kcal: 139, fat: 0.1, saturates: 0, carbs: 32, sugars: 0, fibre: 0, protein: 0.5, salt: 44,
+  },
+  vanillaExtract: {
+    source: "Dr. Oetker Select vanilla extract label", sourceFr: "Étiquette de l’extrait de vanille Dr. Oetker Select",
+    url: "https://www.tesco.com/shop/en-GB/products/258448893",
+    kj: 1222, kcal: 288, fat: 0, saturates: 0, carbs: 72, sugars: 71, fibre: 0, protein: 0.1, salt: 0,
   },
   water: { kj: 0, kcal: 0, fat: 0, saturates: 0, carbs: 0, sugars: 0, fibre: 0, protein: 0, salt: 0 },
 };
