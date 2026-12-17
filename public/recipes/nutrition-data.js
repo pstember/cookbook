@@ -84,6 +84,49 @@ export const foodData = {
     url: "https://groceries.morrisons.com/products/dr-oetker-liquid-glucose/107377502",
     kj: 1377, kcal: 324, fat: 0, saturates: 0, carbs: 81, sugars: 55, fibre: 0, protein: 0, salt: 0.01,
   },
+  beefMince: {
+    source: "CoFID 18-469, raw beef mince",
+    sourceFr: "CoFID 18-469, bœuf haché cru", url: cofid,
+    kj: 934, kcal: 225, fat: 16.2, saturates: 6.94, carbs: 0, sugars: 0, fibre: 0, protein: 19.7, salt: 80 * 0.0025,
+  },
+  porkMince: {
+    source: "CoFID 18-606, raw pork mince",
+    sourceFr: "CoFID 18-606, porc haché cru", url: cofid,
+    kj: 685, kcal: 164, fat: 9.7, saturates: 3.57, carbs: 0, sugars: 0, fibre: 0, protein: 19.2, salt: 66 * 0.0025,
+  },
+  tomato: {
+    source: "CoFID 13-517, raw tomatoes",
+    sourceFr: "CoFID 13-517, tomates crues", url: cofid,
+    kj: 61, kcal: 14, fat: 0.1, saturates: 0.03, carbs: 3, sugars: 3, fibre: 1, protein: 0.5, salt: 2 * 0.0025,
+  },
+  tomatoPaste: {
+    source: "CoFID 13-531, tomato purée",
+    sourceFr: "CoFID 13-531, concentré de tomates", url: cofid,
+    kj: 287, kcal: 67, fat: 0.2, saturates: 0.04, carbs: 12.9, sugars: 12.9, fibre: 4.7, protein: 4.4, salt: 49 * 0.0025,
+  },
+  onion: {
+    source: "CoFID 13-499, raw onions",
+    sourceFr: "CoFID 13-499, oignons crus", url: cofid,
+    kj: 150, kcal: 35, fat: 0.1, saturates: 0, carbs: 8, sugars: 6.2, fibre: 2.2, protein: 1, salt: 3 * 0.0025,
+  },
+  carrot: {
+    source: "CoFID 13-496, raw carrots",
+    sourceFr: "CoFID 13-496, carottes crues", url: cofid,
+    kj: 146, kcal: 34, fat: 0.4, saturates: 0.1, carbs: 7.7, sugars: 7.2, fibre: 3.9, protein: 0.5, salt: 27 * 0.0025,
+  },
+  celery: {
+    source: "CoFID 13-636, raw celery",
+    sourceFr: "CoFID 13-636, céleri-branche cru", url: cofid,
+    kj: 36, kcal: 9, fat: 0.1, saturates: 0, carbs: 1.4, sugars: 1.4, fibre: 1.5, protein: 0.5, salt: 77 * 0.0025,
+  },
+  // Label per 240 ml, taken as 240 g. Estimate the reported <1 g carbohydrate at 0.5 g.
+  unsaltedBeefStock: {
+    source: "Swanson Unsalted Beef Broth label",
+    sourceFr: "Étiquette du bouillon de bœuf sans sel ajouté Swanson",
+    url: "https://www.campbells.com/swanson/products/broth/unsalted-beef-broth/",
+    kj: 15 * 4.184 / 2.4, kcal: 15 / 2.4, fat: 0, saturates: 0, carbs: 0.5 / 2.4,
+    sugars: 0, fibre: 0, protein: 2 / 2.4, salt: 75 * 0.0025 / 2.4,
+  },
   // USDA total carbohydrate includes fibre. Entries below report available carbohydrate.
   chickenBreast: {
     source: "USDA FoodData Central · raw skinless chicken breast",
