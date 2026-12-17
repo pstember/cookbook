@@ -3,6 +3,7 @@ import pulledPork from "./main-dishes/pulled-pork.json" with { type: "json" };
 import chickenNuggets from "./main-dishes/chicken-nuggets.json" with { type: "json" };
 import chickenButterBeanStew from "./main-dishes/chicken-butter-bean-stew.json" with { type: "json" };
 import chickenRoulade from "./main-dishes/chicken-roulade.json" with { type: "json" };
+import bolognese from "./main-dishes/bolognese.json" with { type: "json" };
 import appleSauce from "./sides/apple-sauce.json" with { type: "json" };
 import waffles from "./breakfast-brunch/waffles.json" with { type: "json" };
 import crepes from "./breakfast-brunch/crepes.json" with { type: "json" };
@@ -32,7 +33,7 @@ import strawberryRaspberryMuffins from "./desserts/strawberry-raspberry-muffins.
 import twoDayBirthdayCake from "./desserts/two-day-birthday-cake.json" with { type: "json" };
 
 export const recipes = [
-  generalTsoChicken, pulledPork, chickenNuggets, chickenButterBeanStew, chickenRoulade,
+  generalTsoChicken, pulledPork, chickenNuggets, chickenButterBeanStew, chickenRoulade, bolognese,
   appleSauce,
   waffles, crepes, americanPancakes, tomatoSpinachFrittata,
   pateBrisee, maltedCountryTinLoaf, genoise, cremePatissiere, cremeAuBeurre,

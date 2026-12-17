@@ -14,7 +14,9 @@ export function addTimer(container, stepTitle, { label, minutes }, clockIcon) {
   let deadline = 0;
   let interval;
   const task = label.toLocaleLowerCase(locale);
-  const duration = minutes >= 60 && minutes % 60 === 0 ? ui(`${minutes / 60} hr`, `${minutes / 60} h`) : `${minutes} min`;
+  let duration = `${minutes} min`;
+  if (minutes < 1) duration = `${Math.round(minutes * 60)} s`;
+  else if (minutes % 60 === 0) duration = ui(`${minutes / 60} hr`, `${minutes / 60} h`);
 
   function reset(labelText) {
     window.clearInterval(interval);
