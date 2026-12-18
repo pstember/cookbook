@@ -15,7 +15,7 @@
       }
     }
   },
-  "servings": "6–8",
+  "servings": "8–10",
   "times": [
     {
       "icon": "clock",
@@ -75,23 +75,23 @@
         {
           "id": "tomatoes",
           "food": "tomato",
-          "grams": 800,
+          "grams": 1000,
           "weightEstimate": true,
           "copy": {
             "en": {
               "name": "ripe plum tomatoes",
-              "note": "prepared weight, from about 1 kg whole"
+              "note": "prepared weight, from about 1.25 kg whole"
             },
             "fr": {
               "name": "tomates allongées bien mûres",
-              "note": "poids préparé, prévoir environ 1 kg de tomates entières"
+              "note": "poids préparé, prévoir environ 1,25 kg de tomates entières"
             }
           }
         },
         {
           "id": "tomato-onion",
           "food": "onion",
-          "grams": 80,
+          "grams": 100,
           "copy": {
             "en": {
               "name": "onion"
@@ -104,26 +104,26 @@
         {
           "id": "tomato-garlic",
           "food": "garlic",
-          "grams": 9,
+          "grams": 11.25,
           "weightEstimate": true,
-          "quantity": 3,
+          "quantity": 4,
           "copy": {
             "en": {
               "name": "garlic",
-              "unit": "cloves"
+              "unit": "small cloves"
             },
             "fr": {
               "name": "ail",
-              "unit": "gousses"
+              "unit": "petites gousses"
             }
           }
         },
         {
           "id": "tomato-oil",
           "food": "oliveOil",
-          "grams": 27,
+          "grams": 33.75,
           "weightEstimate": true,
-          "quantity": 2,
+          "quantity": 2.5,
           "copy": {
             "en": {
               "name": "olive oil",
@@ -138,9 +138,9 @@
         {
           "id": "thyme",
           "food": "thyme",
-          "grams": 2,
+          "grams": 2.5,
           "weightEstimate": true,
-          "quantity": 2,
+          "quantity": "2–3",
           "copy": {
             "en": {
               "name": "fresh thyme",
@@ -155,9 +155,9 @@
         {
           "id": "espelette",
           "food": "paprika",
-          "grams": 0.4,
+          "grams": 0.5,
           "weightEstimate": true,
-          "quantity": 2,
+          "quantity": "2–3",
           "copy": {
             "en": {
               "name": "piment d’Espelette",
@@ -185,7 +185,7 @@
         {
           "id": "beef",
           "food": "beefMince",
-          "grams": 400,
+          "grams": 500,
           "copy": {
             "en": {
               "name": "minced beef",
@@ -200,7 +200,7 @@
         {
           "id": "pork",
           "food": "porkMince",
-          "grams": 400,
+          "grams": 500,
           "copy": {
             "en": {
               "name": "minced pork",
@@ -215,9 +215,9 @@
         {
           "id": "meat-oil",
           "food": "oliveOil",
-          "grams": 27,
+          "grams": 33.75,
           "weightEstimate": true,
-          "quantity": 2,
+          "quantity": 2.5,
           "copy": {
             "en": {
               "name": "olive oil",
@@ -247,7 +247,7 @@
         {
           "id": "onion",
           "food": "onion",
-          "grams": 100,
+          "grams": 125,
           "copy": {
             "en": {
               "name": "onion"
@@ -260,7 +260,7 @@
         {
           "id": "celery",
           "food": "celery",
-          "grams": 100,
+          "grams": 125,
           "copy": {
             "en": {
               "name": "celery stalks"
@@ -273,7 +273,7 @@
         {
           "id": "carrot",
           "food": "carrot",
-          "grams": 100,
+          "grams": 125,
           "copy": {
             "en": {
               "name": "carrot"
@@ -286,9 +286,9 @@
         {
           "id": "garlic",
           "food": "garlic",
-          "grams": 6,
+          "grams": 7.5,
           "weightEstimate": true,
-          "quantity": 2,
+          "quantity": 2.5,
           "copy": {
             "en": {
               "name": "garlic",
@@ -303,7 +303,7 @@
         {
           "id": "butter",
           "food": "butter",
-          "grams": 20,
+          "grams": 25,
           "copy": {
             "en": {
               "name": "unsalted butter"
@@ -329,24 +329,24 @@
         {
           "id": "paste",
           "food": "tomatoPaste",
-          "grams": 20,
+          "grams": 25,
           "copy": {
             "en": {
               "name": "double-concentrated tomato paste",
-              "note": "about 1 tbsp"
+              "note": "about 1¼ tbsp"
             },
             "fr": {
               "name": "double concentré de tomates",
-              "note": "environ 1 c. à soupe"
+              "note": "environ 1¼ c. à soupe"
             }
           }
         },
         {
           "id": "stock",
           "food": "unsaltedBeefStock",
-          "grams": 500,
+          "grams": 625,
           "weightEstimate": true,
-          "quantity": 500,
+          "quantity": 625,
           "copy": {
             "en": {
               "name": "ready-made beef stock",
@@ -363,23 +363,23 @@
         {
           "id": "bouquet",
           "food": "thyme",
-          "grams": 5,
+          "grams": 6.25,
           "weightEstimate": true,
           "copy": {
             "en": {
               "name": "bouquet garni",
-              "note": "1 bay leaf, 3 parsley stalks and 1 thyme sprig, tied together"
+              "note": "1 bay leaf, 4 parsley stalks and 1 thyme sprig, tied together"
             },
             "fr": {
               "name": "bouquet garni",
-              "note": "1 feuille de laurier, 3 queues de persil et 1 brin de thym liés ensemble"
+              "note": "1 feuille de laurier, 4 queues de persil et 1 brin de thym liés ensemble"
             }
           }
         },
         {
           "id": "salt",
           "food": "tableSalt",
-          "grams": 5,
+          "grams": 6.25,
           "weightEstimate": true,
           "copy": {
             "en": {
@@ -395,7 +395,7 @@
         {
           "id": "pepper",
           "food": "blackPepper",
-          "grams": 1,
+          "grams": 1.25,
           "weightEstimate": true,
           "copy": {
             "en": {
@@ -586,8 +586,8 @@
             "Strip any tough strings from the celery.",
             "Dice the onions, celery and carrot into 2–3 mm cubes.",
             "Finely chop the garlic.",
-            "Set aside 80 g of onion and 3 chopped cloves for the tomatoes.",
-            "Keep the remaining 100 g of onion with the same weight each of celery and carrot for the soffritto."
+            "Set aside 100 g of onion and 4 small chopped garlic cloves for the tomatoes.",
+            "Keep the remaining 125 g of onion with the same weight each of celery and carrot for the soffritto."
           ],
           "timing": "Before cooking the onions",
           "caption": "Onion, celery and carrot are diced as finely as the crumbled mince."
@@ -599,8 +599,8 @@
             "Retirez les fils du céleri.",
             "Taillez les oignons, le céleri et la carotte en dés de 2 à 3 mm.",
             "Hachez finement l’ail.",
-            "Réservez 80 g d’oignon et 3 gousses hachées pour les tomates.",
-            "Réunissez les 100 g d’oignon restants et le même poids de céleri et de carotte pour le soffritto."
+            "Réservez 100 g d’oignon et 4 petites gousses d’ail hachées pour les tomates.",
+            "Réunissez les 125 g d’oignon restants et le même poids de céleri et de carotte pour le soffritto."
           ],
           "timing": "Avant la cuisson des oignons",
           "caption": "Les dés d’oignon, de céleri et de carotte ont la taille de petits grains de viande hachée."
@@ -652,10 +652,10 @@
         "en": {
           "title": "Soften the onion",
           "instructions": [
-            "Warm 2 tbsp of olive oil in a saucepan.",
-            "Add the 80 g of onion with a pinch of salt.",
+            "Warm 2½ tbsp of olive oil in a saucepan.",
+            "Add the 100 g of onion with a pinch of salt.",
             "Sweat for 5–8 minutes until translucent.",
-            "Stir in the 3 chopped garlic cloves.",
+            "Stir in the garlic reserved for the tomatoes.",
             "Cook for 1 minute until fragrant."
           ],
           "heat": "Medium",
@@ -664,10 +664,10 @@
         "fr": {
           "title": "Faire suer l’oignon",
           "instructions": [
-            "Faites chauffer 2 c. à soupe d’huile d’olive dans une casserole.",
-            "Ajoutez les 80 g d’oignon avec une pincée de sel.",
+            "Faites chauffer 2½ c. à soupe d’huile d’olive dans une casserole.",
+            "Ajoutez les 100 g d’oignon avec une pincée de sel.",
             "Faites suer 5 à 8 min jusqu’à ce que l’oignon soit translucide.",
-            "Incorporez les 3 gousses d’ail hachées.",
+            "Incorporez l’ail réservé pour les tomates.",
             "Laissez cuire 1 min, le temps que l’ail embaume."
           ],
           "heat": "Feu moyen",
@@ -774,12 +774,12 @@
           "instructions": [
             "Heat a film of the remaining oil in a wide, heavy casserole.",
             "Season the beef and pork lightly with salt and pepper.",
-            "Spread a quarter to a third of the mince in a single layer with gaps between the pieces.",
+            "Spread 250 g of mince in a single layer with gaps between the pieces.",
             "Leave undisturbed for 2–3 minutes until deeply golden underneath.",
             "Turn the meat with a flat spatula.",
             "Break it into small pieces as the other side browns.",
             "Transfer the meat and its juices to a bowl.",
-            "Repeat with the remaining mince in batches, adding oil as needed."
+            "Repeat with the other three 250 g batches, adding oil as needed."
           ],
           "heat": "Medium-high",
           "timing": "2–3 min on the first side per batch",
@@ -790,12 +790,12 @@
           "instructions": [
             "Faites chauffer un filet de l’huile restante dans une cocotte large à fond épais.",
             "Salez et poivrez légèrement le bœuf et le porc.",
-            "Étalez un quart à un tiers de la viande sur une seule couche en espaçant les morceaux.",
+            "Étalez 250 g de viande sur une seule couche en espaçant les morceaux.",
             "Laissez saisir 2 à 3 min sans toucher à la viande, jusqu’à ce que le dessous soit bien doré.",
             "Retournez la viande avec une spatule plate.",
             "Émiettez-la pendant que l’autre face colore.",
             "Réservez la viande et son jus dans un saladier.",
-            "Procédez de même avec le reste de la viande, avec un peu d’huile si besoin."
+            "Procédez de même avec les trois autres lots de 250 g, avec un peu d’huile si besoin."
           ],
           "heat": "Feu moyen-vif",
           "timing": "2 à 3 min sur la première face par fournée",
@@ -851,12 +851,12 @@
           "title": "Soften the soffritto",
           "instructions": [
             "Lower the heat to medium-low.",
-            "Spoon off excess fat, leaving about 2 tbsp and all the browned bits.",
+            "Spoon off excess fat, leaving about 2½ tbsp and all the browned bits.",
             "Melt the butter in the casserole.",
             "Add the equal parts of onion, celery and carrot with a pinch of salt.",
             "Cook gently for 20–25 minutes until the carrot crushes easily under the spoon.",
             "Scrape the base regularly as the vegetables release their juices.",
-            "Stir in the remaining 2 chopped garlic cloves.",
+            "Stir in the remaining 2½ chopped garlic cloves.",
             "Cook for 1–2 minutes until fragrant."
           ],
           "heat": "Medium-low",
@@ -866,12 +866,12 @@
           "title": "Faire fondre le soffritto",
           "instructions": [
             "Baissez à feu moyen-doux.",
-            "Retirez l’excédent de gras en gardant environ 2 c. à soupe et tous les sucs.",
+            "Retirez l’excédent de gras en gardant environ 2½ c. à soupe et tous les sucs.",
             "Faites fondre le beurre dans la cocotte.",
             "Ajoutez les parts égales d’oignon, de céleri et de carotte avec une pincée de sel.",
             "Laissez fondre 20 à 25 min, jusqu’à ce que la carotte s’écrase sous la cuillère.",
             "Décollez régulièrement les sucs à mesure que les légumes rendent leur eau.",
-            "Incorporez les 2 gousses d’ail hachées restantes.",
+            "Incorporez les 2½ gousses d’ail hachées restantes.",
             "Laissez cuire 1 à 2 min, jusqu’à ce que l’ail embaume."
           ],
           "heat": "Feu moyen-doux",
@@ -978,7 +978,7 @@
           "title": "Reduce the stock",
           "instructions": [
             "Return the meat and all its juices to the soffritto.",
-            "Pour in 250 ml of the ready-made beef stock.",
+            "Pour in 300 ml of the ready-made beef stock.",
             "Scrape up the last browned bits with the spatula.",
             "Bring to a lively simmer.",
             "Reduce for 10–15 minutes until the stock glazes the meat and barely any liquid pools at the bottom."
@@ -990,7 +990,7 @@
           "title": "Réduire le bouillon",
           "instructions": [
             "Remettez la viande et tout son jus dans la cocotte.",
-            "Versez 250 ml de bouillon de bœuf prêt à l’emploi.",
+            "Versez 300 ml de bouillon de bœuf prêt à l’emploi.",
             "Décollez les derniers sucs avec la spatule.",
             "Portez à frémissement soutenu.",
             "Laissez réduire 10 à 15 min, jusqu’à ce que le jus enrobe la viande et qu’il reste à peine de liquide au fond."
@@ -1031,7 +1031,7 @@
           "title": "Add the concassée",
           "instructions": [
             "Fold the reserved concassée into the glazed meat.",
-            "Pour in another 150 ml of stock.",
+            "Pour in another 200 ml of stock.",
             "Nestle the bouquet garni in the sauce.",
             "Bring just to a simmer."
           ],
@@ -1043,13 +1043,13 @@
           "title": "Ajouter la concassée",
           "instructions": [
             "Incorporez la concassée à la viande enrobée de jus.",
-            "Versez encore 150 ml de bouillon.",
+            "Versez encore 200 ml de bouillon.",
             "Glissez le bouquet garni dans la sauce.",
             "Portez juste à frémissement."
           ],
           "heat": "Feu moyen",
           "timing": "Jusqu’aux premières bulles",
-          "caption": "La concassée rejoint la viande une fois la première moitié du bouillon réduite."
+          "caption": "La concassée rejoint la viande après la première réduction du bouillon."
         }
       }
     },
@@ -1117,7 +1117,7 @@
             "Leave the lid slightly ajar.",
             "Simmer for 2½–3½ hours before the final 30 minutes uncovered.",
             "Stir right down to the bottom every 20–30 minutes.",
-            "Add the last 100 ml of stock a splash at a time as the sauce thickens.",
+            "Add the last 125 ml of stock a splash at a time as the sauce thickens.",
             "Loosen with a little hot water if the stock runs out.",
             "Check after 2½ hours. Continue for up to an hour more until the meat is tender and the vegetables almost melt away."
           ],
@@ -1132,7 +1132,7 @@
             "Laissez le couvercle entrouvert.",
             "Laissez mijoter 2 h 30 à 3 h 30 avant les 30 dernières minutes à découvert.",
             "Remuez jusqu’au fond toutes les 20 à 30 min.",
-            "Ajoutez les 100 ml de bouillon restants petit à petit, à mesure que la sauce épaissit.",
+            "Ajoutez les 125 ml de bouillon restants petit à petit, à mesure que la sauce épaissit.",
             "Détendez avec un peu d’eau chaude si vous n’avez plus de bouillon.",
             "Vérifiez après 2 h 30. Prolongez si besoin jusqu’à 1 h, le temps que la viande soit tendre et les légumes presque fondus."
           ],
@@ -1362,15 +1362,15 @@
     }
   ],
   "nutrition": {
-    "finishedWeightGrams": 1600,
+    "finishedWeightGrams": 2000,
     "copy": {
       "en": {
-        "yieldAssumptions": "The estimate covers the sauce alone. Allow about 800 g of prepared tomatoes including the strained juice. A loss of roughly 1 kg through browning, reduction and simmering gives about eight 200 g portions. A thicker sauce weighs less and has more calories per 100 g.",
-        "dataAssumptions": "The calculation counts all the oil, butter and meat fat, 500 ml of unsalted stock and 5 g added salt. Draining fat lowers the estimate. Fat and salt vary with the mince and the brand of stock. Paprika stands in for Espelette pepper and fresh thyme for the bouquet garni. The herbs are counted even though they are removed."
+        "yieldAssumptions": "The estimate covers the sauce alone. Allow about 1 kg of prepared tomatoes including the strained juice. A loss of roughly 1.25 kg through browning, reduction and simmering gives about ten 200 g portions. A thicker sauce weighs less and has more calories per 100 g.",
+        "dataAssumptions": "The calculation counts all the oil, butter and meat fat, 625 ml of unsalted stock and 6.25 g added salt. Draining fat lowers the estimate. Fat and salt vary with the mince and the brand of stock. Paprika stands in for Espelette pepper and fresh thyme for the bouquet garni. The herbs are counted even though they are removed."
       },
       "fr": {
-        "yieldAssumptions": "L’estimation porte sur la sauce seule, avec environ 800 g de tomates préparées, jus filtré compris. Une perte d’environ 1 kg lors de la saisie, de la réduction et du mijotage donne environ huit portions de 200 g. Une sauce plus réduite pèse moins et apporte plus de calories aux 100 g.",
-        "dataAssumptions": "Le calcul comprend toute l’huile, le beurre et le gras des viandes, 500 ml de bouillon sans sel ajouté et 5 g de sel. Retirer du gras réduit l’apport calorique. Les teneurs en gras et en sel dépendent surtout des viandes et du bouillon. Le calcul utilise les valeurs du paprika pour le piment d’Espelette et du thym frais pour le bouquet garni. Il inclut les herbes retirées en fin de cuisson."
+        "yieldAssumptions": "L’estimation porte sur la sauce seule, avec environ 1 kg de tomates préparées, jus filtré compris. Une perte d’environ 1,25 kg lors de la saisie, de la réduction et du mijotage donne environ dix portions de 200 g. Une sauce plus réduite pèse moins et apporte plus de calories aux 100 g.",
+        "dataAssumptions": "Le calcul comprend toute l’huile, le beurre et le gras des viandes, 625 ml de bouillon sans sel ajouté et 6,25 g de sel. Retirer du gras réduit l’apport calorique. Les teneurs en gras et en sel dépendent surtout des viandes et du bouillon. Le calcul utilise les valeurs du paprika pour le piment d’Espelette et du thym frais pour le bouquet garni. Il inclut les herbes retirées en fin de cuisson."
       }
     }
   },
@@ -1460,11 +1460,11 @@
   "copy": {
     "en": {
       "title": "Slow-cooked Ragù alla Bolognese",
-      "description": "Brown the beef and pork in batches, then simmer them with a fine soffritto and a separate tomato concassée. A little piment d’Espelette warms this wine-free ragù for pasta or lasagna.",
+      "description": "Brown 1 kg of mince, half beef and half pork, in batches. Simmer it with a fine soffritto and a separate tomato concassée. A little piment d’Espelette warms this wine-free ragù for pasta or lasagna.",
       "setup": [
         "Use a wide, heavy casserole with a lid, a saucepan, a fine sieve and a bowl of iced water.",
-        "To skip peeling and seeding, use 700–800 g of tinned tomato pulp or plain passata and start at step 5.",
-        "Choose 500 ml of ready-made beef stock without wine. Taste for salt after the stock has reduced."
+        "To skip peeling and seeding, use 875 g to 1 kg of tinned tomato pulp or plain passata and start at step 5.",
+        "Choose 625 ml of ready-made beef stock without wine. Taste for salt after the stock has reduced."
       ],
       "allergens": [
         "Celery",
@@ -1474,11 +1474,11 @@
     },
     "fr": {
       "title": "Sauce bolognaise mijotée",
-      "description": "Le bœuf et le porc bien dorés mijotent avec un soffritto finement taillé et une concassée de tomates préparée à part. Une pointe de piment d’Espelette relève cette bolognaise sans vin, pour les pâtes ou les lasagnes.",
+      "description": "Faites dorer 1 kg de viande hachée, moitié bœuf, moitié porc, en plusieurs fois. Laissez mijoter avec un soffritto finement taillé et une concassée de tomates préparée à part. Une pointe de piment d’Espelette relève cette bolognaise sans vin, pour les pâtes ou les lasagnes.",
       "setup": [
         "Prévoyez une cocotte large à fond épais avec couvercle, une casserole, une passoire fine et un saladier d’eau glacée.",
-        "Pour gagner du temps, utilisez 700 à 800 g de pulpe de tomates en boîte ou de coulis nature et commencez à l’étape 5.",
-        "Choisissez 500 ml de bouillon de bœuf prêt à l’emploi sans vin. Attendez la fin de la réduction pour rectifier l’assaisonnement."
+        "Pour gagner du temps, utilisez 875 g à 1 kg de pulpe de tomates en boîte ou de coulis nature et commencez à l’étape 5.",
+        "Choisissez 625 ml de bouillon de bœuf prêt à l’emploi sans vin. Attendez la fin de la réduction pour rectifier l’assaisonnement."
       ],
       "allergens": [
         "Céleri",
