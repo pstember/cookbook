@@ -517,7 +517,7 @@
           "title": "Score the tomatoes",
           "instructions": [
             "Fill a bowl with iced water.",
-            "Core the tomatoes.",
+            "Core 12–15 medium plum tomatoes (about 1.25 kg whole).",
             "Score a shallow cross on the opposite end of each tomato."
           ],
           "timing": "Fresh tomatoes only",
@@ -527,7 +527,7 @@
           "title": "Inciser les tomates",
           "instructions": [
             "Préparez un saladier d’eau glacée.",
-            "Retirez le pédoncule des tomates.",
+            "Retirez le pédoncule de 12 à 15 tomates allongées moyennes (environ 1,25 kg en tout).",
             "Incisez la peau en croix à l’autre extrémité de chaque tomate."
           ],
           "timing": "Tomates fraîches uniquement",
@@ -568,7 +568,7 @@
           "title": "Blanch the tomatoes",
           "instructions": [
             "Bring a saucepan of water to the boil.",
-            "Lower a few tomatoes into the boiling water.",
+            "Lower the first few of the 12–15 scored tomatoes into the boiling water.",
             "Blanch for 20–30 seconds, just until the skin lifts at the cross.",
             "Transfer them straight to the iced water with a slotted spoon.",
             "Repeat with the remaining tomatoes."
@@ -581,7 +581,7 @@
           "title": "Ébouillanter les tomates",
           "instructions": [
             "Portez une casserole d’eau à ébullition.",
-            "Plongez quelques tomates dans l’eau bouillante.",
+            "Plongez les 12 à 15 tomates incisées dans l’eau bouillante, quelques-unes à la fois.",
             "Laissez-les 20 à 30 secondes, le temps que la peau se soulève au niveau de la croix.",
             "Transférez-les aussitôt dans l’eau glacée avec une écumoire.",
             "Procédez de même avec le reste des tomates."
@@ -605,7 +605,7 @@
         "en": {
           "title": "Peel the tomatoes",
           "instructions": [
-            "Lift the cooled tomatoes out of the ice bath.",
+            "Lift all 12–15 tomatoes out of the ice bath once cool.",
             "Peel back the skin from the cross with your fingertips."
           ],
           "timing": "Fresh tomatoes only",
@@ -614,7 +614,7 @@
         "fr": {
           "title": "Monder les tomates",
           "instructions": [
-            "Sortez les tomates refroidies de l’eau glacée.",
+            "Sortez les 12 à 15 tomates de l’eau glacée une fois refroidies.",
             "Ôtez la peau du bout des doigts en partant de la croix."
           ],
           "timing": "Tomates fraîches uniquement",
@@ -638,7 +638,7 @@
             "Quarter the peeled tomatoes.",
             "Scoop the seeds and gel into a fine sieve over a bowl.",
             "Press with a spoon to collect the juice.",
-            "Roughly chop the flesh."
+            "Roughly chop the flesh. With the strained juice, you should have about 1 kg of prepared tomatoes."
           ],
           "timing": "Fresh tomatoes only",
           "caption": "The sieve catches the seeds and lets the juice through."
@@ -649,7 +649,7 @@
             "Coupez les tomates mondées en quartiers.",
             "Déposez les pépins et leur pulpe dans une passoire fine au-dessus d’un bol.",
             "Pressez avec une cuillère pour récupérer le jus.",
-            "Concassez grossièrement la chair au couteau."
+            "Concassez grossièrement la chair au couteau. Comptez environ 1 kg de tomates préparées, jus filtré compris."
           ],
           "timing": "Tomates fraîches uniquement",
           "caption": "La passoire retient les pépins et laisse passer le jus."
@@ -673,12 +673,12 @@
         "en": {
           "title": "Dice the vegetables and chop the garlic",
           "instructions": [
-            "Peel the onions, carrot and garlic.",
-            "Strip any tough strings from the celery.",
+            "Peel 2 medium onions, 1 large carrot (or 2 small ones) and 6–7 garlic cloves.",
+            "Strip any tough strings from 3 medium celery sticks (125 g).",
             "Dice the onions, celery and carrot into 2–3 mm cubes, keeping the two onions separate.",
-            "Finely chop the garlic.",
-            "Set aside the smaller onion (about 100 g) and 4 small chopped garlic cloves for the tomatoes.",
-            "Keep the larger onion (about 125 g) with the same weight each of celery and carrot for the soffritto."
+            "Finely chop 4 small garlic cloves for the tomatoes and 2–3 cloves for the soffritto in separate piles.",
+            "Set aside the smaller diced onion (100 g) with the 4 chopped cloves for the tomatoes.",
+            "Set aside the larger diced onion (125 g) with 125 g each of celery and carrot for the soffritto."
           ],
           "timing": "Before cooking the onions",
           "caption": "Onion, celery and carrot are diced as finely as the crumbled mince."
@@ -686,12 +686,12 @@
         "fr": {
           "title": "Tailler les légumes et hacher l’ail",
           "instructions": [
-            "Épluchez les oignons, la carotte et l’ail.",
-            "Retirez les fils du céleri.",
+            "Épluchez 2 oignons moyens, 1 grosse carotte (ou 2 petites) et 6 à 7 gousses d’ail.",
+            "Retirez les fils de 3 branches moyennes de céleri (125 g).",
             "Taillez les oignons, le céleri et la carotte en dés de 2 à 3 mm, en gardant les deux oignons séparés.",
-            "Hachez finement l’ail.",
-            "Réservez le plus petit oignon (environ 100 g) et 4 petites gousses d’ail hachées pour les tomates.",
-            "Réunissez le plus gros oignon (environ 125 g) et le même poids de céleri et de carotte pour le soffritto."
+            "Hachez finement et séparément 4 petites gousses d’ail pour les tomates et 2 à 3 gousses pour le soffritto.",
+            "Réservez le plus petit oignon en dés (100 g) avec les 4 gousses hachées pour les tomates.",
+            "Réservez le plus gros oignon en dés (125 g) avec 125 g de céleri et 125 g de carotte pour le soffritto."
           ],
           "timing": "Avant la cuisson des oignons",
           "caption": "Les dés d’oignon, de céleri et de carotte ont la taille de petits grains de viande hachée."
@@ -743,10 +743,10 @@
         "en": {
           "title": "Soften the onion and garlic",
           "instructions": [
-            "Warm 2½ tbsp of olive oil in a saucepan.",
-            "Add the 100 g of onion with a pinch of salt.",
+            "Warm 2½ tbsp of olive oil (about 34 g) in a saucepan.",
+            "Add the smaller diced onion (100 g) with a pinch of fine salt.",
             "Sweat for 5–8 minutes until translucent.",
-            "Stir in the garlic reserved for the tomatoes.",
+            "Stir in the 4 small chopped garlic cloves (about 11 g) reserved for the tomatoes.",
             "Cook for 1 minute until fragrant."
           ],
           "heat": "Medium",
@@ -755,10 +755,10 @@
         "fr": {
           "title": "Faire suer l’oignon et l’ail",
           "instructions": [
-            "Faites chauffer 2½ c. à soupe d’huile d’olive dans une casserole.",
-            "Ajoutez les 100 g d’oignon avec une pincée de sel.",
+            "Faites chauffer 2½ c. à soupe d’huile d’olive (environ 34 g) dans une casserole.",
+            "Ajoutez le plus petit oignon en dés (100 g) avec une pincée de sel fin.",
             "Faites suer 5 à 8 min jusqu’à ce que l’oignon soit translucide.",
-            "Incorporez l’ail réservé pour les tomates.",
+            "Incorporez les 4 petites gousses d’ail hachées (environ 11 g) réservées aux tomates.",
             "Laissez cuire 1 min, le temps que l’ail embaume."
           ],
           "heat": "Feu moyen",
@@ -802,11 +802,11 @@
         "en": {
           "title": "Reduce the tomatoes",
           "instructions": [
-            "Add the chopped tomatoes and strained juice, or the tinned pulp or passata.",
-            "Season with the thyme sprigs, piment d’Espelette and a little pepper.",
+            "Add 1 kg of chopped tomatoes including their strained juice, or 875 g to 1 kg of tinned tomato pulp or plain passata.",
+            "Season with 2–3 fresh thyme sprigs, 2–3 pinches of piment d’Espelette and a few grinds of black pepper.",
             "Simmer uncovered for 30–45 minutes until the tomatoes thicken and no watery puddles remain.",
             "Stir occasionally, especially towards the end.",
-            "Remove the thyme.",
+            "Remove the 2–3 thyme sprigs.",
             "Set the concassée aside."
           ],
           "heat": "Medium-low",
@@ -815,11 +815,11 @@
         "fr": {
           "title": "Réduire la concassée",
           "instructions": [
-            "Ajoutez les tomates concassées et leur jus filtré, ou la pulpe en boîte ou le coulis.",
-            "Assaisonnez avec le thym, le piment d’Espelette et un peu de poivre.",
+            "Ajoutez 1 kg de tomates concassées, jus filtré compris, ou 875 g à 1 kg de pulpe en boîte ou de coulis nature.",
+            "Assaisonnez avec 2 à 3 brins de thym frais, 2 à 3 pincées de piment d’Espelette et quelques tours de moulin à poivre noir.",
             "Laissez frémir à découvert 30 à 45 min, jusqu’à ce que la concassée épaississe et ne rende plus d’eau.",
             "Remuez de temps en temps, surtout en fin de cuisson.",
-            "Retirez le thym.",
+            "Retirez les 2 à 3 brins de thym.",
             "Réservez la concassée."
           ],
           "heat": "Feu moyen-doux",
@@ -862,9 +862,9 @@
         "en": {
           "title": "Brown the mince",
           "instructions": [
-            "Heat a film of the remaining oil in a wide, heavy casserole.",
-            "Season the beef and pork lightly with salt and pepper.",
-            "Spread 250 g of mince in a single layer with gaps between the pieces.",
+            "Heat a thin film of olive oil in a wide, heavy casserole. Allow 2½ tbsp (about 34 g) for all four batches together.",
+            "Season 500 g of minced beef and 500 g of minced pork with a pinch of salt and a few grinds of black pepper.",
+            "Spread the first 250 g of mince in a single layer with gaps between the pieces.",
             "Leave undisturbed for 2–3 minutes until deeply golden underneath.",
             "Turn the meat with a flat spatula.",
             "Break it into small pieces as the other side browns.",
@@ -878,9 +878,9 @@
         "fr": {
           "title": "Saisir les viandes",
           "instructions": [
-            "Faites chauffer un filet de l’huile restante dans une cocotte large à fond épais.",
-            "Salez et poivrez légèrement le bœuf et le porc.",
-            "Étalez 250 g de viande sur une seule couche en espaçant les morceaux.",
+            "Faites chauffer un filet d’huile d’olive dans une cocotte large à fond épais. Comptez 2½ c. à soupe (environ 34 g) pour les quatre fournées en tout.",
+            "Assaisonnez 500 g de bœuf haché et 500 g de porc haché avec une pincée de sel et quelques tours de moulin à poivre noir.",
+            "Étalez une première portion de 250 g de viande en une seule couche en espaçant les morceaux.",
             "Laissez saisir 2 à 3 min sans toucher à la viande, jusqu’à ce que le dessous soit bien doré.",
             "Retournez la viande avec une spatule plate.",
             "Émiettez-la pendant que l’autre face colore.",
@@ -942,11 +942,11 @@
           "instructions": [
             "Lower the heat to medium-low.",
             "Spoon off excess fat, leaving about 2½ tbsp and all the browned bits.",
-            "Melt the butter in the casserole.",
-            "Add the equal parts of onion, celery and carrot with a pinch of salt.",
+            "Melt 25 g of unsalted butter (about 1¾ tbsp) in the casserole.",
+            "Add 125 g each of diced onion, celery and carrot (1 onion, 3 celery sticks and 1 large carrot) with a pinch of salt.",
             "Cook gently for 20–25 minutes until the carrot crushes easily under the spoon.",
             "Scrape the base regularly as the vegetables release their juices.",
-            "Stir in the remaining 2–3 chopped garlic cloves.",
+            "Stir in the remaining 2–3 chopped garlic cloves (about 7.5 g).",
             "Cook for 1–2 minutes until fragrant."
           ],
           "heat": "Medium-low",
@@ -957,11 +957,11 @@
           "instructions": [
             "Baissez à feu moyen-doux.",
             "Retirez l’excédent de gras en gardant environ 2½ c. à soupe et tous les sucs.",
-            "Faites fondre le beurre dans la cocotte.",
-            "Ajoutez les parts égales d’oignon, de céleri et de carotte avec une pincée de sel.",
+            "Faites fondre 25 g de beurre doux (environ 1¾ c. à soupe) dans la cocotte.",
+            "Ajoutez les dés d’oignon, de céleri et de carotte, 125 g de chaque (1 oignon, 3 branches de céleri et 1 grosse carotte), avec une pincée de sel.",
             "Laissez fondre 20 à 25 min, jusqu’à ce que la carotte s’écrase sous la cuillère.",
             "Décollez régulièrement les sucs à mesure que les légumes rendent leur eau.",
-            "Incorporez les 2 à 3 gousses d’ail hachées restantes.",
+            "Incorporez les 2 à 3 gousses d’ail hachées restantes (environ 7,5 g).",
             "Laissez cuire 1 à 2 min, jusqu’à ce que l’ail embaume."
           ],
           "heat": "Feu moyen-doux",
@@ -1049,7 +1049,7 @@
       "timers": [
         {
           "minutes": 10,
-          "afterInstruction": 5,
+          "afterInstruction": 6,
           "copy": {
             "en": {
               "label": "Check the reduction"
@@ -1064,8 +1064,9 @@
         "en": {
           "title": "Return the meat and reduce the stock",
           "instructions": [
-            "Return the meat and all its juices to the soffritto.",
-            "Pour in 300 ml of the ready-made beef stock.",
+            "Return all 4 batches of browned meat and their juices to the soffritto.",
+            "Measure out 625 ml of ready-made beef stock without wine, preferably unsalted.",
+            "Pour 300 ml over the meat.",
             "Scrape up the last browned bits with the spatula.",
             "Bring to a lively simmer.",
             "Reduce for 10–15 minutes until the stock glazes the meat and barely any liquid pools at the bottom."
@@ -1076,8 +1077,9 @@
         "fr": {
           "title": "Remettre la viande et réduire le bouillon",
           "instructions": [
-            "Remettez la viande et tout son jus dans la cocotte.",
-            "Versez 300 ml de bouillon de bœuf prêt à l’emploi.",
+            "Remettez les 4 fournées de viande dorée et leur jus dans la cocotte avec le soffritto.",
+            "Mesurez 625 ml de bouillon de bœuf prêt à l’emploi sans vin, de préférence sans sel ajouté.",
+            "Versez 300 ml sur la viande.",
             "Décollez les derniers sucs avec la spatule.",
             "Portez à frémissement soutenu.",
             "Laissez réduire 10 à 15 min, jusqu’à ce que le jus enrobe la viande et qu’il reste à peine de liquide au fond."
@@ -1114,8 +1116,9 @@
         "en": {
           "title": "Add the concassée",
           "instructions": [
-            "Fold the reserved concassée into the glazed meat.",
-            "Pour in another 200 ml of stock.",
+            "Fold in all the tomato concassée from step 7.",
+            "Pour in another 200 ml of beef stock, keeping 125 ml for the simmer.",
+            "Tie 1 bay leaf, 4 parsley stalks and 1 fresh thyme sprig into a bouquet garni.",
             "Nestle the bouquet garni in the sauce.",
             "Bring just to a simmer."
           ],
@@ -1126,8 +1129,9 @@
         "fr": {
           "title": "Ajouter la concassée",
           "instructions": [
-            "Incorporez la concassée à la viande enrobée de jus.",
-            "Versez encore 200 ml de bouillon.",
+            "Incorporez toute la concassée de tomates de l’étape 7.",
+            "Versez encore 200 ml de bouillon de bœuf en gardant 125 ml pour le mijotage.",
+            "Liez 1 feuille de laurier, 4 queues de persil et 1 brin de thym frais pour former un bouquet garni.",
             "Glissez le bouquet garni dans la sauce.",
             "Portez juste à frémissement."
           ],
@@ -1197,7 +1201,7 @@
             "Leave the lid slightly ajar.",
             "Simmer for 2½–3½ hours before the final 30 minutes uncovered.",
             "Stir right down to the bottom every 20–30 minutes.",
-            "Add the last 125 ml of stock a splash at a time as the sauce thickens.",
+            "Add the last 125 ml of beef stock a splash at a time as the sauce thickens.",
             "Loosen with a little hot water if the stock runs out.",
             "Check after 2½ hours. Continue for up to an hour more until the meat is tender and the vegetables almost melt away."
           ],
@@ -1212,7 +1216,7 @@
             "Laissez le couvercle entrouvert.",
             "Laissez mijoter 2 h 30 à 3 h 30 avant les 30 dernières minutes à découvert.",
             "Remuez jusqu’au fond toutes les 20 à 30 min.",
-            "Ajoutez les 125 ml de bouillon restants petit à petit, à mesure que la sauce épaissit.",
+            "Ajoutez les 125 ml de bouillon de bœuf restants petit à petit, à mesure que la sauce épaissit.",
             "Détendez avec un peu d’eau chaude si vous n’avez plus de bouillon.",
             "Vérifiez après 2 h 30. Prolongez si besoin jusqu’à 1 h, le temps que la viande soit tendre et les légumes presque fondus."
           ],
@@ -1269,7 +1273,7 @@
             "Uncover the casserole.",
             "Simmer for the final 30 minutes, for 3–4 hours of gentle simmering in all.",
             "Stir more often as the sauce thickens.",
-            "Remove the bouquet garni."
+            "Lift out the bouquet garni with its bay leaf, 4 parsley stalks and thyme sprig."
           ],
           "heat": "Very low",
           "caption": "The spoon leaves a trail across the bottom of the pot."
@@ -1280,7 +1284,7 @@
             "Retirez le couvercle.",
             "Poursuivez la cuisson 30 min à découvert, soit 3 à 4 h de mijotage en tout.",
             "Remuez plus souvent à mesure que la sauce épaissit.",
-            "Retirez le bouquet garni."
+            "Retirez le bouquet garni avec sa feuille de laurier, ses 4 queues de persil et son brin de thym."
           ],
           "heat": "Feu très doux",
           "caption": "La cuillère trace un sillon au fond de la cocotte."
@@ -1372,7 +1376,7 @@
           "instructions": [
             "Take the casserole off the heat.",
             "Taste the ragù now that the stock has reduced.",
-            "Adjust the salt and pepper to taste.",
+            "Adjust to taste. Allow about 1 level tsp of fine salt and ½ tsp of black pepper in total, including the earlier pinches. Use less salt with salted stock.",
             "Rest for 15–20 minutes before tossing with pasta or layering in lasagna."
           ],
           "wait": "Off the heat",
@@ -1383,7 +1387,7 @@
           "instructions": [
             "Retirez la cocotte du feu.",
             "Goûtez la sauce après réduction du bouillon.",
-            "Rectifiez l’assaisonnement en sel et en poivre.",
+            "Rectifiez selon votre goût. En comptant les pincées déjà ajoutées, prévoyez en tout 1 c. à café rase de sel fin et ½ c. à café de poivre noir. Salez moins si le bouillon est salé.",
             "Laissez reposer 15 à 20 min avant de mélanger aux pâtes ou de monter les lasagnes."
           ],
           "wait": "Hors du feu",
