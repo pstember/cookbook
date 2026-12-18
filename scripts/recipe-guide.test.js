@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { recipes } from "../public/recipes/index.js";
 import { chartColumns, stageTime } from "../public/src/recipe-guide.js";
+import { recipeForLocale } from "../public/src/localization.js";
 
 test("every stage describes its timeline activity and ingredient chart rows", () => {
   const activities = ["prep", "cooking", "wait", "chill"];
@@ -58,6 +59,51 @@ test("ingredient chart keeps independent mixtures apart until the step that join
   const joined = columns[1].get("egg");
   assert.deepEqual(joined.steps, [steps[4]]);
   assert.ok(steps[4].uses.every(id => columns[1].get(id) === joined));
+});
+
+test("separate action rows link to every direct use in both languages", () => {
+  for (const recipe of recipes) {
+    for (const { ingredients } of recipe.groups) {
+      for (const { id, copy } of ingredients) {
+        if (!copy.en.chartActions && !copy.fr.chartActions) continue;
+        const steps = recipe.steps.filter(step => step.uses.includes(id)).map(step => step.id);
+        for (const language of ["en", "fr"]) {
+          const actions = copy[language].chartActions;
+          const path = `${recipe.id}/${id}/${language}`;
+          assert.deepEqual(new Set(Object.keys(actions ?? {})), new Set(steps), path);
+          for (const step of steps) assert.ok(actions[step].trim(), path);
+        }
+      }
+    }
+  }
+});
+
+test("Bolognese shows seasoning and stock additions separately from the two pans", () => {
+  const source = recipes.find(recipe => recipe.id === "bolognese");
+  for (const language of ["en", "fr"]) {
+    const recipe = recipeForLocale(source, language);
+    const ingredients = recipe.groups.flatMap(group => group.ingredients);
+    const separate = new Set(ingredients.filter(i => i.chartActions).map(i => i.id));
+    const columns = chartColumns(recipe.steps, separate);
+    const stages = id => columns.flatMap(col => (col.get(id)?.steps ?? []).map(step => step.id));
+    assert.deepEqual(stages("paste"), ["paste", "stock", "combine", "simmer", "finish", "rest"]);
+    assert.deepEqual(stages("beef"), ["brown", "stock", "combine", "simmer", "finish", "rest"]);
+    const actions = id => ingredients.find(i => i.id === id).chartActions;
+    assert.deepEqual(Object.keys(actions("salt")), ["sweat", "brown", "soffritto", "rest"]);
+    assert.deepEqual(Object.keys(actions("pepper")), ["concassee", "brown", "rest"]);
+    assert.deepEqual(Object.keys(actions("thyme")), ["concassee"]);
+    assert.deepEqual(Object.keys(actions("bouquet")), ["combine", "finish"]);
+    const stock = ingredients.find(i => i.id === "stock");
+    let total = 0;
+    for (const [id, label] of Object.entries(stock.chartActions)) {
+      const amount = label.match(/(\d+) ml/);
+      assert.ok(amount, label);
+      total += Number(amount[1]);
+      const step = recipe.steps.find(step => step.id === id);
+      assert.ok(step.instructions.some(line => line.includes(amount[0])), label);
+    }
+    assert.equal(total, stock.quantity);
+  }
 });
 
 test("stage times retain sourced handoffs, minimums, per-batch qualifiers and untimed cues", () => {
