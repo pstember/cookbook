@@ -136,23 +136,6 @@
           }
         },
         {
-          "id": "thyme",
-          "food": "thyme",
-          "grams": 2.5,
-          "weightEstimate": true,
-          "quantity": "2–3",
-          "copy": {
-            "en": {
-              "name": "fresh thyme",
-              "unit": "sprigs"
-            },
-            "fr": {
-              "name": "thym frais",
-              "unit": "brins"
-            }
-          }
-        },
-        {
           "id": "espelette",
           "food": "paprika",
           "grams": 0.5,
@@ -332,12 +315,12 @@
           "grams": 25,
           "copy": {
             "en": {
-              "name": "double-concentrated tomato paste",
-              "note": "about 1¼ tbsp"
+              "name": "double-concentrated tomato purée",
+              "note": "about 1¼ tbsp, in addition to the tomatoes or passata"
             },
             "fr": {
               "name": "double concentré de tomates",
-              "note": "environ 1¼ c. à soupe"
+              "note": "environ 1¼ c. à soupe, en plus des tomates ou du coulis"
             }
           }
         },
@@ -351,12 +334,47 @@
             "en": {
               "name": "ready-made beef stock",
               "note": "wine-free, preferably unsalted",
-              "unit": "ml"
+              "unit": "ml",
+              "chartActions": {
+                "stock": "Reduce 300 ml",
+                "combine": "Add 200 ml with the tomatoes",
+                "simmer": "Add 125 ml gradually"
+              }
             },
             "fr": {
               "name": "bouillon de bœuf prêt à l’emploi",
               "note": "sans vin, de préférence sans sel ajouté",
-              "unit": "ml"
+              "unit": "ml",
+              "chartActions": {
+                "stock": "Réduire 300 ml",
+                "combine": "Ajouter 200 ml avec les tomates",
+                "simmer": "Verser 125 ml petit à petit"
+              }
+            }
+          }
+        },
+        {
+          "id": "thyme",
+          "food": "thyme",
+          "grams": 2.5,
+          "weightEstimate": true,
+          "quantity": "2–3",
+          "copy": {
+            "en": {
+              "name": "fresh thyme",
+              "unit": "sprigs",
+              "note": "for the tomato concassée",
+              "chartActions": {
+                "concassee": "Simmer with the tomatoes, then remove"
+              }
+            },
+            "fr": {
+              "name": "thym frais",
+              "unit": "brins",
+              "note": "pour la concassée de tomates",
+              "chartActions": {
+                "concassee": "Laisser frémir avec les tomates, puis retirer"
+              }
             }
           }
         },
@@ -368,11 +386,19 @@
           "copy": {
             "en": {
               "name": "bouquet garni",
-              "note": "1 bay leaf, 4 parsley stalks and 1 thyme sprig, tied together"
+              "note": "1 bay leaf, 4 parsley stalks and 1 thyme sprig, tied together",
+              "chartActions": {
+                "combine": "Add to the sauce",
+                "finish": "Remove before resting"
+              }
             },
             "fr": {
               "name": "bouquet garni",
-              "note": "1 feuille de laurier, 4 queues de persil et 1 brin de thym liés ensemble"
+              "note": "1 feuille de laurier, 4 queues de persil et 1 brin de thym liés ensemble",
+              "chartActions": {
+                "combine": "Ajouter à la sauce",
+                "finish": "Retirer avant le repos"
+              }
             }
           }
         },
@@ -384,11 +410,23 @@
           "copy": {
             "en": {
               "name": "fine salt",
-              "note": "suggested total, adjust to the stock"
+              "note": "suggested total, adjust to the stock",
+              "chartActions": {
+                "sweat": "Pinch for the onion",
+                "brown": "Season the meat",
+                "soffritto": "Pinch for the vegetables",
+                "rest": "Adjust to taste"
+              }
             },
             "fr": {
               "name": "sel fin",
-              "note": "quantité indicative pour toute la recette, selon le bouillon"
+              "note": "quantité indicative pour toute la recette, selon le bouillon",
+              "chartActions": {
+                "sweat": "Une pincée pour l’oignon",
+                "brown": "Saler la viande",
+                "soffritto": "Une pincée pour les légumes",
+                "rest": "Rectifier"
+              }
             }
           }
         },
@@ -400,11 +438,21 @@
           "copy": {
             "en": {
               "name": "black pepper",
-              "note": "suggested total, freshly ground"
+              "note": "suggested total, freshly ground",
+              "chartActions": {
+                "concassee": "Season the tomatoes",
+                "brown": "Season the meat",
+                "rest": "Adjust to taste"
+              }
             },
             "fr": {
               "name": "poivre noir",
-              "note": "quantité indicative pour toute la recette, à moudre"
+              "note": "quantité indicative pour toute la recette, à moudre",
+              "chartActions": {
+                "concassee": "Poivrer les tomates",
+                "brown": "Poivrer la viande",
+                "rest": "Rectifier"
+              }
             }
           }
         }
@@ -580,7 +628,7 @@
       "illustration": "assets/illustrations/steps/bolognese/dice.webp",
       "copy": {
         "en": {
-          "title": "Cut a fine dice",
+          "title": "Dice the vegetables and chop the garlic",
           "instructions": [
             "Peel the onions, carrot and garlic.",
             "Strip any tough strings from the celery.",
@@ -593,7 +641,7 @@
           "caption": "Onion, celery and carrot are diced as finely as the crumbled mince."
         },
         "fr": {
-          "title": "Tailler la brunoise",
+          "title": "Tailler les légumes et hacher l’ail",
           "instructions": [
             "Épluchez les oignons, la carotte et l’ail.",
             "Retirez les fils du céleri.",
@@ -650,7 +698,7 @@
       ],
       "copy": {
         "en": {
-          "title": "Soften the onion",
+          "title": "Soften the onion and garlic",
           "instructions": [
             "Warm 2½ tbsp of olive oil in a saucepan.",
             "Add the 100 g of onion with a pinch of salt.",
@@ -662,7 +710,7 @@
           "caption": "The onion looks translucent with no brown edges."
         },
         "fr": {
-          "title": "Faire suer l’oignon",
+          "title": "Faire suer l’oignon et l’ail",
           "instructions": [
             "Faites chauffer 2½ c. à soupe d’huile d’olive dans une casserole.",
             "Ajoutez les 100 g d’oignon avec une pincée de sel.",
@@ -684,9 +732,8 @@
         "tomato-onion",
         "tomato-garlic",
         "tomato-oil",
-        "thyme",
         "espelette",
-        "salt",
+        "thyme",
         "pepper"
       ],
       "duration": [
@@ -889,7 +936,6 @@
         "carrot",
         "garlic",
         "butter",
-        "salt",
         "paste"
       ],
       "duration": [
@@ -913,21 +959,21 @@
       ],
       "copy": {
         "en": {
-          "title": "Toast the tomato paste",
+          "title": "Toast the tomato purée",
           "instructions": [
             "Push the soffritto to the edges.",
-            "Spoon the tomato paste into the centre.",
-            "Stir the paste against the hot base for 2–3 minutes until brick red.",
-            "Fold the soffritto back through the paste."
+            "Spoon 25 g of double-concentrated tomato purée into the centre.",
+            "Stir the purée against the hot base for 2–3 minutes until brick red.",
+            "Mix the soffritto into the toasted purée."
           ],
           "heat": "Medium-low",
-          "caption": "The paste turns brick red against the hot base."
+          "caption": "The tomato purée turns brick red against the hot base."
         },
         "fr": {
-          "title": "Faire revenir le concentré",
+          "title": "Faire revenir le concentré de tomates",
           "instructions": [
             "Repoussez le soffritto sur les bords.",
-            "Déposez le concentré de tomates au centre.",
+            "Déposez les 25 g de double concentré de tomates au centre.",
             "Remuez le concentré au contact du fond chaud pendant 2 à 3 min, jusqu’à ce qu’il vire au rouge brique.",
             "Mélangez le soffritto au concentré."
           ],
@@ -950,9 +996,7 @@
         "garlic",
         "butter",
         "paste",
-        "stock",
-        "salt",
-        "pepper"
+        "stock"
       ],
       "duration": [
         10,
@@ -975,7 +1019,7 @@
       ],
       "copy": {
         "en": {
-          "title": "Reduce the stock",
+          "title": "Return the meat and reduce the stock",
           "instructions": [
             "Return the meat and all its juices to the soffritto.",
             "Pour in 300 ml of the ready-made beef stock.",
@@ -987,7 +1031,7 @@
           "caption": "The stock lifts the browned bits from the base of the casserole."
         },
         "fr": {
-          "title": "Réduire le bouillon",
+          "title": "Remettre la viande et réduire le bouillon",
           "instructions": [
             "Remettez la viande et tout son jus dans la cocotte.",
             "Versez 300 ml de bouillon de bœuf prêt à l’emploi.",
@@ -1009,7 +1053,6 @@
         "tomato-onion",
         "tomato-garlic",
         "tomato-oil",
-        "thyme",
         "espelette",
         "beef",
         "pork",
@@ -1021,9 +1064,7 @@
         "butter",
         "paste",
         "stock",
-        "bouquet",
-        "salt",
-        "pepper"
+        "bouquet"
       ],
       "illustration": "assets/illustrations/steps/bolognese/combine.webp",
       "copy": {
@@ -1062,7 +1103,6 @@
         "tomato-onion",
         "tomato-garlic",
         "tomato-oil",
-        "thyme",
         "espelette",
         "beef",
         "pork",
@@ -1073,10 +1113,7 @@
         "garlic",
         "butter",
         "paste",
-        "stock",
-        "bouquet",
-        "salt",
-        "pepper"
+        "stock"
       ],
       "duration": [
         150,
@@ -1151,7 +1188,6 @@
         "tomato-onion",
         "tomato-garlic",
         "tomato-oil",
-        "thyme",
         "espelette",
         "beef",
         "pork",
@@ -1162,10 +1198,7 @@
         "garlic",
         "butter",
         "paste",
-        "stock",
-        "bouquet",
-        "salt",
-        "pepper"
+        "bouquet"
       ],
       "duration": [
         30,
@@ -1258,7 +1291,6 @@
         "tomato-onion",
         "tomato-garlic",
         "tomato-oil",
-        "thyme",
         "espelette",
         "beef",
         "pork",
@@ -1269,8 +1301,6 @@
         "garlic",
         "butter",
         "paste",
-        "stock",
-        "bouquet",
         "salt",
         "pepper"
       ],
@@ -1463,7 +1493,8 @@
       "description": "Brown 1 kg of mince, half beef and half pork, in batches. Simmer it with a fine soffritto and a separate tomato concassée. A little piment d’Espelette warms this wine-free ragù for pasta or lasagna.",
       "setup": [
         "Use a wide, heavy casserole with a lid, a saucepan, a fine sieve and a bowl of iced water.",
-        "To skip peeling and seeding, use 875 g to 1 kg of tinned tomato pulp or plain passata and start at step 5.",
+        "Start with about 1.25 kg of whole tomatoes for 1 kg of prepared flesh and juice. Or use 875 g to 1 kg of tinned tomato pulp or plain passata and start at step 5.",
+        "Use the 25 g of double-concentrated tomato purée in step 10 whichever tomatoes you choose.",
         "Choose 625 ml of ready-made beef stock without wine. Taste for salt after the stock has reduced."
       ],
       "allergens": [
@@ -1477,7 +1508,8 @@
       "description": "Faites dorer 1 kg de viande hachée, moitié bœuf, moitié porc, en plusieurs fois. Laissez mijoter avec un soffritto finement taillé et une concassée de tomates préparée à part. Une pointe de piment d’Espelette relève cette bolognaise sans vin, pour les pâtes ou les lasagnes.",
       "setup": [
         "Prévoyez une cocotte large à fond épais avec couvercle, une casserole, une passoire fine et un saladier d’eau glacée.",
-        "Pour gagner du temps, utilisez 875 g à 1 kg de pulpe de tomates en boîte ou de coulis nature et commencez à l’étape 5.",
+        "Prévoyez environ 1,25 kg de tomates entières pour obtenir 1 kg de chair et de jus. Avec 875 g à 1 kg de pulpe en boîte ou de coulis nature, commencez à l’étape 5.",
+        "Dans les deux cas, utilisez les 25 g de double concentré de tomates à l’étape 10.",
         "Choisissez 625 ml de bouillon de bœuf prêt à l’emploi sans vin. Attendez la fin de la réduction pour rectifier l’assaisonnement."
       ],
       "allergens": [

@@ -73,23 +73,24 @@ export function renderTimeline(container, steps) {
 
 // Independent ingredient streams share a column. Consecutive actions on the same
 // mixture share a cell so the chart remains readable on a printed sheet.
-export function chartColumns(steps) {
+export function chartColumns(steps, separateRows = new Set()) {
   const columns = [];
   const lastUse = new Map();
   for (const step of steps) {
-    const ingredients = new Set(step.uses);
-    if (!ingredients.size) continue;
-    const previous = Math.max(-1, ...Array.from(ingredients, id => lastUse.get(id) ?? -1));
-    const prior = columns[previous]?.get(step.uses[0]);
-    if (prior && prior.ingredients.size === ingredients.size &&
-        [...ingredients].every(id => prior.ingredients.has(id) && lastUse.get(id) === previous)) {
+    // A stock poured in stages or a seasoning shared across pans doesn't join the mixtures.
+    const uses = step.uses.filter(id => !separateRows.has(id));
+    if (!uses.length) continue;
+    const previous = Math.max(-1, ...uses.map(id => lastUse.get(id) ?? -1));
+    const prior = columns[previous]?.get(uses[0]);
+    if (prior && prior.ingredients.size === uses.length &&
+        uses.every(id => prior.ingredients.has(id) && lastUse.get(id) === previous)) {
       prior.steps.push(step);
       continue;
     }
     const columnIndex = previous + 1;
     const column = columns[columnIndex] ?? new Map();
-    const cell = { ingredients, steps: [step] };
-    for (const id of ingredients) {
+    const cell = { ingredients: new Set(uses), steps: [step] };
+    for (const id of uses) {
       column.set(id, cell);
       lastUse.set(id, columnIndex);
     }
@@ -100,17 +101,29 @@ export function chartColumns(steps) {
 
 export function renderChart(container, recipe, amountRows) {
   const rows = recipe.groups.flatMap(group => group.ingredients.map(ingredient => ({ ingredient, group })));
-  const columns = chartColumns(recipe.steps);
+  const separateRows = new Set(rows.flatMap(({ ingredient }) => ingredient.chartActions ? [ingredient.id] : []));
+  const columns = chartColumns(recipe.steps, separateRows);
+  const actionWidth = Math.max(1, columns.length);
   const stepNumbers = new Map(recipe.steps.map((step, i) => [step.id, i + 1]));
-  if (!columns.length) return;
+  if (!columns.length && !separateRows.size) return;
+  function stepLink(step, label = step.title) {
+    const link = element("a", null, `${stepNumbers.get(step.id)}. ${label}`);
+    link.href = `#step-${step.id}`;
+    return link;
+  }
   const table = element("table", "recipe-chart");
   const head = table.createTHead();
   const row = head.insertRow();
-  const names = [ui("Component", "Élément"), ui("Ingredient", "Ingrédient"), ui("Weight", "Poids"),
-    ...columns.map((_, i) => `Action ${i + 1}`)];
+  const names = [ui("Component", "Élément"), ui("Ingredient", "Ingrédient"), ui("Weight", "Poids")];
+  if (!separateRows.size) names.push(...columns.map((_, i) => `Action ${i + 1}`));
   for (const name of names) {
     const th = element("th", null, name);
     th.scope = "col";
+    row.append(th);
+  }
+  if (separateRows.size) {
+    const th = element("th", null, ui("Method · follow the step numbers", "Préparation · suivez les étapes dans l’ordre indiqué"));
+    th.colSpan = actionWidth;
     row.append(th);
   }
   const body = table.createTBody();
@@ -128,18 +141,24 @@ export function renderChart(container, recipe, amountRows) {
     const amount = element("td", "chart-amount");
     amountRows.push({ ingredient, amount });
     tr.append(name, amount);
+    if (ingredient.chartActions) {
+      const cell = element("td", "chart-additions");
+      cell.colSpan = actionWidth;
+      for (const step of recipe.steps) {
+        if (step.uses.includes(ingredient.id)) cell.append(stepLink(step, ingredient.chartActions[step.id]));
+      }
+      tr.append(cell);
+      return;
+    }
     for (const col of columns) {
       const action = col.get(ingredient.id);
-      if (rowIndex && col.get(rows[rowIndex - 1].ingredient.id) === action) continue;
+      const sameCell = other => !other.ingredient.chartActions && col.get(other.ingredient.id) === action;
+      if (rowIndex && sameCell(rows[rowIndex - 1])) continue;
       let end = rowIndex + 1;
-      while (end < rows.length && col.get(rows[end].ingredient.id) === action) end++;
+      while (end < rows.length && sameCell(rows[end])) end++;
       const cell = element("td", action ? "chart-action" : "chart-idle");
       cell.rowSpan = end - rowIndex;
-      for (const step of action?.steps ?? []) {
-        const link = element("a", null, `${stepNumbers.get(step.id)}. ${step.title}`);
-        link.href = `#step-${step.id}`;
-        cell.append(link);
-      }
+      for (const step of action?.steps ?? []) cell.append(stepLink(step));
       tr.append(cell);
     }
   });
