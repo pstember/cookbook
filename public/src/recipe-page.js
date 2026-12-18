@@ -397,7 +397,10 @@ function renderRecipe(recipe) {
     const servings = byId("hero-servings");
     if (servings) servings.textContent = typeof state.servings === "number" ? number.format(state.servings) : state.servings;
     for (const { node, line } of setupLines) node.textContent = line.replaceAll("{tins}", batch?.tins ?? "");
-    for (const { ingredient, amount } of chartAmounts) amount.textContent = formatGramAmount(ingredient, scale);
+    for (const { ingredient, amount, measure } of chartAmounts) {
+      amount.textContent = formatGramAmount(ingredient, scale);
+      if (measure) measure.textContent = formatSourceAmount(ingredient, scale);
+    }
     for (const { ingredient, label, amount, note, volume } of ingredientRows) {
       const grams = formatGramAmount(ingredient, scale);
       const sourceAmount = formatSourceAmount(ingredient, scale);

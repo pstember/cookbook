@@ -84,6 +84,7 @@
 .recipe-chart thead th { background: var(--oat); font-size: .75rem; }
 .recipe-chart .chart-group { width: 12%; text-align: left; background: var(--tone); font-family: var(--display); }
 .chart-ingredient { width: 22%; text-align: left; font-weight: 500; }
+.chart-measure { display: block; margin-top: .12em; font-size: .9em; font-weight: 400; color: #4f5346; }
 .chart-ingredient, .chart-amount { background: var(--tint); }
 .chart-amount { width: 9%; font-variant-numeric: tabular-nums; text-align: right; font-weight: 700; }
 .chart-action { text-align: center; }

@@ -9,6 +9,7 @@
     "id": { "$ref": "#/$defs/id" },
     "category": { "$ref": "#/$defs/text" },
     "servings": { "type": ["integer", "string"], "minimum": 1, "minLength": 1 },
+    "showChartMeasures": { "type": "boolean" },
     "thumbnail": { "$ref": "#/$defs/text" },
     "image": {
       "type": "object",

@@ -16,6 +16,7 @@
     }
   },
   "servings": "8–10",
+  "showChartMeasures": true,
   "times": [
     {
       "icon": "clock",
@@ -77,14 +78,17 @@
           "food": "tomato",
           "grams": 1000,
           "weightEstimate": true,
+          "quantity": "12–15",
           "copy": {
             "en": {
               "name": "ripe plum tomatoes",
-              "note": "prepared weight, from about 1.25 kg whole"
+              "note": "about 1.25 kg whole for 1 kg of flesh and juice",
+              "unit": "medium tomatoes"
             },
             "fr": {
               "name": "tomates allongées bien mûres",
-              "note": "poids préparé, prévoir environ 1,25 kg de tomates entières"
+              "note": "environ 1,25 kg de tomates entières pour 1 kg de chair et de jus",
+              "unit": "tomates moyennes"
             }
           }
         },
@@ -92,12 +96,17 @@
           "id": "tomato-onion",
           "food": "onion",
           "grams": 100,
+          "quantity": 1,
           "copy": {
             "en": {
-              "name": "onion"
+              "name": "onion",
+              "unit": "medium onion",
+              "note": "use the smaller one, peeled"
             },
             "fr": {
-              "name": "oignon"
+              "name": "oignon",
+              "unit": "oignon moyen",
+              "note": "le plus petit des deux, pesé épluché"
             }
           }
         },
@@ -123,7 +132,7 @@
           "food": "oliveOil",
           "grams": 33.75,
           "weightEstimate": true,
-          "quantity": 2.5,
+          "quantity": "2½",
           "copy": {
             "en": {
               "name": "olive oil",
@@ -169,14 +178,17 @@
           "id": "beef",
           "food": "beefMince",
           "grams": 500,
+          "quantity": 1,
           "copy": {
             "en": {
               "name": "minced beef",
-              "note": "chuck, 15–20% fat"
+              "note": "chuck, 15–20% fat",
+              "unit": "pack of 500 g"
             },
             "fr": {
               "name": "bœuf haché",
-              "note": "paleron, 15 à 20 % de matière grasse"
+              "note": "paleron, 15 à 20 % de matière grasse",
+              "unit": "barquette de 500 g"
             }
           }
         },
@@ -184,14 +196,17 @@
           "id": "pork",
           "food": "porkMince",
           "grams": 500,
+          "quantity": 1,
           "copy": {
             "en": {
               "name": "minced pork",
-              "note": "preferably shoulder"
+              "note": "preferably shoulder",
+              "unit": "pack of 500 g"
             },
             "fr": {
               "name": "porc haché",
-              "note": "de préférence dans l’épaule"
+              "note": "de préférence dans l’épaule",
+              "unit": "barquette de 500 g"
             }
           }
         },
@@ -200,7 +215,7 @@
           "food": "oliveOil",
           "grams": 33.75,
           "weightEstimate": true,
-          "quantity": 2.5,
+          "quantity": "2½",
           "copy": {
             "en": {
               "name": "olive oil",
@@ -231,12 +246,17 @@
           "id": "onion",
           "food": "onion",
           "grams": 125,
+          "quantity": 1,
           "copy": {
             "en": {
-              "name": "onion"
+              "name": "onion",
+              "unit": "medium onion",
+              "note": "use the larger one, peeled"
             },
             "fr": {
-              "name": "oignon"
+              "name": "oignon",
+              "unit": "oignon moyen",
+              "note": "le plus gros des deux, pesé épluché"
             }
           }
         },
@@ -244,12 +264,15 @@
           "id": "celery",
           "food": "celery",
           "grams": 125,
+          "quantity": 3,
           "copy": {
             "en": {
-              "name": "celery stalks"
+              "name": "celery stalks",
+              "unit": "medium sticks"
             },
             "fr": {
-              "name": "céleri-branche"
+              "name": "céleri-branche",
+              "unit": "branches moyennes"
             }
           }
         },
@@ -257,12 +280,15 @@
           "id": "carrot",
           "food": "carrot",
           "grams": 125,
+          "quantity": 1,
           "copy": {
             "en": {
-              "name": "carrot"
+              "name": "carrot",
+              "unit": "large or 2 small carrots"
             },
             "fr": {
-              "name": "carotte"
+              "name": "carotte",
+              "unit": "grosse ou 2 petites carottes"
             }
           }
         },
@@ -271,7 +297,7 @@
           "food": "garlic",
           "grams": 7.5,
           "weightEstimate": true,
-          "quantity": 2.5,
+          "quantity": "2–3",
           "copy": {
             "en": {
               "name": "garlic",
@@ -287,12 +313,17 @@
           "id": "butter",
           "food": "butter",
           "grams": 25,
+          "quantity": "1¾",
           "copy": {
             "en": {
-              "name": "unsalted butter"
+              "name": "unsalted butter",
+              "unit": "tbsp",
+              "note": "about a tenth of a 250 g block"
             },
             "fr": {
-              "name": "beurre doux"
+              "name": "beurre doux",
+              "unit": "c. à soupe",
+              "note": "environ un dixième d’une plaquette de 250 g"
             }
           }
         }
@@ -313,14 +344,17 @@
           "id": "paste",
           "food": "tomatoPaste",
           "grams": 25,
+          "quantity": "1½",
           "copy": {
             "en": {
               "name": "double-concentrated tomato purée",
-              "note": "about 1¼ tbsp, in addition to the tomatoes or passata"
+              "note": "in addition to the tomatoes or passata",
+              "unit": "level tbsp"
             },
             "fr": {
               "name": "double concentré de tomates",
-              "note": "environ 1¼ c. à soupe, en plus des tomates ou du coulis"
+              "note": "en plus des tomates ou du coulis",
+              "unit": "c. à soupe rases"
             }
           }
         },
@@ -333,7 +367,7 @@
           "copy": {
             "en": {
               "name": "ready-made beef stock",
-              "note": "wine-free, preferably unsalted",
+              "note": "one 500 ml carton plus 125 ml, wine-free and preferably unsalted",
               "unit": "ml",
               "chartActions": {
                 "stock": "Reduce 300 ml",
@@ -343,7 +377,7 @@
             },
             "fr": {
               "name": "bouillon de bœuf prêt à l’emploi",
-              "note": "sans vin, de préférence sans sel ajouté",
+              "note": "une brique de 500 ml et 125 ml de plus, sans vin et de préférence sans sel ajouté",
               "unit": "ml",
               "chartActions": {
                 "stock": "Réduire 300 ml",
@@ -383,6 +417,7 @@
           "food": "thyme",
           "grams": 6.25,
           "weightEstimate": true,
+          "quantity": 1,
           "copy": {
             "en": {
               "name": "bouquet garni",
@@ -390,7 +425,8 @@
               "chartActions": {
                 "combine": "Add to the sauce",
                 "finish": "Remove before resting"
-              }
+              },
+              "unit": "bundle"
             },
             "fr": {
               "name": "bouquet garni",
@@ -398,7 +434,8 @@
               "chartActions": {
                 "combine": "Ajouter à la sauce",
                 "finish": "Retirer avant le repos"
-              }
+              },
+              "unit": "bouquet"
             }
           }
         },
@@ -407,26 +444,29 @@
           "food": "tableSalt",
           "grams": 6.25,
           "weightEstimate": true,
+          "quantity": 1,
           "copy": {
             "en": {
               "name": "fine salt",
-              "note": "suggested total, adjust to the stock",
+              "note": "total for the whole pot, less if the stock is salted",
               "chartActions": {
                 "sweat": "Pinch for the onion",
                 "brown": "Season the meat",
                 "soffritto": "Pinch for the vegetables",
                 "rest": "Adjust to taste"
-              }
+              },
+              "unit": "level tsp"
             },
             "fr": {
               "name": "sel fin",
-              "note": "quantité indicative pour toute la recette, selon le bouillon",
+              "note": "pour toute la recette, moins si le bouillon est salé",
               "chartActions": {
                 "sweat": "Une pincée pour l’oignon",
                 "brown": "Saler la viande",
                 "soffritto": "Une pincée pour les légumes",
                 "rest": "Rectifier"
-              }
+              },
+              "unit": "c. à café rase"
             }
           }
         },
@@ -435,24 +475,27 @@
           "food": "blackPepper",
           "grams": 1.25,
           "weightEstimate": true,
+          "quantity": "½",
           "copy": {
             "en": {
               "name": "black pepper",
-              "note": "suggested total, freshly ground",
+              "note": "total for the whole pot, freshly ground",
               "chartActions": {
                 "concassee": "Season the tomatoes",
                 "brown": "Season the meat",
                 "rest": "Adjust to taste"
-              }
+              },
+              "unit": "tsp"
             },
             "fr": {
               "name": "poivre noir",
-              "note": "quantité indicative pour toute la recette, à moudre",
+              "note": "pour toute la recette, fraîchement moulu",
               "chartActions": {
                 "concassee": "Poivrer les tomates",
                 "brown": "Poivrer la viande",
                 "rest": "Rectifier"
-              }
+              },
+              "unit": "c. à café"
             }
           }
         }
@@ -632,10 +675,10 @@
           "instructions": [
             "Peel the onions, carrot and garlic.",
             "Strip any tough strings from the celery.",
-            "Dice the onions, celery and carrot into 2–3 mm cubes.",
+            "Dice the onions, celery and carrot into 2–3 mm cubes, keeping the two onions separate.",
             "Finely chop the garlic.",
-            "Set aside 100 g of onion and 4 small chopped garlic cloves for the tomatoes.",
-            "Keep the remaining 125 g of onion with the same weight each of celery and carrot for the soffritto."
+            "Set aside the smaller onion (about 100 g) and 4 small chopped garlic cloves for the tomatoes.",
+            "Keep the larger onion (about 125 g) with the same weight each of celery and carrot for the soffritto."
           ],
           "timing": "Before cooking the onions",
           "caption": "Onion, celery and carrot are diced as finely as the crumbled mince."
@@ -645,10 +688,10 @@
           "instructions": [
             "Épluchez les oignons, la carotte et l’ail.",
             "Retirez les fils du céleri.",
-            "Taillez les oignons, le céleri et la carotte en dés de 2 à 3 mm.",
+            "Taillez les oignons, le céleri et la carotte en dés de 2 à 3 mm, en gardant les deux oignons séparés.",
             "Hachez finement l’ail.",
-            "Réservez 100 g d’oignon et 4 petites gousses d’ail hachées pour les tomates.",
-            "Réunissez les 125 g d’oignon restants et le même poids de céleri et de carotte pour le soffritto."
+            "Réservez le plus petit oignon (environ 100 g) et 4 petites gousses d’ail hachées pour les tomates.",
+            "Réunissez le plus gros oignon (environ 125 g) et le même poids de céleri et de carotte pour le soffritto."
           ],
           "timing": "Avant la cuisson des oignons",
           "caption": "Les dés d’oignon, de céleri et de carotte ont la taille de petits grains de viande hachée."
@@ -903,7 +946,7 @@
             "Add the equal parts of onion, celery and carrot with a pinch of salt.",
             "Cook gently for 20–25 minutes until the carrot crushes easily under the spoon.",
             "Scrape the base regularly as the vegetables release their juices.",
-            "Stir in the remaining 2½ chopped garlic cloves.",
+            "Stir in the remaining 2–3 chopped garlic cloves.",
             "Cook for 1–2 minutes until fragrant."
           ],
           "heat": "Medium-low",
@@ -918,7 +961,7 @@
             "Ajoutez les parts égales d’oignon, de céleri et de carotte avec une pincée de sel.",
             "Laissez fondre 20 à 25 min, jusqu’à ce que la carotte s’écrase sous la cuillère.",
             "Décollez régulièrement les sucs à mesure que les légumes rendent leur eau.",
-            "Incorporez les 2½ gousses d’ail hachées restantes.",
+            "Incorporez les 2 à 3 gousses d’ail hachées restantes.",
             "Laissez cuire 1 à 2 min, jusqu’à ce que l’ail embaume."
           ],
           "heat": "Feu moyen-doux",
@@ -962,7 +1005,7 @@
           "title": "Toast the tomato purée",
           "instructions": [
             "Push the soffritto to the edges.",
-            "Spoon 25 g of double-concentrated tomato purée into the centre.",
+            "Spoon 25 g of double-concentrated tomato purée (about 1½ level tbsp) into the centre.",
             "Stir the purée against the hot base for 2–3 minutes until brick red.",
             "Mix the soffritto into the toasted purée."
           ],
@@ -973,7 +1016,7 @@
           "title": "Faire revenir le concentré de tomates",
           "instructions": [
             "Repoussez le soffritto sur les bords.",
-            "Déposez les 25 g de double concentré de tomates au centre.",
+            "Déposez les 25 g de double concentré de tomates (environ 1½ c. à soupe rases) au centre.",
             "Remuez le concentré au contact du fond chaud pendant 2 à 3 min, jusqu’à ce qu’il vire au rouge brique.",
             "Mélangez le soffritto au concentré."
           ],
@@ -1493,6 +1536,7 @@
       "description": "Brown 1 kg of mince, half beef and half pork, in batches. Simmer it with a fine soffritto and a separate tomato concassée. A little piment d’Espelette warms this wine-free ragù for pasta or lasagna.",
       "setup": [
         "Use a wide, heavy casserole with a lid, a saucepan, a fine sieve and a bowl of iced water.",
+        "Use two medium onions in total. Counts and spoonfuls are approximate.",
         "Start with about 1.25 kg of whole tomatoes for 1 kg of prepared flesh and juice. Or use 875 g to 1 kg of tinned tomato pulp or plain passata and start at step 5.",
         "Use the 25 g of double-concentrated tomato purée in step 10 whichever tomatoes you choose.",
         "Choose 625 ml of ready-made beef stock without wine. Taste for salt after the stock has reduced."
@@ -1508,6 +1552,7 @@
       "description": "Faites dorer 1 kg de viande hachée, moitié bœuf, moitié porc, en plusieurs fois. Laissez mijoter avec un soffritto finement taillé et une concassée de tomates préparée à part. Une pointe de piment d’Espelette relève cette bolognaise sans vin, pour les pâtes ou les lasagnes.",
       "setup": [
         "Prévoyez une cocotte large à fond épais avec couvercle, une casserole, une passoire fine et un saladier d’eau glacée.",
+        "Prévoyez deux oignons moyens en tout. Les quantités en pièces et en cuillerées sont approximatives.",
         "Prévoyez environ 1,25 kg de tomates entières pour obtenir 1 kg de chair et de jus. Avec 875 g à 1 kg de pulpe en boîte ou de coulis nature, commencez à l’étape 5.",
         "Dans les deux cas, utilisez les 25 g de double concentré de tomates à l’étape 10.",
         "Choisissez 625 ml de bouillon de bœuf prêt à l’emploi sans vin. Attendez la fin de la réduction pour rectifier l’assaisonnement."

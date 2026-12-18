@@ -138,8 +138,11 @@ export function renderChart(container, recipe, amountRows) {
     }
     const name = element("th", "chart-ingredient", ingredient.name);
     name.scope = "row";
+    const measure = recipe.showChartMeasures && ingredient.quantity != null
+      ? element("small", "chart-measure") : null;
+    if (measure) name.append(measure);
     const amount = element("td", "chart-amount");
-    amountRows.push({ ingredient, amount });
+    amountRows.push({ ingredient, amount, measure });
     tr.append(name, amount);
     if (ingredient.chartActions) {
       const cell = element("td", "chart-additions");
