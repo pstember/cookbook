@@ -421,18 +421,18 @@
           "copy": {
             "en": {
               "name": "bouquet garni",
-              "note": "1 bay leaf, 4 parsley stalks and 1 thyme sprig, tied together",
+              "note": "1 bay leaf, 4 parsley stalks and 1 thyme sprig tied together, or 1 ready-made sachet",
               "chartActions": {
-                "combine": "Add to the sauce",
+                "combine": "Add 1 bundle or 1 sachet",
                 "finish": "Remove before resting"
               },
               "unit": "bundle"
             },
             "fr": {
               "name": "bouquet garni",
-              "note": "1 feuille de laurier, 4 queues de persil et 1 brin de thym liés ensemble",
+              "note": "1 feuille de laurier, 4 queues de persil et 1 brin de thym liés ensemble, ou 1 sachet prêt à l’emploi",
               "chartActions": {
-                "combine": "Ajouter à la sauce",
+                "combine": "Ajouter 1 bouquet ou 1 sachet",
                 "finish": "Retirer avant le repos"
               },
               "unit": "bouquet"
@@ -804,8 +804,10 @@
           "instructions": [
             "Add 1 kg of chopped tomatoes including their strained juice, or 875 g to 1 kg of tinned tomato pulp or plain passata.",
             "Season with 2–3 fresh thyme sprigs, 2–3 pinches of piment d’Espelette and a few grinds of black pepper.",
-            "Simmer uncovered for 30–45 minutes until the tomatoes thicken and no watery puddles remain.",
-            "Stir occasionally, especially towards the end.",
+            "Simmer uncovered until the tomatoes are thick but still juicy, about 30–45 minutes.",
+            "Stir occasionally, more often towards the end.",
+            "Draw a wooden spoon across the bottom of the pan. If the trail fills immediately, simmer a little longer.",
+            "Stop when the trail takes about 2–3 seconds to close. A little juice on the surface is fine.",
             "Remove the 2–3 thyme sprigs.",
             "Set the concassée aside."
           ],
@@ -817,8 +819,10 @@
           "instructions": [
             "Ajoutez 1 kg de tomates concassées, jus filtré compris, ou 875 g à 1 kg de pulpe en boîte ou de coulis nature.",
             "Assaisonnez avec 2 à 3 brins de thym frais, 2 à 3 pincées de piment d’Espelette et quelques tours de moulin à poivre noir.",
-            "Laissez frémir à découvert 30 à 45 min, jusqu’à ce que la concassée épaississe et ne rende plus d’eau.",
-            "Remuez de temps en temps, surtout en fin de cuisson.",
+            "Laissez frémir à découvert environ 30 à 45 min, le temps d’obtenir une concassée épaisse mais encore juteuse.",
+            "Remuez de temps en temps, puis plus souvent en fin de cuisson.",
+            "Tracez un sillon au fond de la casserole avec une cuillère en bois. S’il se referme aussitôt, prolongez un peu la cuisson.",
+            "Arrêtez la cuisson quand le sillon met environ 2 à 3 secondes à se refermer. Il peut rester un peu de jus en surface.",
             "Retirez les 2 à 3 brins de thym.",
             "Réservez la concassée."
           ],
@@ -1118,8 +1122,8 @@
           "instructions": [
             "Fold in all the tomato concassée from step 7.",
             "Pour in another 200 ml of beef stock, keeping 125 ml for the simmer.",
-            "Tie 1 bay leaf, 4 parsley stalks and 1 fresh thyme sprig into a bouquet garni.",
-            "Nestle the bouquet garni in the sauce.",
+            "Tie 1 bay leaf, 4 parsley stalks and 1 fresh thyme sprig together, or use 1 ready-made bouquet garni sachet.",
+            "Nestle the herb bundle or sachet in the sauce.",
             "Bring just to a simmer."
           ],
           "heat": "Medium",
@@ -1131,8 +1135,8 @@
           "instructions": [
             "Incorporez toute la concassée de tomates de l’étape 7.",
             "Versez encore 200 ml de bouillon de bœuf en gardant 125 ml pour le mijotage.",
-            "Liez 1 feuille de laurier, 4 queues de persil et 1 brin de thym frais pour former un bouquet garni.",
-            "Glissez le bouquet garni dans la sauce.",
+            "Liez 1 feuille de laurier, 4 queues de persil et 1 brin de thym frais, ou utilisez 1 sachet de bouquet garni prêt à l’emploi.",
+            "Glissez le bouquet ou le sachet dans la sauce.",
             "Portez juste à frémissement."
           ],
           "heat": "Feu moyen",
@@ -1273,7 +1277,7 @@
             "Uncover the casserole.",
             "Simmer for the final 30 minutes, for 3–4 hours of gentle simmering in all.",
             "Stir more often as the sauce thickens.",
-            "Lift out the bouquet garni with its bay leaf, 4 parsley stalks and thyme sprig."
+            "Lift out the bouquet garni (1 herb bundle or 1 sachet)."
           ],
           "heat": "Very low",
           "caption": "The spoon leaves a trail across the bottom of the pot."
@@ -1284,7 +1288,7 @@
             "Retirez le couvercle.",
             "Poursuivez la cuisson 30 min à découvert, soit 3 à 4 h de mijotage en tout.",
             "Remuez plus souvent à mesure que la sauce épaissit.",
-            "Retirez le bouquet garni avec sa feuille de laurier, ses 4 queues de persil et son brin de thym."
+            "Retirez le bouquet garni (1 bouquet frais ou 1 sachet)."
           ],
           "heat": "Feu très doux",
           "caption": "La cuillère trace un sillon au fond de la cocotte."
