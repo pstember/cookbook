@@ -6,6 +6,23 @@ const usdaFruit = "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/r
 const milkDensity = 186 / 180; // g per ml
 
 export const foodData = {
+  lactoseFreeCream: {
+    source: "Arla Lactofree Cream 250 ml · Sainsbury’s", sourceFr: "Crème Arla Lactofree 250 ml · Sainsbury’s",
+    url: "https://www.sainsburys.co.uk/groceries/product/arla-lactofree-cream-250ml",
+    // Assume 1 g/ml. Salt proxy from https://www.arlafoods.co.uk/brands/lactofree/whipping-and-cooking-cream-200ml/
+    kj: 1420, kcal: 345, fat: 36, saturates: 23, carbs: 2.9, sugars: 2.9, fibre: 0, protein: 2.3, salt: 0.07,
+  },
+  raspberries: {
+    source: "Tesco Finest raspberries", sourceFr: "Framboises Tesco Finest",
+    url: "https://www.tesco.com/shop/en-GB/products/287377771",
+    kj: 141, kcal: 34, fat: 0.3, saturates: 0.1, carbs: 5.1, sugars: 5.1, fibre: 3.7, protein: 0.8, salt: 0,
+  },
+  goldGelatine: {
+    source: "Mr. P gold grade gelatine leaf", sourceFr: "Gélatine en feuilles qualité or Mr. P",
+    url: "https://www.mrpingredients.com/product/gold-grade-gelatine-leaf/",
+    // Midpoint of the protein range. Use upper bounds for fat, saturates and salt.
+    kj: 1444, kcal: 336, fat: 0.6, saturates: 0.3, carbs: 0, sugars: 0, fibre: 0, protein: 87, salt: 1,
+  },
   flour: {
     source: "McDougalls plain flour label",
     sourceFr: "Étiquette de la farine blanche McDougalls",

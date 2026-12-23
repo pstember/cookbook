@@ -1,0 +1,706 @@
+{
+  "$schema": "../recipe.schema.json",
+  "schemaVersion": 1,
+  "id": "raspberry-panna-cotta",
+  "category": "Desserts",
+  "servings": 4,
+  "image": {
+    "src": "assets/illustrations/steps/raspberry-panna-cotta/serve.webp",
+    "copy": {
+      "en": {
+        "alt": "Vanilla panna cotta topped with raspberry coulis."
+      },
+      "fr": {
+        "alt": "Panna cotta à la vanille nappée de coulis de framboises."
+      }
+    }
+  },
+  "times": [
+    {
+      "icon": "snow",
+      "copy": {
+        "en": {
+          "label": "Chill",
+          "value": "4 hr minimum"
+        },
+        "fr": {
+          "label": "Au frais",
+          "value": "4 h minimum"
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "tone": "yellow",
+      "copy": {
+        "en": {
+          "title": "Vanilla cream"
+        },
+        "fr": {
+          "title": "Crème vanillée"
+        }
+      },
+      "ingredients": [
+        {
+          "id": "cream",
+          "food": "lactoseFreeCream",
+          "grams": 250,
+          "volumeMl": 250,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "lactose-free whipping cream"
+            },
+            "fr": {
+              "name": "de crème liquide entière sans lactose"
+            }
+          }
+        },
+        {
+          "id": "milk",
+          "food": "wholeMilk",
+          "grams": 170.5,
+          "volumeMl": 165,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "whole milk",
+              "note": "Use lactose-free milk for a lactose-free dessert."
+            },
+            "fr": {
+              "name": "de lait entier",
+              "note": "Pour un dessert sans lactose, utilisez du lait sans lactose."
+            }
+          }
+        },
+        {
+          "id": "sugar",
+          "food": "sugar",
+          "grams": 42,
+          "copy": {
+            "en": {
+              "name": "caster sugar"
+            },
+            "fr": {
+              "name": "de sucre en poudre"
+            }
+          }
+        },
+        {
+          "id": "vanilla",
+          "food": "vanillaExtract",
+          "grams": 7.5,
+          "volumeMl": 7.5,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "vanilla extract",
+              "note": "1½ tsp or use 1 vanilla pod instead."
+            },
+            "fr": {
+              "name": "d’extrait de vanille",
+              "note": "1½ c. à café ou 1 gousse de vanille à la place."
+            }
+          }
+        },
+        {
+          "id": "gelatine",
+          "food": "goldGelatine",
+          "grams": 3.5,
+          "copy": {
+            "en": {
+              "name": "leaf gelatine",
+              "note": "Dry weight at 200 Bloom. Use 1¾ sheets only if each weighs 2 g."
+            },
+            "fr": {
+              "name": "de gélatine en feuilles",
+              "note": "Poids sec à 200 Bloom. Comptez 1¾ feuille seulement si chaque feuille pèse 2 g."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tone": "pink",
+      "copy": {
+        "en": {
+          "title": "Raspberry coulis"
+        },
+        "fr": {
+          "title": "Coulis de framboises"
+        }
+      },
+      "ingredients": [
+        {
+          "id": "berries",
+          "food": "raspberries",
+          "grams": 150,
+          "copy": {
+            "en": {
+              "name": "raspberries"
+            },
+            "fr": {
+              "name": "de framboises"
+            }
+          }
+        },
+        {
+          "id": "fruit-sugar",
+          "food": "sugar",
+          "grams": 25,
+          "copy": {
+            "en": {
+              "name": "caster sugar"
+            },
+            "fr": {
+              "name": "de sucre en poudre"
+            }
+          }
+        },
+        {
+          "id": "lemon",
+          "food": "juice",
+          "grams": 5,
+          "volumeMl": 5,
+          "weightEstimate": true,
+          "copy": {
+            "en": {
+              "name": "lemon juice",
+              "note": "1 tsp"
+            },
+            "fr": {
+              "name": "de jus de citron",
+              "note": "1 c. à café"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "soak",
+      "activity": "wait",
+      "tone": "yellow",
+      "uses": [
+        "gelatine"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-panna-cotta/soak.webp",
+      "copy": {
+        "en": {
+          "title": "Soften the gelatine",
+          "caption": "Keep the sheets under cold water.",
+          "instructions": [
+            "Separate the sheets.",
+            "Soak in cold water for 5–10 minutes or as directed on the pack.",
+            "Check that the centre feels soft."
+          ],
+          "wait": "Until flexible"
+        },
+        "fr": {
+          "title": "Ramollir la gélatine",
+          "caption": "Immergez les feuilles dans l’eau froide.",
+          "instructions": [
+            "Séparez les feuilles.",
+            "Faites-les tremper dans l’eau froide 5 à 10 min ou selon le paquet.",
+            "Vérifiez que le centre est souple."
+          ],
+          "wait": "Jusqu’à ce qu’elles soient souples"
+        }
+      },
+      "duration": [
+        5,
+        10
+      ],
+      "timers": [
+        {
+          "minutes": 5,
+          "afterInstruction": 2,
+          "copy": {
+            "en": {
+              "label": "Check the sheets"
+            },
+            "fr": {
+              "label": "Vérifier les feuilles"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "activity": "cooking",
+      "tone": "yellow",
+      "uses": [
+        "cream",
+        "milk",
+        "sugar",
+        "vanilla"
+      ],
+      "during": "soak",
+      "illustration": "assets/illustrations/steps/raspberry-panna-cotta/heat.webp",
+      "copy": {
+        "en": {
+          "title": "Warm the cream",
+          "caption": "Stir gently without boiling.",
+          "instructions": [
+            "Combine the cream, milk and sugar in a small pan.",
+            "If using a pod, split it lengthways.",
+            "Add the scraped seeds and pod, or the vanilla extract.",
+            "Stir over low heat until the sugar dissolves and the cream reaches 75–80°C."
+          ],
+          "heat": "Low · 75–80°C"
+        },
+        "fr": {
+          "title": "Chauffer la crème",
+          "caption": "Remuez sans faire bouillir.",
+          "instructions": [
+            "Réunissez la crème, le lait et le sucre dans une petite casserole.",
+            "Si vous utilisez une gousse, fendez-la en deux.",
+            "Ajoutez les graines et la gousse ou l’extrait de vanille.",
+            "Remuez à feu doux jusqu’à dissolution du sucre et jusqu’à 75–80 °C."
+          ],
+          "heat": "Feu doux · 75–80 °C"
+        }
+      }
+    },
+    {
+      "id": "infuse",
+      "activity": "wait",
+      "tone": "yellow",
+      "uses": [
+        "cream",
+        "milk",
+        "sugar",
+        "vanilla"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-panna-cotta/infuse.webp",
+      "copy": {
+        "en": {
+          "title": "Infuse the vanilla",
+          "caption": "Leave the pod in the warm cream.",
+          "instructions": [
+            "Take the pan off the heat.",
+            "Leave for 5 minutes.",
+            "Remove the pod if used."
+          ],
+          "heat": "Off the heat",
+          "wait": "5 min"
+        },
+        "fr": {
+          "title": "Laisser infuser",
+          "caption": "La gousse parfume la crème chaude.",
+          "instructions": [
+            "Retirez la casserole du feu.",
+            "Laissez infuser 5 min.",
+            "Retirez la gousse si nécessaire."
+          ],
+          "heat": "Hors du feu",
+          "wait": "5 min"
+        }
+      },
+      "duration": [
+        5,
+        5
+      ],
+      "timers": [
+        {
+          "minutes": 5,
+          "afterInstruction": 2,
+          "copy": {
+            "en": {
+              "label": "Check the infusion"
+            },
+            "fr": {
+              "label": "Vérifier l’infusion"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "dissolve",
+      "activity": "prep",
+      "tone": "yellow",
+      "uses": [
+        "cream",
+        "milk",
+        "sugar",
+        "vanilla",
+        "gelatine"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-panna-cotta/dissolve.webp",
+      "copy": {
+        "en": {
+          "title": "Dissolve the gelatine",
+          "caption": "Squeeze out the soaking water.",
+          "instructions": [
+            "Squeeze the softened sheets gently over the bowl.",
+            "Stir them into the warm cream until no strands remain."
+          ],
+          "heat": "Off the heat"
+        },
+        "fr": {
+          "title": "Dissoudre la gélatine",
+          "caption": "Essorez les feuilles ramollies.",
+          "instructions": [
+            "Pressez délicatement les feuilles au-dessus du bol.",
+            "Incorporez-les à la crème chaude en remuant jusqu’à dissolution complète."
+          ],
+          "heat": "Hors du feu"
+        }
+      }
+    },
+    {
+      "id": "cool",
+      "activity": "wait",
+      "tone": "yellow",
+      "uses": [
+        "cream",
+        "milk",
+        "sugar",
+        "vanilla",
+        "gelatine"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-panna-cotta/cool.webp",
+      "copy": {
+        "en": {
+          "title": "Strain and cool",
+          "caption": "A jug makes pouring easier.",
+          "instructions": [
+            "Strain through a fine sieve into a jug.",
+            "Cool for 15 minutes, stirring occasionally."
+          ],
+          "wait": "15 min"
+        },
+        "fr": {
+          "title": "Filtrer et laisser tiédir",
+          "caption": "Un pichet facilite le service.",
+          "instructions": [
+            "Filtrez la crème au tamis fin dans un pichet.",
+            "Laissez tiédir 15 min en remuant de temps en temps."
+          ],
+          "wait": "15 min"
+        }
+      },
+      "duration": [
+        15,
+        15
+      ],
+      "timers": [
+        {
+          "minutes": 15,
+          "afterInstruction": 2,
+          "copy": {
+            "en": {
+              "label": "Fill the glasses"
+            },
+            "fr": {
+              "label": "Remplir les verres"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "set",
+      "activity": "chill",
+      "tone": "yellow",
+      "uses": [
+        "cream",
+        "milk",
+        "sugar",
+        "vanilla",
+        "gelatine"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-panna-cotta/set.webp",
+      "copy": {
+        "en": {
+          "title": "Chill the glasses",
+          "caption": "Leave space for the coulis.",
+          "instructions": [
+            "Divide between four glasses.",
+            "Cover each glass.",
+            "Chill for at least 4 hours or overnight.",
+            "Tilt a glass slightly. The cream should wobble without flowing."
+          ],
+          "wait": "At least 4 hr"
+        },
+        "fr": {
+          "title": "Laisser prendre au frais",
+          "caption": "Gardez de la place pour le coulis.",
+          "instructions": [
+            "Répartissez la crème dans quatre verres.",
+            "Couvrez chaque verre.",
+            "Réfrigérez au moins 4 h ou toute une nuit.",
+            "Inclinez légèrement un verre. La crème doit trembler sans couler."
+          ],
+          "wait": "4 h minimum"
+        }
+      },
+      "duration": [
+        240,
+        240
+      ],
+      "timers": [
+        {
+          "minutes": 240,
+          "afterInstruction": 3,
+          "copy": {
+            "en": {
+              "label": "Check the set"
+            },
+            "fr": {
+              "label": "Vérifier la prise"
+            }
+          }
+        }
+      ],
+      "durationMinimum": true
+    },
+    {
+      "id": "simmer",
+      "activity": "cooking",
+      "tone": "pink",
+      "uses": [
+        "berries",
+        "fruit-sugar",
+        "lemon"
+      ],
+      "during": "set",
+      "illustration": "assets/illustrations/steps/raspberry-panna-cotta/simmer.webp",
+      "copy": {
+        "en": {
+          "title": "Cook the raspberries",
+          "caption": "The berries soften in their own juice.",
+          "instructions": [
+            "Combine the raspberries, remaining 25 g sugar and lemon juice in a pan.",
+            "Once bubbling gently, simmer for 5 minutes."
+          ],
+          "heat": "Gentle simmer"
+        },
+        "fr": {
+          "title": "Cuire les framboises",
+          "caption": "Les fruits ramollissent dans leur jus.",
+          "instructions": [
+            "Réunissez les framboises, les 25 g de sucre restants et le jus de citron dans une casserole.",
+            "Dès les premiers frémissements, laissez mijoter 5 min."
+          ],
+          "heat": "À frémissement"
+        }
+      },
+      "duration": [
+        5,
+        5
+      ],
+      "timers": [
+        {
+          "minutes": 5,
+          "afterInstruction": 2,
+          "copy": {
+            "en": {
+              "label": "Blend the fruit"
+            },
+            "fr": {
+              "label": "Mixer les fruits"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "strain",
+      "activity": "chill",
+      "tone": "pink",
+      "uses": [
+        "berries",
+        "fruit-sugar",
+        "lemon"
+      ],
+      "during": "set",
+      "illustration": "assets/illustrations/steps/raspberry-panna-cotta/strain.webp",
+      "copy": {
+        "en": {
+          "title": "Strain the coulis",
+          "caption": "The sieve catches the seeds.",
+          "instructions": [
+            "Remove from the heat.",
+            "Blend with a stick blender.",
+            "Press through a fine sieve into a bowl.",
+            "Chill until cold."
+          ],
+          "heat": "Off the heat",
+          "wait": "Until cold"
+        },
+        "fr": {
+          "title": "Filtrer le coulis",
+          "caption": "Le tamis retient les pépins.",
+          "instructions": [
+            "Retirez du feu.",
+            "Mixez au mixeur plongeant.",
+            "Passez au tamis fin au-dessus d’un bol en pressant avec une cuillère.",
+            "Réfrigérez jusqu’à refroidissement complet."
+          ],
+          "heat": "Hors du feu",
+          "wait": "Jusqu’à refroidissement"
+        }
+      }
+    },
+    {
+      "id": "serve",
+      "activity": "prep",
+      "tone": "oat",
+      "uses": [
+        "cream",
+        "milk",
+        "sugar",
+        "vanilla",
+        "gelatine",
+        "berries",
+        "fruit-sugar",
+        "lemon"
+      ],
+      "illustration": "assets/illustrations/steps/raspberry-panna-cotta/serve.webp",
+      "copy": {
+        "en": {
+          "title": "Spoon over the coulis",
+          "caption": "A bright red layer sits on the set cream.",
+          "instructions": [
+            "Once the cream has set, spoon the cold coulis evenly over the four glasses."
+          ]
+        },
+        "fr": {
+          "title": "Napper de coulis",
+          "caption": "Le coulis forme une couche rouge sur la crème prise.",
+          "instructions": [
+            "Une fois la crème prise, répartissez le coulis froid sur les quatre verres."
+          ]
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "copy": {
+        "en": {
+          "text": "Plain vanilla for four glasses. Use 35 g sugar in the cream and stop after chilling. Skip the coulis. Per 100 g for an estimated 473 g batch with vanilla extract, allow 1,003 kJ (242 kcal), 20.3 g fat (13 g saturates), 11.7 g carbohydrate (11.7 g sugars), 0 g fibre, 3.1 g protein and 0.08 g salt."
+        },
+        "fr": {
+          "text": "Version nature pour quatre verres. Utilisez 35 g de sucre dans la crème et arrêtez-vous après la prise au frais, sans coulis. Pour 100 g sur une préparation estimée à 473 g avec extrait de vanille, comptez 1 003 kJ (242 kcal), 20,3 g de lipides (dont 13 g saturés), 11,7 g de glucides (dont 11,7 g de sucres), 0 g de fibres, 3,1 g de protéines et 0,08 g de sel."
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "The original cookbook version uses 130 g whipping cream, 115 g milk and 2 g gelatine without added sugar. For 250 g cream that gives 221 g milk and 3.85 g gelatine. This version uses less milk for a richer spoonful."
+        },
+        "fr": {
+          "text": "La recette originale du carnet contient 130 g de crème, 115 g de lait et 2 g de gélatine, sans sucre ajouté. Pour 250 g de crème, cela donne 221 g de lait et 3,85 g de gélatine. Ici, moins de lait donne une crème plus riche."
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "With 250 ml cream, try these milk / dry gelatine / sugar quantities for similar sweetness and wobble. Keep the coulis unchanged."
+        },
+        "fr": {
+          "text": "Pour 250 ml de crème, voici des repères pour le lait, la gélatine sèche et le sucre afin de garder une douceur et une prise similaires. Gardez le même coulis."
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "100 ml / 3 g / 35 g"
+        },
+        "fr": {
+          "text": "100 ml / 3 g / 35 g"
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "165 ml / 3.5 g / 42 g"
+        },
+        "fr": {
+          "text": "165 ml / 3,5 g / 42 g"
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "200 ml / 3.8 g / 46 g"
+        },
+        "fr": {
+          "text": "200 ml / 3,8 g / 46 g"
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "250 ml / 4.2 g / 51 g"
+        },
+        "fr": {
+          "text": "250 ml / 4,2 g / 51 g"
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
+          "text": "With the same gelatine and sugar, extra milk gives a lighter, softer, less sweet result. Less milk makes it richer, firmer and sweeter. Check the sheet strength on the packet."
+        },
+        "fr": {
+          "text": "À quantité de gélatine et de sucre constante, plus de lait donne une crème plus légère, plus souple et moins sucrée. Moins de lait donne une crème plus riche, plus ferme et plus sucrée. Vérifiez la force de la gélatine sur le paquet."
+        }
+      }
+    }
+  ],
+  "copy": {
+    "en": {
+      "title": "Vanilla Panna Cotta with Raspberry Coulis",
+      "description": "A softly set vanilla cream under a layer of tart raspberry coulis.",
+      "restTime": "Chill for at least 4 hours. Make the coulis while the cream sets.",
+      "setup": [
+        "Use four glasses of about 180 ml each, a fine sieve and a thermometer.",
+        "Use one 250 ml carton of Arla Lactofree whipping cream."
+      ],
+      "allergens": [
+        "Milk",
+        "Fish if using fish gelatine"
+      ]
+    },
+    "fr": {
+      "title": "Panna cotta à la vanille et coulis de framboises",
+      "description": "Une crème vanillée tremblotante sous une couche de coulis acidulé.",
+      "restTime": "Au moins 4 h au frais. Préparez le coulis pendant la prise.",
+      "setup": [
+        "Prévoyez quatre verres de 180 ml environ, un tamis fin et un thermomètre.",
+        "Utilisez une brique de 250 ml de crème à fouetter Arla Lactofree."
+      ],
+      "allergens": [
+        "Lait",
+        "Poisson si la gélatine est à base de poisson"
+      ]
+    }
+  },
+  "nutrition": {
+    "finishedWeightGrams": 630,
+    "copy": {
+      "en": {
+        "yieldAssumptions": "Estimated, unweighed batch of 630 g including all the coulis. Allow about 7 g for net loss from the cream and 30 g for evaporation and seeds in the coulis. Counting all the fruit may overstate fibre.",
+        "dataAssumptions": "Assumes 250 ml cream weighs 250 g, regular whole milk and vanilla extract. Salt uses Arla’s 200 ml cream as a proxy because the 250 ml label gives only a limit. Trace fibre and raspberry salt count as zero."
+      },
+      "fr": {
+        "yieldAssumptions": "Estimation sans pesée de 630 g avec tout le coulis. Comptez environ 7 g de perte nette pour la crème et 30 g pour le coulis après évaporation et retrait des pépins. Le calcul sur les fruits entiers peut surestimer les fibres.",
+        "dataAssumptions": "Calcul pour 250 ml de crème estimés à 250 g, du lait entier classique et de l’extrait de vanille. Le sel est estimé selon la crème Arla de 200 ml car la brique de 250 ml indique seulement un plafond. Les traces de fibres et de sel des framboises sont négligées."
+      }
+    }
+  }
+}

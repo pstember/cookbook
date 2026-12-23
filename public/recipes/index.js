@@ -21,6 +21,7 @@ import rizAuLait from "./desserts/riz-au-lait.json" with { type: "json" };
 import easyChocolateChipCookies from "./desserts/easy-chocolate-chip-cookies.json" with { type: "json" };
 import tarteAuxPommes from "./desserts/tarte-aux-pommes.json" with { type: "json" };
 import pannaCotta from "./desserts/panna-cotta.json" with { type: "json" };
+import raspberryPannaCotta from "./desserts/raspberry-panna-cotta.json" with { type: "json" };
 import cremeBrulee from "./desserts/creme-brulee.json" with { type: "json" };
 import bavaroisAuxFraises from "./desserts/bavarois-aux-fraises.json" with { type: "json" };
 import browniesAuChocolat from "./desserts/brownies-au-chocolat.json" with { type: "json" };
@@ -38,7 +39,7 @@ export const recipes = [
   waffles, crepes, americanPancakes, tomatoSpinachFrittata,
   pateBrisee, maltedCountryTinLoaf, genoise, cremePatissiere, cremeAuBeurre,
   lemonMeringuePie, raspberryCurdTart, newYearGalettes, rizAuLait, easyChocolateChipCookies, tarteAuxPommes,
-  pannaCotta, cremeBrulee, bavaroisAuxFraises, browniesAuChocolat, lemonies,
+  pannaCotta, raspberryPannaCotta, cremeBrulee, bavaroisAuxFraises, browniesAuChocolat, lemonies,
   berryTiramisu, swissRollWithJam, strawberryYoghurtLollies, nutellaCake,
   strawberryRaspberryMuffins, twoDayBirthdayCake,
 ];
