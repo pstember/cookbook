@@ -584,6 +584,16 @@
     {
       "copy": {
         "en": {
+          "text": "Plain vanilla for four glasses. Use 35 g sugar in the cream and stop after chilling. Skip the coulis. Per 100 g for an estimated 473 g batch with vanilla extract, allow 1,003 kJ (242 kcal), 20.3 g fat (13 g saturates), 11.7 g carbohydrate (11.7 g sugars), 0 g fibre, 3.1 g protein and 0.08 g salt."
+        },
+        "fr": {
+          "text": "Version nature pour quatre verres. Utilisez 35 g de sucre dans la crème et arrêtez-vous après la prise au frais, sans coulis. Pour 100 g sur une préparation estimée à 473 g avec extrait de vanille, comptez 1 003 kJ (242 kcal), 20,3 g de lipides (dont 13 g saturés), 11,7 g de glucides (dont 11,7 g de sucres), 0 g de fibres, 3,1 g de protéines et 0,08 g de sel."
+        }
+      }
+    },
+    {
+      "copy": {
+        "en": {
           "text": "The original cookbook version uses 130 g whipping cream, 115 g milk and 2 g gelatine without added sugar. For 250 g cream that gives 221 g milk and 3.85 g gelatine. This version uses less milk for a richer spoonful."
         },
         "fr": {
