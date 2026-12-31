@@ -15,6 +15,10 @@
         "fr": {
           "label": "Cuisson du riz",
           "value": "22 min"
+        },
+        "es": {
+          "label": "Cocción del arroz a fuego lento",
+          "value": "22 min"
         }
       }
     }
@@ -36,6 +40,10 @@
             },
             "fr": {
               "name": "lait"
+            },
+            "es": {
+              "name": "leche",
+              "unit": "l"
             }
           }
         },
@@ -50,6 +58,10 @@
             "fr": {
               "name": "riz à grains courts",
               "note": "le riz à risotto convient"
+            },
+            "es": {
+              "name": "arroz de grano corto",
+              "note": "también sirve el arroz para risotto"
             }
           }
         },
@@ -62,6 +74,9 @@
             },
             "fr": {
               "name": "sucre"
+            },
+            "es": {
+              "name": "azúcar"
             }
           }
         },
@@ -78,6 +93,10 @@
             "fr": {
               "name": "sucre supplémentaire",
               "unit": "c. à soupe"
+            },
+            "es": {
+              "name": "azúcar adicional",
+              "unit": "cda."
             }
           }
         },
@@ -94,6 +113,10 @@
             "fr": {
               "name": "œuf",
               "note": "pesé sans la coquille, puis jaune et blanc séparés"
+            },
+            "es": {
+              "name": "huevo",
+              "note": "pésalo sin cáscara y separa la clara de la yema"
             }
           }
         },
@@ -113,6 +136,10 @@
             "fr": {
               "name": "gousse de vanille",
               "note": "une gousse entière (environ 4 g) ou 1 c. à soupe d’extrait de vanille (environ 13 g)"
+            },
+            "es": {
+              "name": "vaina de vainilla",
+              "note": "una vaina entera (unos 4 g) o 1 cda. de extracto de vainilla (unos 13 g)"
             }
           }
         },
@@ -131,6 +158,10 @@
             "fr": {
               "name": "sel",
               "quantity": "Une pincée"
+            },
+            "es": {
+              "name": "sal",
+              "quantity": "Una pizca"
             }
           }
         },
@@ -143,6 +174,9 @@
             },
             "fr": {
               "name": "beurre"
+            },
+            "es": {
+              "name": "mantequilla"
             }
           }
         }
@@ -153,6 +187,9 @@
         },
         "fr": {
           "title": "Riz au lait"
+        },
+        "es": {
+          "title": "Arroz con leche"
         }
       }
     }
@@ -166,6 +203,10 @@
       "fr": {
         "counter": "Faites refroidir rapidement les restes, idéalement dans l’heure, puis réfrigérez-les.",
         "fridge": "Consommez dans la journée."
+      },
+      "es": {
+        "counter": "Enfría las sobras cuanto antes, a ser posible en 1 hora como máximo, y guárdalas en la nevera.",
+        "fridge": "Consúmelas en un plazo máximo de 1 día."
       }
     }
   },
@@ -194,6 +235,9 @@
             },
             "fr": {
               "label": "Vérifier la cuisson du riz"
+            },
+            "es": {
+              "label": "Comprueba el punto del arroz"
             }
           }
         }
@@ -223,6 +267,18 @@
           "heat": "Frémissement",
           "timing": "Environ 22 min de cuisson à frémissement",
           "caption": "Surveillez le léger frémissement sur les bords pendant que le riz cuit dans le lait vanillé."
+        },
+        "es": {
+          "title": "Cuece el arroz a fuego lento en la leche con vainilla",
+          "instructions": [
+            "Calienta la leche con la vainilla y la sal en un cazo.",
+            "Añade el arroz.",
+            "Cuece a fuego lento unos 22 minutos, removiendo de vez en cuando, hasta que el arroz esté tierno.",
+            "Retira la vaina de vainilla si la has usado."
+          ],
+          "heat": "Hervor suave",
+          "timing": "Unos 22 min a fuego lento",
+          "caption": "Fíjate en las pequeñas burbujas que se forman en los bordes mientras se cuece el arroz en la leche con vainilla."
         }
       }
     },
@@ -265,6 +321,18 @@
           ],
           "heat": "Hors du feu",
           "caption": "Fouettez les jaunes avec le sucre en ajoutant le lait chaud une cuillerée à la fois."
+        },
+        "es": {
+          "title": "Templa la yema",
+          "instructions": [
+            "Retira el cazo del fuego.",
+            "Bate la yema con las dos cantidades de azúcar.",
+            "Incorpora la leche caliente del cazo cucharada a cucharada sin dejar de batir.",
+            "Incorpora la mezcla de yema templada al arroz cocido y remueve.",
+            "Añade la mantequilla y remueve."
+          ],
+          "heat": "Fuera del fuego",
+          "caption": "Incorpora un poco de leche caliente a la yema y el azúcar, cucharada a cucharada, sin dejar de batir."
         }
       }
     },
@@ -301,6 +369,15 @@
           ],
           "heat": "Hors du feu",
           "caption": "Incorporez délicatement le blanc monté au riz cuit à l’aide d’une spatule souple."
+        },
+        "es": {
+          "title": "Incorpora la clara montada",
+          "instructions": [
+            "Monta la clara reservada hasta que forme picos firmes.",
+            "Incorpórala al arroz con leche con una espátula flexible y movimientos envolventes suaves."
+          ],
+          "heat": "Fuera del fuego",
+          "caption": "Usa una espátula flexible para incorporar la clara montada al arroz cocido con movimientos envolventes suaves."
         }
       }
     },
@@ -337,6 +414,15 @@
           ],
           "heat": "Feu doux",
           "caption": "Remuez à feu doux jusqu’à ce que le riz au lait atteigne 72 °C (162 °F) dans toute la casserole."
+        },
+        "es": {
+          "title": "Calienta bien todo el arroz con leche",
+          "instructions": [
+            "Remueve el arroz con leche suavemente a fuego bajo.",
+            "Comprueba con un termómetro de cocina que todo el arroz con leche alcance los 72 °C (162 °F)."
+          ],
+          "heat": "Fuego bajo",
+          "caption": "Remueve suavemente a fuego bajo hasta que la sonda marque 72 °C (162 °F) en toda la preparación."
         }
       }
     }
@@ -349,6 +435,9 @@
         },
         "fr": {
           "text": "Une fois l’œuf incorporé, gardez le feu doux pour réchauffer le riz au lait sans former de grumeaux."
+        },
+        "es": {
+          "text": "Mantén el fuego bajo una vez incorporado el huevo. El calor suave evita que el huevo forme grumos mientras se calienta el arroz con leche."
         }
       }
     }
@@ -362,6 +451,9 @@
           },
           "fr": {
             "text": "Après avoir incorporé le blanc monté en neige, utilisez un thermomètre de cuisine pour vérifier que toute la préparation atteint 72 °C (162 °F)."
+          },
+          "es": {
+            "text": "Después de incorporar la clara montada, comprueba con un termómetro de cocina que todo el arroz con leche alcance los 72 °C (162 °F)."
           }
         }
       },
@@ -372,6 +464,9 @@
           },
           "fr": {
             "text": "Faites refroidir rapidement les restes, idéalement dans l’heure. Réfrigérez-les et consommez-les dans la journée."
+          },
+          "es": {
+            "text": "Si sobra arroz con leche, enfríalo cuanto antes, a ser posible en una hora como máximo. Guárdalo en la nevera y consúmelo en un plazo máximo de un día."
           }
         }
       }
@@ -385,6 +480,9 @@
           },
           "fr": {
             "label": "FoodSafety.gov · Températures de cuisson"
+          },
+          "es": {
+            "label": "Temperaturas de cocción de FoodSafety.gov"
           }
         }
       },
@@ -396,6 +494,9 @@
           },
           "fr": {
             "label": "Food Standards Agency · Conseils de conservation du riz"
+          },
+          "es": {
+            "label": "Recomendaciones de la Food Standards Agency para conservar el arroz"
           }
         }
       }
@@ -406,6 +507,9 @@
       },
       "fr": {
         "title": "Cuire et conserver le riz au lait"
+      },
+      "es": {
+        "title": "Cocción y conservación del arroz con leche"
       }
     }
   },
@@ -432,6 +536,18 @@
       "allergens": [
         "Lait",
         "Œuf"
+      ]
+    },
+    "es": {
+      "title": "Arroz con leche a la francesa",
+      "cookingTime": "Unos 22 min a fuego lento, más el tiempo de calentar la leche y llevar el huevo a 72 °C",
+      "description": "Arroz con leche y vainilla al estilo francés, con un toque final de mantequilla y clara montada incorporada con movimientos envolventes.",
+      "setup": [
+        "Separa la clara de la yema. Reserva la clara en un bol limpio."
+      ],
+      "allergens": [
+        "Leche",
+        "Huevo"
       ]
     }
   }

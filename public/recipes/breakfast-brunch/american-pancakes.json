@@ -11,6 +11,9 @@
       },
       "fr": {
         "alt": "Une pile de pancakes épais et dorés."
+      },
+      "es": {
+        "alt": "Una torre de tortitas gruesas y doradas."
       }
     }
   },
@@ -23,6 +26,9 @@
         },
         "fr": {
           "title": "Ingrédients secs"
+        },
+        "es": {
+          "title": "Ingredientes secos"
         }
       },
       "ingredients": [
@@ -35,6 +41,9 @@
             },
             "fr": {
               "name": "de farine de blé"
+            },
+            "es": {
+              "name": "harina de trigo común"
             }
           },
           "food": "flour"
@@ -48,6 +57,9 @@
             },
             "fr": {
               "name": "de levure chimique (1½ c. à café)"
+            },
+            "es": {
+              "name": "levadura química (1½ cdta.)"
             }
           },
           "food": "borwicksBakingPowder"
@@ -62,6 +74,9 @@
             },
             "fr": {
               "name": "de sel fin (1 petite pincée)"
+            },
+            "es": {
+              "name": "sal fina (1 pizca pequeña)"
             }
           },
           "food": "tableSalt"
@@ -76,6 +91,9 @@
         },
         "fr": {
           "title": "Ingrédients liquides"
+        },
+        "es": {
+          "title": "Ingredientes líquidos"
         }
       },
       "ingredients": [
@@ -91,6 +109,9 @@
             },
             "fr": {
               "name": "de lait"
+            },
+            "es": {
+              "name": "leche"
             }
           },
           "food": "wholeMilk"
@@ -106,6 +127,9 @@
             },
             "fr": {
               "name": "d’œuf sans coquille"
+            },
+            "es": {
+              "name": "huevo sin cáscara"
             }
           },
           "food": "egg"
@@ -119,6 +143,9 @@
             },
             "fr": {
               "name": "de beurre fondu tiède"
+            },
+            "es": {
+              "name": "mantequilla derretida y templada"
             }
           },
           "food": "butter"
@@ -133,6 +160,9 @@
             },
             "fr": {
               "name": "d’extrait de vanille (quelques gouttes, facultatif)"
+            },
+            "es": {
+              "name": "extracto de vainilla (unas gotas, opcional)"
             }
           },
           "food": "vanillaExtract"
@@ -169,6 +199,15 @@
             "Mélangez au fouet pour bien répartir la levure.",
             "Creusez un puits au centre."
           ]
+        },
+        "es": {
+          "title": "Mezcla los ingredientes secos",
+          "caption": "Pasa las varillas también por los bordes del bol.",
+          "instructions": [
+            "Pon la harina, la levadura química y la sal en un bol.",
+            "Mezcla bien con las varillas para repartir la levadura química.",
+            "Haz un hueco en el centro."
+          ]
         }
       }
     },
@@ -200,6 +239,15 @@
             "Battez l’œuf avec le lait dans un pichet jusqu’à obtenir un mélange homogène.",
             "Ajoutez la vanille si vous le souhaitez.",
             "Incorporez progressivement le beurre fondu au fouet."
+          ]
+        },
+        "es": {
+          "title": "Bate los líquidos",
+          "caption": "Vierte la mantequilla templada en un hilo fino.",
+          "instructions": [
+            "Bate el huevo con la leche en una jarra hasta que no queden vetas de huevo.",
+            "Añade la vainilla si la usas.",
+            "Incorpora poco a poco la mantequilla derretida sin dejar de batir."
           ]
         }
       }
@@ -238,6 +286,16 @@
             "Laissez reposer la pâte 5 minutes sans la remuer avant la cuisson."
           ],
           "wait": "5 min à température ambiante"
+        },
+        "es": {
+          "title": "Mezcla con suavidad y deja reposar",
+          "caption": "No pasa nada si queda algún grumo pequeño en la masa.",
+          "instructions": [
+            "Vierte el líquido en el hueco.",
+            "Mezcla suavemente con una espátula y movimientos envolventes solo hasta que desaparezca el último rastro de harina seca.",
+            "Deja reposar la masa sin tocarla durante 5 minutos antes de hacer las tortitas."
+          ],
+          "wait": "5 min a temperatura ambiente"
         }
       },
       "duration": [
@@ -254,6 +312,9 @@
             },
             "fr": {
               "label": "Cuire le premier pancake"
+            },
+            "es": {
+              "label": "Empieza la primera tortita"
             }
           }
         }
@@ -295,6 +356,17 @@
           ],
           "heat": "Feu moyen",
           "timing": "1 à 2 min par fournée"
+        },
+        "es": {
+          "title": "Vigila las burbujas",
+          "caption": "Fíjate en los pequeños agujeros que quedan abiertos cerca del borde.",
+          "instructions": [
+            "Vierte unos 60 g de masa en un solo punto de la sartén caliente sin extenderla.",
+            "Cocina durante 1–2 minutos, hasta que estallen burbujas en la superficie y el borde se vea seco.",
+            "Levanta un borde para comprobar que la base esté dorada."
+          ],
+          "heat": "Fuego medio",
+          "timing": "1–2 min por tanda"
         }
       },
       "duration": [
@@ -312,6 +384,9 @@
             },
             "fr": {
               "label": "Vérifier les bulles et le dessous"
+            },
+            "es": {
+              "label": "Comprueba las burbujas y la base"
             }
           }
         }
@@ -357,6 +432,19 @@
           ],
           "heat": "Feu moyen",
           "timing": "1 à 2 min par fournée"
+        },
+        "es": {
+          "title": "Dale la vuelta una sola vez",
+          "caption": "Levanta la tortita con cuidado para que el borde siga grueso y tierno.",
+          "instructions": [
+            "Dale la vuelta a la tortita con una espátula ancha.",
+            "Cocina 1–2 minutos más sin presionar, hasta que esté dorada y bien hecha por dentro.",
+            "Abre la primera tortita para comprobar que el centro esté esponjoso y sin restos de masa cruda.",
+            "Pásala a un plato.",
+            "Repite la cocción por ambos lados con el resto de la masa."
+          ],
+          "heat": "Fuego medio",
+          "timing": "1–2 min por tanda"
         }
       },
       "duration": [
@@ -374,6 +462,9 @@
             },
             "fr": {
               "label": "Vérifier la seconde face"
+            },
+            "es": {
+              "label": "Comprueba el otro lado"
             }
           }
         }
@@ -388,6 +479,9 @@
         },
         "fr": {
           "text": "Les quantités et les cinq minutes de repos viennent de notre recette familiale. Les temps de cuisson sont indicatifs. Fiez-vous aux bulles et aux bords mats pour retourner les pancakes."
+        },
+        "es": {
+          "text": "Las cantidades y los cinco minutos de reposo proceden de nuestra receta familiar. Los tiempos de cocción son orientativos. Las burbujas y el borde seco te indican cuándo dar la vuelta a la tortita."
         }
       },
       "source": {
@@ -398,6 +492,9 @@
           },
           "fr": {
             "label": "Inspired Taste · Easy Fluffy Pancakes"
+          },
+          "es": {
+            "label": "Inspired Taste · Tortitas esponjosas fáciles de hacer"
           }
         }
       }
@@ -409,6 +506,9 @@
         },
         "fr": {
           "text": "Si le dessous brunit avant que les bulles apparaissent, passez à feu moyen-doux pour le pancake suivant."
+        },
+        "es": {
+          "text": "Si la base se oscurece antes de que aparezcan burbujas, baja el fuego a medio-bajo para la siguiente tortita."
         }
       },
       "source": {
@@ -419,6 +519,9 @@
           },
           "fr": {
             "label": "King Arthur Baking · How to make fluffy pancakes"
+          },
+          "es": {
+            "label": "King Arthur Baking · Cómo hacer tortitas esponjosas"
           }
         }
       }
@@ -430,6 +533,9 @@
         },
         "fr": {
           "text": "Pour gagner du temps, mélangez la farine, la levure chimique et le sel la veille. Couvrez le saladier et gardez-le au sec. Ajoutez les liquides le matin pour que les pancakes gonflent bien. Laissez reposer la pâte 5 minutes."
+        },
+        "es": {
+          "text": "Para ahorrar tiempo en el desayuno, mezcla la harina, la levadura química y la sal la noche anterior. Mantén el bol tapado y seco. Añade los ingredientes líquidos por la mañana para que las tortitas suban bien. Deja reposar la masa 5 minutos."
         }
       },
       "source": {
@@ -440,6 +546,9 @@
           },
           "fr": {
             "label": "Pancake Tuesday · Préparation la veille"
+          },
+          "es": {
+            "label": "Pancake Tuesday · Preparación con antelación"
           }
         }
       }
@@ -475,6 +584,21 @@
         "Œuf",
         "Lait"
       ]
+    },
+    "es": {
+      "title": "Tortitas americanas gruesas",
+      "qualifier": "Favorita de la familia",
+      "description": "Tortitas tiernas y gruesas, con bordes dorados y sin azúcar añadido.",
+      "yield": "Unas 7 tortitas",
+      "restTime": "5 min",
+      "setup": [
+        "Usa una sartén antiadherente. Caliéntala a fuego medio durante los últimos 2 minutos de reposo."
+      ],
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevo",
+        "Leche"
+      ]
     }
   },
   "nutrition": {
@@ -487,6 +611,10 @@
       "fr": {
         "yieldAssumptions": "La perte de poids estimée à la cuisson est de 13 %, soit la moyenne observée pour les pancakes dans Food Waste and Loss of Weight in Cooking (British Journal of Nutrition, 1954, tableau 1). Le poids réel dépend de l’épaisseur et du temps de cuisson.",
         "dataAssumptions": "Le calcul suppose du lait entier, du beurre doux, un œuf de 50 g, 0,3 g de sel et 0,2 g d’extrait de vanille facultatif. Il exclut les garnitures et la matière grasse ajoutée dans la poêle. La majeure partie du sel provient de la levure chimique et varie selon la marque. Les traces et les fibres non indiquées sont comptées comme nulles."
+      },
+      "es": {
+        "yieldAssumptions": "Estimamos una pérdida de peso del 13 % durante la cocción, según la media para tortitas de Food Waste and Loss of Weight in Cooking (British Journal of Nutrition, 1954, tabla 1). El peso real depende del grosor y del tiempo de cocción.",
+        "dataAssumptions": "El cálculo presupone leche entera, mantequilla sin sal, un huevo de 50 g, 0,3 g de sal y 0,2 g de extracto de vainilla opcional. Excluye los acompañamientos y la grasa adicional de la sartén. La mayor parte de la sal procede de la levadura química y varía según la marca. Las trazas y la fibra sin especificar se contabilizan como cero."
       }
     }
   }

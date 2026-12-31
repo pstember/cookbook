@@ -17,6 +17,10 @@
         "fr": {
           "label": "Cuisson",
           "value": "25 min"
+        },
+        "es": {
+          "label": "Horneado",
+          "value": "25 min"
         }
       }
     }
@@ -39,6 +43,10 @@
             "fr": {
               "name": "œuf",
               "note": "sans coquille"
+            },
+            "es": {
+              "name": "huevo",
+              "note": "sin cáscara"
             }
           }
         },
@@ -51,6 +59,9 @@
             },
             "fr": {
               "name": "farine"
+            },
+            "es": {
+              "name": "harina"
             }
           }
         },
@@ -63,6 +74,9 @@
             },
             "fr": {
               "name": "sucre"
+            },
+            "es": {
+              "name": "azúcar"
             }
           }
         },
@@ -77,6 +91,10 @@
             "fr": {
               "name": "beurre ou huile",
               "note": "pour préparer le moule"
+            },
+            "es": {
+              "name": "mantequilla o aceite",
+              "note": "para engrasar el molde"
             }
           }
         },
@@ -92,6 +110,10 @@
             "fr": {
               "name": "farine",
               "note": "pour fariner le moule s’il n’est pas chemisé"
+            },
+            "es": {
+              "name": "harina",
+              "note": "para espolvorear el molde si no lo forras"
             }
           }
         },
@@ -110,6 +132,10 @@
             "fr": {
               "name": "sel",
               "note": "facultatif, jusqu’à 1 pincée"
+            },
+            "es": {
+              "name": "sal",
+              "note": "opcional, hasta 1 pizca"
             }
           }
         }
@@ -120,6 +146,9 @@
         },
         "fr": {
           "title": "Biscuit"
+        },
+        "es": {
+          "title": "Bizcocho"
         }
       }
     }
@@ -149,6 +178,13 @@
                 "Graissez le moule de 20 cm avec le beurre ou l’huile.",
                 "Farinez le moule avec les 5 g de farine prévus à cet effet."
               ]
+            },
+            "es": {
+              "title": "Engrasa y enharina",
+              "instructions": [
+                "Engrasa el molde de 20 cm con mantequilla o aceite.",
+                "Espolvorea el molde engrasado con los 5 g de harina reservados para ello."
+              ]
             }
           }
         },
@@ -164,6 +200,12 @@
               "title": "Papier cuisson",
               "instructions": [
                 "Chemisez le fond et les bords du moule de 20 cm de papier cuisson."
+              ]
+            },
+            "es": {
+              "title": "Papel de horno",
+              "instructions": [
+                "Forra la base y las paredes del molde de 20 cm con papel de horno."
               ]
             }
           }
@@ -184,6 +226,13 @@
             "Préchauffez le four à 180 °C."
           ],
           "caption": "Chemisez le fond et les parois du moule rond."
+        },
+        "es": {
+          "title": "Prepara el molde",
+          "instructions": [
+            "Precalienta el horno a 180 °C."
+          ],
+          "caption": "Forra la base y las paredes del molde redondo."
         }
       }
     },
@@ -209,6 +258,9 @@
             },
             "fr": {
               "label": "Fouetter l’œuf et le sucre"
+            },
+            "es": {
+              "label": "Bate el huevo con el azúcar"
             }
           }
         }
@@ -228,6 +280,13 @@
             "Fouettez l’œuf et le sucre pendant 10 minutes, jusqu’à obtenir un mélange crémeux qui a triplé de volume."
           ],
           "caption": "Soulevez le fouet. Le ruban épais doit rester un instant à la surface."
+        },
+        "es": {
+          "title": "Monta el huevo con el azúcar",
+          "instructions": [
+            "Bate el huevo con el azúcar durante 10 minutos, hasta que la mezcla quede cremosa y triplique su volumen."
+          ],
+          "caption": "Levanta las varillas. La mezcla debe caer en una cinta gruesa que se mantenga un instante en la superficie."
         }
       }
     },
@@ -260,6 +319,15 @@
             "Versez la pâte dans le moule préparé."
           ],
           "caption": "Faites glisser la spatule le long du bol, puis soulevez la pâte pour recouvrir la farine tamisée."
+        },
+        "es": {
+          "title": "Incorpora la harina",
+          "instructions": [
+            "Tamiza la harina con la sal, si la usas.",
+            "Incorpórala al huevo montado con una espátula, con movimientos suaves y envolventes.",
+            "Vierte la masa en el molde preparado."
+          ],
+          "caption": "Desliza la espátula por la pared del bol hasta el fondo y levanta la mezcla para cubrir la harina tamizada."
         }
       }
     },
@@ -289,6 +357,9 @@
             },
             "fr": {
               "label": "Cuisson de la génoise"
+            },
+            "es": {
+              "label": "Hornea el bizcocho genovés"
             }
           }
         }
@@ -310,6 +381,14 @@
             "Enfournez à 180 °C pour 25 minutes."
           ],
           "caption": "Faites cuire la génoise dans le moule de 20 cm préparé."
+        },
+        "es": {
+          "title": "Hornea el bizcocho",
+          "heat": "180 °C",
+          "instructions": [
+            "Hornea a 180 °C durante 25 minutos."
+          ],
+          "caption": "Hornea el bizcocho genovés en el molde de 20 cm que has preparado."
         }
       }
     },
@@ -344,6 +423,15 @@
             "Laissez-la refroidir avant de la garnir ou de la décorer."
           ],
           "caption": "Démoulez la génoise cuite et laissez-la refroidir sur une grille."
+        },
+        "es": {
+          "title": "Deja enfriar sobre una rejilla",
+          "wait": "Hasta que se enfríe",
+          "instructions": [
+            "Desmolda el bizcocho sobre una rejilla.",
+            "Déjalo enfriar antes de rellenarlo o decorarlo."
+          ],
+          "caption": "Desmolda el bizcocho horneado y déjalo enfriar sobre una rejilla."
         }
       }
     }
@@ -356,6 +444,9 @@
         },
         "fr": {
           "text": "Incorporez la farine délicatement à la spatule pour préserver le volume des œufs."
+        },
+        "es": {
+          "text": "Para que el huevo no pierda aire, incorpora la harina con una espátula y movimientos suaves y envolventes."
         }
       }
     }
@@ -370,6 +461,10 @@
       "fr": {
         "credit": "Vidéo",
         "label": "Les Secrets de Muriel · Génoise"
+      },
+      "es": {
+        "credit": "Vídeo",
+        "label": "Les Secrets de Muriel – Bizcocho genovés"
       }
     }
   },
@@ -398,6 +493,19 @@
       ],
       "setup": [
         "Utilisez un moule de 20 cm. Préchauffez le four à 180 °C."
+      ]
+    },
+    "es": {
+      "title": "Bizcocho genovés",
+      "restTime": "Deja enfriar sobre una rejilla antes de rellenar",
+      "description": "Un bizcocho ligero para rellenar o decorar, hecho con huevo y azúcar batidos hasta obtener una mezcla esponjosa.",
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevo",
+        "Leche (si usas mantequilla)"
+      ],
+      "setup": [
+        "Usa un molde de 20 cm. Precalienta el horno a 180 °C."
       ]
     }
   }

@@ -1,4 +1,4 @@
-import { ui } from "./localization.js";
+import { languageTag, ui } from "./localization.js";
 
 export function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -8,10 +8,10 @@ export function element(tag, className, text) {
 }
 
 const activityLabels = {
-  prep: ui("Prep", "Préparation"),
-  cooking: ui("Cooking", "Cuisson"),
-  wait: ui("Rest", "Repos"),
-  chill: ui("Chill", "Au froid"),
+  prep: ui("Prep", "Préparation", "Preparación"),
+  cooking: ui("Cooking", "Cuisson", "Cocción"),
+  wait: ui("Rest", "Repos", "Reposo"),
+  chill: ui("Chill", "Au froid", "Enfriamiento"),
 };
 
 export function durationText(range, minimum = false) {
@@ -20,14 +20,14 @@ export function durationText(range, minimum = false) {
   let unit = "min", factor = 1;
   if (high < 1) { unit = "s"; factor = 60; }
   else if (low >= 60 && low % 60 === 0 && high % 60 === 0) { unit = "h"; factor = 1 / 60; }
-  const format = value => new Intl.NumberFormat(ui("en-GB", "fr"), { maximumFractionDigits: 1 }).format(value * factor);
+  const format = value => new Intl.NumberFormat(languageTag(), { maximumFractionDigits: 1 }).format(value * factor);
   const amount = low === high ? format(low) : `${format(low)}–${format(high)}`;
-  return (minimum ? ui("At least ", "Au moins ") : "") + amount + " " + unit;
+  return (minimum ? ui("At least ", "Au moins ", "Al menos ") : "") + amount + " " + unit;
 }
 
 export function stageTime(step) {
   // Authored wording includes qualifications such as per batch, overnight or a choice of oven.
-  return step.timing || durationText(step.duration, step.durationMinimum) || step.wait || ui("Untimed", "Durée non relevée");
+  return step.timing || durationText(step.duration, step.durationMinimum) || step.wait || ui("Untimed", "Durée non relevée", "Sin tiempo fijo");
 }
 
 function startTime(minutes) {
@@ -55,11 +55,11 @@ export function renderTimeline(container, steps) {
     const link = element("a", null, step.title);
     link.href = `#step-${step.id}`;
     let start = elapsed
-      ? ui("At ", "À ") + (elapsed[0] === elapsed[1] ? startTime(elapsed[0]) : elapsed.map(startTime).join("–"))
-      : ui(`After step ${index}`, `Après l’étape ${index}`);
+      ? ui("At ", "À ", "Inicio · ") + (elapsed[0] === elapsed[1] ? startTime(elapsed[0]) : elapsed.map(startTime).join("–"))
+      : ui(`After step ${index}`, `Après l’étape ${index}`, `Después del paso ${index}`);
     if (step.during) {
       const other = stageNumbers.get(step.during);
-      start = ui(`During step ${other}`, `Pendant l’étape ${other}`);
+      start = ui(`During step ${other}`, `Pendant l’étape ${other}`, `Durante el paso ${other}`);
       elapsed = null;
     }
     stage.append(link, element("span", null, stageTime(step)), element("small", null, start));
@@ -114,15 +114,15 @@ export function renderChart(container, recipe, amountRows) {
   const table = element("table", "recipe-chart");
   const head = table.createTHead();
   const row = head.insertRow();
-  const names = [ui("Component", "Élément"), ui("Ingredient", "Ingrédient"), ui("Weight", "Poids")];
-  if (!separateRows.size) names.push(...columns.map((_, i) => `Action ${i + 1}`));
+  const names = [ui("Component", "Élément", "Parte"), ui("Ingredient", "Ingrédient", "Ingrediente"), ui("Weight", "Poids", "Peso")];
+  if (!separateRows.size) names.push(...columns.map((_, i) => `${ui("Action", "Action", "Acción")} ${i + 1}`));
   for (const name of names) {
     const th = element("th", null, name);
     th.scope = "col";
     row.append(th);
   }
   if (separateRows.size) {
-    const th = element("th", null, ui("Method · follow the step numbers", "Préparation · suivez les étapes dans l’ordre indiqué"));
+    const th = element("th", null, ui("Method · follow the step numbers", "Préparation · suivez les étapes dans l’ordre indiqué", "Preparación · Sigue el orden de los pasos"));
     th.colSpan = actionWidth;
     row.append(th);
   }
@@ -168,14 +168,14 @@ export function renderChart(container, recipe, amountRows) {
   const scroll = element("div", "chart-scroll");
   scroll.tabIndex = 0;
   scroll.setAttribute("role", "region");
-  scroll.setAttribute("aria-label", ui("Ingredient and action chart", "Tableau des ingrédients et des actions"));
+  scroll.setAttribute("aria-label", ui("Ingredient and action chart", "Tableau des ingrédients et des actions", "Tabla de ingredientes y pasos"));
   scroll.append(table);
   container.append(scroll);
 }
 
 export function pills(stage) {
   const list = element("div", "stage-pills");
-  for (const [key, label] of [["heat", ui("Heat", "Chaleur")], ["wait", ui("Wait", "Attente")]]) {
+  for (const [key, label] of [["heat", ui("Heat", "Chaleur", "Calor")], ["wait", ui("Wait", "Attente", "Espera")]]) {
     if (!stage[key]) continue;
     const pill = element("span", `stage-pill pill-${key}`);
     pill.append(element("b", null, label), document.createTextNode(stage[key]));

@@ -16,6 +16,10 @@
         "fr": {
           "label": "Four vapeur",
           "value": "Environ 1 h 45 au four vapeur"
+        },
+        "es": {
+          "label": "Horno de vapor",
+          "value": "Aprox. 1 h 45 min en horno de vapor"
         }
       }
     },
@@ -29,6 +33,10 @@
         "fr": {
           "label": "Réfrigération",
           "value": "Quelques heures"
+        },
+        "es": {
+          "label": "Refrigeración",
+          "value": "Unas horas"
         }
       }
     }
@@ -46,6 +54,9 @@
             },
             "fr": {
               "name": "de crème liquide entière"
+            },
+            "es": {
+              "name": "nata para montar"
             }
           }
         },
@@ -58,6 +69,9 @@
             },
             "fr": {
               "name": "de lait"
+            },
+            "es": {
+              "name": "leche"
             }
           }
         },
@@ -72,6 +86,9 @@
             },
             "fr": {
               "name": "jaune d’œuf"
+            },
+            "es": {
+              "name": "yema de huevo"
             }
           }
         },
@@ -87,6 +104,9 @@
             },
             "fr": {
               "name": "de blanc d’œuf"
+            },
+            "es": {
+              "name": "clara de huevo"
             }
           }
         },
@@ -99,6 +119,9 @@
             },
             "fr": {
               "name": "de sucre"
+            },
+            "es": {
+              "name": "azúcar"
             }
           }
         },
@@ -114,6 +137,10 @@
             "fr": {
               "name": "d’extrait de vanille",
               "note": "quantité indicative. La recette d’origine ne précise pas de quantité"
+            },
+            "es": {
+              "name": "extracto de vainilla",
+              "note": "cantidad inicial orientativa. La receta original no indica la cantidad"
             }
           }
         }
@@ -124,6 +151,9 @@
         },
         "fr": {
           "title": "Crème aux œufs"
+        },
+        "es": {
+          "title": "Crema"
         }
       }
     },
@@ -142,6 +172,10 @@
             "fr": {
               "name": "de sucre",
               "note": "pour caraméliser, facultatif. La recette d’origine ne précise pas de quantité"
+            },
+            "es": {
+              "name": "azúcar",
+              "note": "cobertura opcional. La receta original no indica la cantidad"
             }
           }
         }
@@ -152,6 +186,9 @@
         },
         "fr": {
           "title": "Croûte de sucre facultative"
+        },
+        "es": {
+          "title": "Costra de azúcar opcional"
         }
       }
     }
@@ -190,6 +227,16 @@
             "Versez la crème dans de petits ramequins allant au four."
           ],
           "caption": "Incorporez délicatement l’œuf au mélange de crème à l’aide d’un fouet."
+        },
+        "es": {
+          "title": "Mezcla los ingredientes de la crema",
+          "instructions": [
+            "Mezcla la leche, la nata y la vainilla.",
+            "Incorpora el azúcar.",
+            "Incorpora la yema y la cantidad indicada de clara batiendo suavemente con las varillas.",
+            "Vierte la crema en moldes individuales pequeños aptos para horno."
+          ],
+          "caption": "Incorpora el huevo a la mezcla de nata batiendo suavemente con las varillas."
         }
       }
     },
@@ -217,6 +264,9 @@
                 },
                 "fr": {
                   "label": "Vérifier les crèmes au four vapeur"
+                },
+                "es": {
+                  "label": "Comprueba las cremas del horno de vapor"
                 }
               }
             }
@@ -239,6 +289,15 @@
                 "Réglez le four vapeur à 100 °C et à 100 % d’humidité.",
                 "Faites cuire les ramequins environ 1 heure 45, jusqu’à ce que les bords soient pris et le centre encore légèrement tremblotant."
               ]
+            },
+            "es": {
+              "title": "Horno de vapor",
+              "heat": "100 °C · 100 % de humedad",
+              "wait": "Aprox. 1 h 45 min",
+              "instructions": [
+                "Ajusta el horno de vapor a 100 °C y al 100 % de humedad.",
+                "Hornea las cremas durante 1 hora y 45 minutos aproximadamente, hasta que los bordes estén cuajados y el centro aún tiemble un poco."
+              ]
             }
           }
         },
@@ -258,6 +317,14 @@
               "instructions": [
                 "Placez un plat peu profond rempli d’eau sur une grille inférieure, comme le suggèrent les notes de cuisine.",
                 "Faites cuire les crèmes jusqu’à ce que les bords soient pris et le centre encore légèrement tremblotant. Les notes de cuisine ne donnent ni température ni durée vérifiées pour ce mode de cuisson."
+              ]
+            },
+            "es": {
+              "title": "Horno convencional",
+              "heat": "Vapor de una bandeja con agua",
+              "instructions": [
+                "Coloca una bandeja poco profunda con agua, apta para horno, en un nivel inferior, como sugieren las notas de cocina.",
+                "Hornea hasta que los bordes estén cuajados y el centro aún tiemble un poco. Las notas de cocina no indican una temperatura ni un tiempo probados para este método."
               ]
             }
           }
@@ -280,6 +347,14 @@
             "Choisissez la méthode adaptée à votre four."
           ],
           "caption": "Pour la cuisson au four vapeur, disposez les ramequins de crème sur une plaque dans le four."
+        },
+        "es": {
+          "title": "Hornea las cremas",
+          "timing": "Aprox. 1 h 45 min en horno de vapor",
+          "instructions": [
+            "Elige el método que corresponda a tu horno."
+          ],
+          "caption": "Si usas un horno de vapor, coloca los moldes con la crema sobre una bandeja en el horno."
         }
       }
     },
@@ -314,6 +389,15 @@
             "Laissez refroidir les ramequins avant de les réfrigérer."
           ],
           "caption": "Laissez refroidir les crèmes cuites dans leurs ramequins avant de les réfrigérer."
+        },
+        "es": {
+          "title": "Deja enfriar las cremas horneadas",
+          "wait": "Hasta que se enfríen",
+          "instructions": [
+            "Saca los moldes del horno.",
+            "Deja enfriar los moldes antes de meterlos en la nevera."
+          ],
+          "caption": "Deja enfriar las cremas horneadas en sus moldes antes de refrigerarlas."
         }
       }
     },
@@ -346,6 +430,14 @@
             "Réfrigérez les ramequins refroidis pendant quelques heures, jusqu’à ce que les crèmes soient bien prises."
           ],
           "caption": "Réfrigérez les ramequins refroidis jusqu’à ce que la crème soit bien prise."
+        },
+        "es": {
+          "title": "Refrigera las cremas",
+          "wait": "Unas horas, hasta que cuajen",
+          "instructions": [
+            "Guarda los moldes ya fríos en la nevera unas horas, hasta que las cremas cuajen por completo."
+          ],
+          "caption": "Guarda los moldes ya fríos en la nevera hasta que la crema cuaje por completo."
         }
       }
     },
@@ -376,6 +468,15 @@
             "Caramélisez le sucre au chalumeau de cuisine pour former une croûte craquante."
           ],
           "caption": "Caramélisez une fine couche de sucre au chalumeau sur la crème froide."
+        },
+        "es": {
+          "title": "Carameliza la superficie (opcional)",
+          "heat": "Soplete de cocina",
+          "instructions": [
+            "Espolvorea una capa fina de azúcar sobre la crema fría justo antes de servir.",
+            "Carameliza el azúcar con un soplete de cocina para formar una costra crujiente."
+          ],
+          "caption": "Carameliza una capa fina de azúcar sobre la crema fría con un soplete de cocina."
         }
       }
     }
@@ -403,6 +504,18 @@
       "allergens": [
         "Lait",
         "Œuf"
+      ]
+    },
+    "es": {
+      "title": "Crème brûlée",
+      "restTime": "Deja enfriar y refrigera unas horas",
+      "description": "Una tanda pequeña de crema a base de nata, horneada suavemente al vapor.",
+      "setup": [
+        "Usa moldes individuales pequeños aptos para horno. El ajuste de vapor a 100 °C requiere un 100 % de humedad."
+      ],
+      "allergens": [
+        "Leche",
+        "Huevo"
       ]
     }
   }

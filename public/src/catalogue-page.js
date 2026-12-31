@@ -1,5 +1,5 @@
 import { recipes } from "../recipes/index.js";
-import { catalogueHref, categoryLabel, locale, recipeForLocale, ui } from "./localization.js";
+import { bookTitle, catalogueHref, categoryLabel, languages, languageTag, locale, recipeForLocale, ui } from "./localization.js";
 import { recipeHref } from "./recipe-links.js";
 
 const categoryStyles = new Map([
@@ -26,35 +26,36 @@ if (requestedRecipe !== null) {
 
 function localizeCatalogue() {
   const copy = {
-    brand: ui("The Little Cookbook", "Le petit livre de cuisine"),
-    skip: ui("Skip to the recipe index", "Aller au répertoire des recettes"),
-    index: ui("Recipe index", "Répertoire des recettes"),
-    heroStart: ui("The Little", "Le petit livre"),
-    heroEnd: ui(" Cookbook", " de cuisine"),
-    intro: ui("Find your next recipe and keep your place as you cook.", "Trouvez une recette et suivez-la à votre rythme."),
-    browse: ui("Browse recipes", "Voir les recettes"),
-    searchLabel: ui("Search by recipe or ingredient", "Chercher par recette ou ingrédient"),
-    emptyHelp: ui("Try another ingredient or clear the filters to see all recipes.", "Essayez un autre ingrédient ou effacez les filtres pour voir toutes les recettes."),
-    clear: ui("Clear filters", "Effacer les filtres"),
+    brand: bookTitle,
+    skip: ui("Skip to the recipe index", "Aller au répertoire des recettes", "Ir al índice de recetas"),
+    index: ui("Recipe index", "Répertoire des recettes", "Índice de recetas"),
+    heroStart: ui("The Little", "Le petit livre", "El pequeño"),
+    heroEnd: ui(" Cookbook", " de cuisine", " recetario"),
+    intro: ui("Find your next recipe and keep your place as you cook.", "Trouvez une recette et suivez-la à votre rythme.", "Elige una receta y marca cada paso a medida que cocinas."),
+    browse: ui("Browse recipes", "Voir les recettes", "Ver recetas"),
+    searchLabel: ui("Search by recipe or ingredient", "Chercher par recette ou ingrédient", "Buscar por receta o ingrediente"),
+    emptyHelp: ui("Try another ingredient or clear the filters to see all recipes.", "Essayez un autre ingrédient ou effacez les filtres pour voir toutes les recettes.", "Prueba con otro ingrediente o borra los filtros para ver todas las recetas."),
+    clear: ui("Clear filters", "Effacer les filtres", "Borrar filtros"),
   };
 
-  document.documentElement.lang = ui("en-GB", "fr");
+  document.documentElement.lang = languageTag();
   document.title = copy.brand;
   document.querySelector('meta[name="description"]').content = ui(
     "Browse The Little Cookbook, an illustrated collection of recipes with step-by-step methods.",
     "Parcourez Le petit livre de cuisine, un recueil illustré de recettes expliquées pas à pas.",
+    "Explora El pequeño recetario, una colección ilustrada de recetas explicadas paso a paso.",
   );
   for (const node of document.querySelectorAll("[data-copy]")) {
     node.textContent = copy[node.dataset.copy];
   }
   document.getElementById("catalogue-home").href = catalogueHref();
-  document.getElementById("recipe-search").placeholder = ui("Recipe or ingredient", "Recette ou ingrédient");
-  document.getElementById("catalogue-filters").setAttribute("aria-label", ui("Filter by category", "Filtrer par catégorie"));
-  document.querySelector(".language-switch").setAttribute("aria-label", ui("Language", "Langue"));
+  document.getElementById("recipe-search").placeholder = ui("Recipe or ingredient", "Recette ou ingrédient", "Receta o ingrediente");
+  document.getElementById("catalogue-filters").setAttribute("aria-label", ui("Filter by category", "Filtrer par catégorie", "Filtrar por categoría"));
+  document.querySelector(".language-switch").setAttribute("aria-label", ui("Language", "Langue", "Idioma"));
 
   function updateLanguageLinks() {
     const section = window.location.hash === "#recipes" ? "#recipes" : "";
-    for (const code of ["en", "fr"]) {
+    for (const code of languages) {
       const link = document.getElementById(`language-${code}`);
       link.href = catalogueHref(code) + section;
       if (locale === code) link.setAttribute("aria-current", "page");
@@ -83,13 +84,13 @@ function renderCatalogue() {
 
   for (const original of recipes) {
     const recipe = recipeForLocale(original);
-    const alternate = recipeForLocale(original, locale === "fr" ? "en" : "fr");
     if (!categories.has(recipe.category)) categories.set(recipe.category, { entries: [] });
-    const words = [recipe.category, categoryLabel(recipe.category, "fr")];
-    for (const copy of [recipe, alternate]) {
-      words.push(copy.title, copy.qualifier, copy.description);
-      for (const group of copy.groups ?? []) {
-        words.push(...(group.ingredients ?? []).map(ingredient => ingredient.name));
+    const words = [];
+    for (const language of languages) {
+      const copy = original.copy[language];
+      words.push(categoryLabel(recipe.category, language), copy.title, copy.qualifier, copy.description);
+      for (const group of original.groups) {
+        words.push(...group.ingredients.map(ingredient => ingredient.copy[language].name));
       }
     }
     categories.get(recipe.category).entries.push({ recipe, keywords: searchText(words.join(" ")) });
@@ -157,8 +158,8 @@ function renderCatalogue() {
       count += categoryCount;
     }
 
-    const countText = count === 1 ? ui("1 recipe", "1 recette") : ui(`${count} recipes`, `${count} recettes`);
-    results.textContent = count ? countText : ui("No matching recipes", "Aucune recette trouvée");
+    const countText = count === 1 ? ui("1 recipe", "1 recette", "1 receta") : ui(`${count} recipes`, `${count} recettes`, `${count} recetas`);
+    results.textContent = count ? countText : ui("No matching recipes", "Aucune recette trouvée", "No se encontraron recetas");
     empty.hidden = count > 0 || recipes.length === 0;
   }
 
@@ -177,7 +178,7 @@ function renderCatalogue() {
       button.className = "button";
       button.type = "button";
       button.value = category;
-      button.textContent = category ? categoryLabel(category) : ui("All recipes", "Toutes les recettes");
+      button.textContent = category ? categoryLabel(category) : ui("All recipes", "Toutes les recettes", "Todas las recetas");
       button.setAttribute("aria-pressed", String(!category));
       button.addEventListener("click", () => selectCategory(category));
       filters.append(button);

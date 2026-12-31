@@ -20,6 +20,10 @@
             "fr": {
               "name": "beurre doux",
               "note": "ramolli"
+            },
+            "es": {
+              "name": "mantequilla sin sal",
+              "note": "ablandada"
             }
           }
         },
@@ -34,6 +38,10 @@
             "fr": {
               "name": "sucre glace",
               "note": "tamisé"
+            },
+            "es": {
+              "name": "azúcar glas",
+              "note": "tamizado"
             }
           }
         },
@@ -55,6 +63,11 @@
               "name": "lait entier",
               "unit": "c. à soupe",
               "note": "ou du lait infusé, du jus ou un autre liquide"
+            },
+            "es": {
+              "name": "leche entera",
+              "unit": "cda.",
+              "note": "o leche infusionada, zumo u otro líquido"
             }
           }
         }
@@ -65,6 +78,9 @@
         },
         "fr": {
           "title": "Crème au beurre"
+        },
+        "es": {
+          "title": "Crema de mantequilla"
         }
       }
     }
@@ -92,6 +108,13 @@
             "Fouettez le beurre ramolli jusqu’à ce qu’il soit lisse et pâle."
           ],
           "caption": "Battez le beurre mou jusqu’à ce qu’il pâlisse et que les fouets laissent des sillons réguliers."
+        },
+        "es": {
+          "title": "Bate la mantequilla",
+          "instructions": [
+            "Bate la mantequilla ablandada hasta que quede lisa y de color claro."
+          ],
+          "caption": "Bate la mantequilla ablandada hasta que se aclare y las varillas dejen surcos lisos y uniformes."
         }
       }
     },
@@ -120,6 +143,14 @@
             "Raclez les parois du bol entre les ajouts."
           ],
           "caption": "Ajoutez le sucre glace tamisé en plusieurs fois et raclez les parois du bol au fur et à mesure."
+        },
+        "es": {
+          "title": "Añade el azúcar glas",
+          "instructions": [
+            "Incorpora el azúcar glas tamizado en varias tandas sin dejar de batir.",
+            "Rebaña las paredes del bol con una espátula entre tanda y tanda."
+          ],
+          "caption": "Añade el azúcar glas tamizado en varias tandas y ve rebañando las paredes del bol."
         }
       }
     },
@@ -147,6 +178,13 @@
             "Incorporez le liquide en fouettant, environ 15 g (1 c. à soupe) à la fois, jusqu’à ce que la crème soit lisse et assez souple pour être étalée ou dressée à la poche."
           ],
           "caption": "Ajoutez le liquide par portions d’environ 15 g, jusqu’à ce que la crème soit assez souple pour être étalée."
+        },
+        "es": {
+          "title": "Ajusta la consistencia",
+          "instructions": [
+            "Incorpora el líquido sin dejar de batir, unos 15 g (1 cda.) cada vez, hasta que la crema quede lisa y lo bastante blanda para extenderla o usarla con manga pastelera."
+          ],
+          "caption": "Añade el líquido poco a poco, unos 15 g cada vez, hasta que la crema se pueda extender con facilidad."
         }
       }
     }
@@ -159,6 +197,9 @@
         },
         "fr": {
           "text": "Dosez le liquide cuillerée par cuillerée. Arrêtez dès que la crème se travaille à la poche ou à la spatule."
+        },
+        "es": {
+          "text": "Añade el líquido a cucharadas. Para cuando la crema esté lo bastante blanda para manejarla con la manga pastelera o la espátula."
         }
       }
     },
@@ -171,6 +212,9 @@
           },
           "fr": {
             "label": "Crème au beurre américaine"
+          },
+          "es": {
+            "label": "Crema de mantequilla americana clásica"
           }
         }
       },
@@ -180,6 +224,9 @@
         },
         "fr": {
           "text": "Le rendement et le temps de préparation proviennent de la fiche de Cupcake Jemma."
+        },
+        "es": {
+          "text": "Las cantidades y el tiempo de preparación proceden de la receta escrita de Cupcake Jemma."
         }
       }
     }
@@ -192,6 +239,9 @@
       },
       "fr": {
         "label": "Cupcake Jemma – Cours de crème au beurre"
+      },
+      "es": {
+        "label": "Cupcake Jemma · Clase magistral de crema de mantequilla"
       }
     }
   },
@@ -212,6 +262,15 @@
       "totalTime": "Environ 15 min",
       "allergens": [
         "Lait"
+      ]
+    },
+    "es": {
+      "title": "Crema de mantequilla",
+      "description": "Una crema de mantequilla sencilla para cubrir tartas o decorar cupcakes con manga pastelera.",
+      "yield": "Para cubrir 12 cupcakes o 1 tarta de capas",
+      "totalTime": "Unos 15 min",
+      "allergens": [
+        "Leche"
       ]
     }
   }

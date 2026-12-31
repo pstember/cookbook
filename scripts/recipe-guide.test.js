@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { recipes } from "../public/recipes/index.js";
 import { chartColumns, stageTime } from "../public/src/recipe-guide.js";
-import { recipeForLocale } from "../public/src/localization.js";
+import { languages, recipeForLocale } from "../public/src/localization.js";
 
 test("every stage describes its timeline activity and ingredient chart rows", () => {
   const activities = ["prep", "cooking", "wait", "chill"];
@@ -61,13 +61,13 @@ test("ingredient chart keeps independent mixtures apart until the step that join
   assert.ok(steps[4].uses.every(id => columns[1].get(id) === joined));
 });
 
-test("separate action rows link to every direct use in both languages", () => {
+test("separate action rows link to every direct use in all languages", () => {
   for (const recipe of recipes) {
     for (const { ingredients } of recipe.groups) {
       for (const { id, copy } of ingredients) {
-        if (!copy.en.chartActions && !copy.fr.chartActions) continue;
+        if (!languages.some(language => copy[language].chartActions)) continue;
         const steps = recipe.steps.filter(step => step.uses.includes(id)).map(step => step.id);
-        for (const language of ["en", "fr"]) {
+        for (const language of languages) {
           const actions = copy[language].chartActions;
           const path = `${recipe.id}/${id}/${language}`;
           assert.deepEqual(new Set(Object.keys(actions ?? {})), new Set(steps), path);
@@ -80,7 +80,7 @@ test("separate action rows link to every direct use in both languages", () => {
 
 test("Bolognese shows seasoning and stock additions separately from the two pans", () => {
   const source = recipes.find(recipe => recipe.id === "bolognese");
-  for (const language of ["en", "fr"]) {
+  for (const language of languages) {
     const recipe = recipeForLocale(source, language);
     const ingredients = recipe.groups.flatMap(group => group.ingredients);
     const separate = new Set(ingredients.filter(i => i.chartActions).map(i => i.id));

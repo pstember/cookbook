@@ -1,11 +1,9 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { recipes } from "../public/recipes/index.js";
-import { recipeForLocale } from "../public/src/localization.js";
+import { catalogueHref, categoryLabel, languages, recipeForLocale } from "../public/src/localization.js";
 import { recipeHref } from "../public/src/recipe-links.js";
 import { nutritionPer100g } from "../public/src/nutrition.js";
-
-const languages = ["en", "fr"];
 
 function checkText(record, field, path) {
   for (const language of languages) {
@@ -13,7 +11,7 @@ function checkText(record, field, path) {
   }
 }
 
-test("each recipe has bilingual titles, ingredients and shared quantities", () => {
+test("each recipe has titles, ingredients and shared quantities in all languages", () => {
   for (const recipe of recipes) {
     checkText(recipe, "title", recipe.id);
     checkText(recipe, "description", recipe.id);
@@ -26,7 +24,7 @@ test("each recipe has bilingual titles, ingredients and shared quantities", () =
 
     for (const language of languages) {
       const localized = recipeForLocale(recipe, language);
-      assert.equal(localized.lang, language === "fr" ? "fr" : "en-GB");
+      assert.equal(localized.lang, language === "en" ? "en-GB" : language);
       assert.equal(localized.title, recipe.copy[language].title);
       assert.equal(localized.description, recipe.copy[language].description);
       if (Number.isFinite(recipe.servings)) assert.equal(localized.servings, recipe.servings, recipe.id);
@@ -48,7 +46,13 @@ test("each recipe has bilingual titles, ingredients and shared quantities", () =
   }
 });
 
-test("recipe links retain the selected language", () => {
+test("the catalogue and recipe links retain the selected language", () => {
+  assert.deepEqual(languages, ["en", "fr", "es"]);
+  assert.equal(catalogueHref("en"), "./");
+  assert.equal(catalogueHref("fr"), "./?lang=fr");
+  assert.equal(catalogueHref("es"), "./?lang=es");
+  assert.equal(categoryLabel("Desserts", "es"), "Postres");
+  assert.equal(recipeHref("lemon-meringue-pie", "es"), "recipe.html?recipe=lemon-meringue-pie&lang=es");
   assert.equal(recipeHref("lemon-meringue-pie", "en"), "recipe.html?recipe=lemon-meringue-pie");
   assert.equal(recipeHref("lemon-meringue-pie", "fr"), "recipe.html?recipe=lemon-meringue-pie&lang=fr");
 });
@@ -86,11 +90,11 @@ function checkActions(stage, localized, language, path) {
     checkText(stage, field, path);
     assert.equal(localized[field], stage.copy[language][field], `${path}/${field}`);
   }
-  const { en, fr } = stage.copy;
-  assert.equal(en.instructions.length, fr.instructions.length, path);
-  assert.ok([...en.instructions, ...fr.instructions].every(text => typeof text === "string" && text.trim()), path);
+  const { instructions } = stage.copy[language];
+  assert.equal(instructions.length, stage.copy.en.instructions.length, path);
+  assert.ok(instructions.every(text => typeof text === "string" && text.trim()), path);
   assert.deepEqual(localized.instructions, stage.copy[language].instructions, path);
-  assert.ok(en.instructions.length || stage.options?.length, path);
+  assert.ok(instructions.length || stage.options?.length, path);
 
   const timers = stage.timers ?? [];
   assert.equal(localized.timers?.length ?? 0, timers.length, `${path}/timers`);
@@ -101,21 +105,22 @@ function checkActions(stage, localized, language, path) {
     assert.equal(translated.label, timer.copy[language].label, key);
     assert.ok(Number.isFinite(timer.minutes) && timer.minutes > 0, key);
     assert.ok(Number.isInteger(timer.afterInstruction), key);
-    assert.ok(timer.afterInstruction >= 1 && timer.afterInstruction <= en.instructions.length, key);
+    assert.ok(timer.afterInstruction >= 1 && timer.afterInstruction <= instructions.length, key);
     assert.equal(translated.afterInstruction, timer.afterInstruction, key);
     assert.equal(translated.minutes, timer.minutes, key);
   }
 }
 
-test("stages and choices have matching bilingual actions, pills and instruction-linked timers", () => {
+test("stages and choices have matching actions, pills and instruction-linked timers in all languages", () => {
   for (const recipe of recipes) {
-    const en = recipeForLocale(recipe, "en");
-    const fr = recipeForLocale(recipe, "fr");
-    for (const [index, stage] of recipe.steps.entries()) {
-      const path = `${recipe.id}/${stage.id}`;
-      const options = stage.options ?? [];
-      if (options.length) assert.ok(options.length >= 2, path);
-      for (const [language, localized] of [["en", en], ["fr", fr]]) {
+    const storageKeys = Object.keys(recipeForLocale(recipe, "en").storage ?? {}).sort();
+    for (const language of languages) {
+      const localized = recipeForLocale(recipe, language);
+      assert.deepEqual(Object.keys(localized.storage ?? {}).sort(), storageKeys, recipe.id);
+      for (const [index, stage] of recipe.steps.entries()) {
+        const path = `${recipe.id}/${stage.id}/${language}`;
+        const options = stage.options ?? [];
+        if (options.length) assert.ok(options.length >= 2, path);
         const local = localized.steps[index];
         checkActions(stage, local, language, path);
         assert.equal(local.id, stage.id, path);
@@ -126,17 +131,43 @@ test("stages and choices have matching bilingual actions, pills and instruction-
           checkActions(option, local.options[i], language, `${path}/option-${i + 1}`);
         }
       }
-    }
-    for (const field of ["allergens", "setup"]) {
-      if (field === "setup" && !en.setup && !fr.setup) continue;
-      assert.ok(Array.isArray(en[field]), `${recipe.id}/${field}`);
-      assert.equal(fr[field]?.length, en[field].length, `${recipe.id}/${field}`);
-      assert.ok([...en[field], ...fr[field]].every(text => typeof text === "string" && text.trim()), recipe.id);
-    }
-    assert.deepEqual(Object.keys(fr.storage ?? {}).sort(), Object.keys(en.storage ?? {}).sort(), recipe.id);
-    for (const [location, text] of Object.entries(en.storage ?? {})) {
-      assert.ok(["counter", "fridge", "freezer"].includes(location), `${recipe.id}/storage/${location}`);
-      assert.ok(text.trim() && fr.storage[location].trim(), `${recipe.id}/storage/${location}`);
+      for (const field of ["allergens", "setup"]) {
+        if (field === "setup" && !recipe.copy.en.setup && !localized.setup) continue;
+        assert.ok(Array.isArray(localized[field]), `${recipe.id}/${field}`);
+        assert.equal(localized[field].length, recipe.copy.en[field].length, `${recipe.id}/${field}`);
+        assert.ok(localized[field].every(text => typeof text === "string" && text.trim()), recipe.id);
+      }
+      for (const [location, text] of Object.entries(localized.storage ?? {})) {
+        assert.ok(["counter", "fridge", "freezer"].includes(location), `${recipe.id}/storage/${location}`);
+        assert.ok(text.trim(), `${recipe.id}/storage/${location}`);
+      }
     }
   }
+});
+
+test("every translated record includes the original fields and placeholders", () => {
+  function compare(source, translation, path) {
+    if (typeof source === "string") {
+      assert.ok(typeof translation === "string" && translation.trim(), path);
+      const placeholders = text => text.match(/\{\w+\}/g) ?? [];
+      assert.deepEqual(placeholders(translation).sort(), placeholders(source).sort(), path);
+      return;
+    }
+    if (Array.isArray(source)) {
+      assert.ok(Array.isArray(translation), path);
+      assert.equal(translation.length, source.length, path);
+    }
+    for (const [key, value] of Object.entries(source)) compare(value, translation?.[key], `${path}/${key}`);
+  }
+
+  function visit(record, path) {
+    for (const [key, value] of Object.entries(record)) {
+      if (key === "copy") {
+        for (const language of languages) compare(value.en, value[language], `${path}/${language}`);
+      } else if (value && typeof value === "object") {
+        visit(value, `${path}/${key}`);
+      }
+    }
+  }
+  for (const recipe of recipes) visit(recipe, recipe.id);
 });

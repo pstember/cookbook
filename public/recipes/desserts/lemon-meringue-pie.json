@@ -12,6 +12,9 @@
       },
       "fr": {
         "alt": "Illustration d’une tarte au citron meringuée sur une assiette bleue, avec une part avancée pour montrer la garniture."
+      },
+      "es": {
+        "alt": "Ilustración de una tarta de limón y merengue en un plato azul, con una porción separada del resto para mostrar el relleno de limón."
       }
     }
   },
@@ -25,6 +28,10 @@
         },
         "fr": {
           "label": "Préparation",
+          "value": "40 min"
+        },
+        "es": {
+          "label": "Preparación",
           "value": "40 min"
         }
       }
@@ -40,6 +47,10 @@
         "fr": {
           "label": "Cuisson",
           "value": "51–67 min"
+        },
+        "es": {
+          "label": "Cocción",
+          "value": "51–67 min"
         }
       }
     },
@@ -54,6 +65,10 @@
         "fr": {
           "label": "Repos et réfrigération",
           "value": "2 h à 3 h 30"
+        },
+        "es": {
+          "label": "Refrigeración y reposo",
+          "value": "2–3½ h"
         }
       }
     }
@@ -68,6 +83,9 @@
         },
         "fr": {
           "tins": "un moule de 16 cm"
+        },
+        "es": {
+          "tins": "un molde de 16 cm"
         }
       }
     },
@@ -79,6 +97,9 @@
         },
         "fr": {
           "tins": "un moule de 23 cm"
+        },
+        "es": {
+          "tins": "un molde de 23 cm"
         }
       }
     },
@@ -90,6 +111,9 @@
         },
         "fr": {
           "tins": "deux moules de 20 cm"
+        },
+        "es": {
+          "tins": "dos moldes de 20 cm"
         }
       }
     },
@@ -101,6 +125,9 @@
         },
         "fr": {
           "tins": "deux moules de 23 cm"
+        },
+        "es": {
+          "tins": "dos moldes de 23 cm"
         }
       }
     }
@@ -120,6 +147,9 @@
             },
             "fr": {
               "name": "de farine de blé"
+            },
+            "es": {
+              "name": "harina de trigo común"
             }
           }
         },
@@ -135,6 +165,10 @@
             "fr": {
               "name": "de beurre doux",
               "note": "froid, coupé en dés"
+            },
+            "es": {
+              "name": "mantequilla sin sal",
+              "note": "fría, en dados"
             }
           }
         },
@@ -148,6 +182,9 @@
             },
             "fr": {
               "name": "de sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar extrafino"
             }
           }
         },
@@ -165,6 +202,11 @@
               "name": "de jaune d’œuf",
               "eggName": "gros jaune",
               "eggPlural": "gros jaunes"
+            },
+            "es": {
+              "name": "yema de huevo",
+              "eggName": "yema grande",
+              "eggPlural": "yemas grandes"
             }
           }
         },
@@ -178,6 +220,9 @@
             },
             "fr": {
               "name": "d’eau froide"
+            },
+            "es": {
+              "name": "agua fría"
             }
           }
         }
@@ -188,6 +233,9 @@
         },
         "fr": {
           "title": "Pâte brisée"
+        },
+        "es": {
+          "title": "Masa quebrada"
         }
       }
     },
@@ -209,6 +257,11 @@
               "name": "d’œufs entiers battus",
               "eggName": "œuf",
               "eggPlural": "œufs"
+            },
+            "es": {
+              "name": "huevos enteros batidos",
+              "eggName": "huevo",
+              "eggPlural": "huevos"
             }
           }
         },
@@ -226,6 +279,11 @@
               "name": "de jaune d’œuf",
               "eggName": "gros jaune",
               "eggPlural": "gros jaunes"
+            },
+            "es": {
+              "name": "yema de huevo",
+              "eggName": "yema grande",
+              "eggPlural": "yemas grandes"
             }
           }
         },
@@ -239,6 +297,9 @@
             },
             "fr": {
               "name": "de sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar extrafino"
             }
           }
         },
@@ -257,6 +318,10 @@
             "fr": {
               "name": "de jus de citron frais",
               "note": "filtré, environ 4 citrons"
+            },
+            "es": {
+              "name": "zumo de limón recién exprimido",
+              "note": "colado, de unos 4 limones"
             }
           }
         },
@@ -276,6 +341,11 @@
               "name": "de zeste de citron finement râpé",
               "unit": "citrons",
               "note": "partie jaune seulement"
+            },
+            "es": {
+              "name": "ralladura fina de limón",
+              "unit": "limones",
+              "note": "solo la parte amarilla"
             }
           }
         },
@@ -291,6 +361,10 @@
             "fr": {
               "name": "de beurre salé",
               "note": "fondu puis laissé tiédir"
+            },
+            "es": {
+              "name": "mantequilla con sal",
+              "note": "derretida y templada"
             }
           }
         },
@@ -306,6 +380,10 @@
             "fr": {
               "name": "de fécule de maïs",
               "note": "amidon de maïs"
+            },
+            "es": {
+              "name": "maicena",
+              "note": "almidón de maíz"
             }
           }
         }
@@ -316,6 +394,9 @@
         },
         "fr": {
           "title": "Crème au citron"
+        },
+        "es": {
+          "title": "Relleno de limón"
         }
       }
     },
@@ -337,6 +418,11 @@
               "name": "de blancs d’œufs",
               "eggName": "blanc",
               "eggPlural": "blancs"
+            },
+            "es": {
+              "name": "claras de huevo",
+              "eggName": "clara",
+              "eggPlural": "claras"
             }
           }
         },
@@ -350,6 +436,9 @@
             },
             "fr": {
               "name": "de sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar extrafino"
             }
           }
         }
@@ -360,6 +449,9 @@
         },
         "fr": {
           "title": "Meringue suisse"
+        },
+        "es": {
+          "title": "Merengue suizo"
         }
       }
     }
@@ -373,6 +465,10 @@
       "fr": {
         "counter": "Réfrigérez dans les 2 heures suivant la cuisson de la crème.",
         "fridge": "Conservez au réfrigérateur. Servez dans les 24 heures pour une texture optimale."
+      },
+      "es": {
+        "counter": "Mete la tarta en la nevera en las 2 horas siguientes al horneado del relleno.",
+        "fridge": "Consérvala en la nevera. Para disfrutar de la mejor textura, sírvela en las primeras 24 horas."
       }
     }
   },
@@ -407,6 +503,15 @@
             "Rassemblez délicatement la pâte."
           ],
           "caption": "Sablez du bout des doigts le beurre froid, la farine et le sucre jusqu’à obtenir une chapelure fine."
+        },
+        "es": {
+          "title": "Incorpora la mantequilla con los dedos",
+          "instructions": [
+            "Frota la mantequilla fría con la harina y el azúcar hasta obtener una textura de pan rallado.",
+            "Añade la yema y el agua fría.",
+            "Presiona la masa suavemente para unirla."
+          ],
+          "caption": "Con las yemas de los dedos, frota la mantequilla fría con la harina y el azúcar hasta obtener migas finas."
         }
       }
     },
@@ -444,6 +549,17 @@
             "Piquez le fond à la fourchette."
           ],
           "caption": "Étalez la pâte entre deux feuilles de papier cuisson sur environ 3 mm avant de foncer le moule."
+        },
+        "es": {
+          "title": "Estira la masa y forra el molde",
+          "tip": "Tapa las grietas con un poco de la masa sobrante.",
+          "instructions": [
+            "Estira la masa entre dos hojas de papel de horno hasta que tenga unos 3 mm de grosor.",
+            "Forra con la masa {tins}, con fondo desmontable y unos 2,5 cm de profundidad.",
+            "Recorta la masa al ras del borde.",
+            "Pincha la base con un tenedor."
+          ],
+          "caption": "Estira la masa entre dos hojas de papel de horno hasta que tenga unos 3 mm de grosor antes de forrar el molde."
         }
       }
     },
@@ -472,6 +588,9 @@
             },
             "fr": {
               "label": "Réfrigérer la pâte"
+            },
+            "es": {
+              "label": "Enfría la masa"
             }
           }
         }
@@ -495,6 +614,15 @@
             "Préchauffez le four à 200 °C en chaleur statique (180 °C en chaleur tournante / 400 °F) avec une plaque à l’intérieur pendant le repos de la pâte."
           ],
           "caption": "Réfrigérez le fond de tarte piqué avant de le garnir de billes de cuisson."
+        },
+        "es": {
+          "title": "Enfría la base de masa quebrada",
+          "wait": "30 min en la nevera",
+          "instructions": [
+            "Mete el molde forrado en la nevera durante 30 minutos antes de hornear la masa en blanco.",
+            "Mientras se enfría la masa, precalienta el horno a 200 °C sin ventilador (180 °C con ventilador / 400 °F) con una bandeja dentro."
+          ],
+          "caption": "Enfría la base ya pinchada antes de ponerle los pesos de horneado."
         }
       }
     },
@@ -523,6 +651,9 @@
             },
             "fr": {
               "label": "Cuire avec les billes"
+            },
+            "es": {
+              "label": "Hornea con pesos"
             }
           }
         },
@@ -535,6 +666,9 @@
             },
             "fr": {
               "label": "Terminer la cuisson sans les billes"
+            },
+            "es": {
+              "label": "Hornea sin cubrir"
             }
           }
         }
@@ -566,6 +700,19 @@
             "Poursuivez la cuisson à découvert 5 à 8 minutes, jusqu’à ce que le fond soit sec et doré."
           ],
           "caption": "Retirez ensemble le papier cuisson et les billes quand les bords de la pâte se tiennent."
+        },
+        "es": {
+          "title": "Hornea la base en blanco",
+          "heat": "200 °C sin ventilador / 180 °C con ventilador (400 °F)",
+          "instructions": [
+            "Cubre la masa fría con papel de horno.",
+            "Llena el molde hasta el borde con bolas de cerámica para hornear.",
+            "Coloca el molde sobre la bandeja caliente del horno.",
+            "Hornea durante 15 minutos antes de retirar los pesos.",
+            "Retira el papel junto con las bolas.",
+            "Hornea la masa sin cubrir otros 5–8 minutos, hasta que la base esté seca y dorada."
+          ],
+          "caption": "Retira el papel con las bolas de horneado cuando los bordes de la masa mantengan la forma."
         }
       }
     },
@@ -595,6 +742,15 @@
             "Râpez finement la partie jaune de l’écorce uniquement."
           ],
           "caption": "Râpez la fine couche de zeste jaune avant de presser les citrons."
+        },
+        "es": {
+          "title": "Ralla la piel de los limones",
+          "instructions": [
+            "Lava los limones.",
+            "Seca la piel.",
+            "Ralla finamente solo la capa amarilla de la piel."
+          ],
+          "caption": "Ralla la fina capa amarilla de la piel antes de exprimir los limones."
         }
       }
     },
@@ -624,6 +780,15 @@
             "Pesez le jus nécessaire à la crème."
           ],
           "caption": "Pressez les citrons et filtrez le jus pour retirer les pépins."
+        },
+        "es": {
+          "title": "Cuela el zumo de limón",
+          "instructions": [
+            "Exprime los limones que has rallado.",
+            "Cuela el zumo para quitar las pepitas.",
+            "Pesa el zumo para el relleno."
+          ],
+          "caption": "Exprime los limones y cuela el zumo para quitar las pepitas."
         }
       }
     },
@@ -653,6 +818,15 @@
           ],
           "caption": "Faites fondre le beurre salé avant de l’incorporer à la crème au citron.",
           "wait": "Laisser tiédir le beurre fondu"
+        },
+        "es": {
+          "title": "Derrite la mantequilla con sal y deja que se temple",
+          "instructions": [
+            "Derrite la mantequilla con sal para el relleno.",
+            "Deja reposar la mantequilla derretida fuera del fuego hasta que esté tibia."
+          ],
+          "caption": "Derrite la mantequilla con sal antes de incorporarla con las varillas al relleno de limón.",
+          "wait": "Hasta que la mantequilla derretida esté tibia"
         }
       }
     },
@@ -687,6 +861,16 @@
             "Fouettez doucement pendant 30 à 45 secondes jusqu’à obtenir un mélange lisse."
           ],
           "caption": "Fouettez doucement les œufs et le jaune supplémentaire avec le sucre et la fécule, jusqu’à obtenir un mélange lisse."
+        },
+        "es": {
+          "title": "Bate la mezcla de huevo",
+          "timing": "Bate durante 30–45 s",
+          "instructions": [
+            "Mezcla el azúcar extrafino y la maicena en un bol.",
+            "Añade los huevos enteros y la yema adicional.",
+            "Bate suavemente con las varillas durante 30–45 segundos hasta que no queden grumos."
+          ],
+          "caption": "Bate los huevos y la yema adicional con el azúcar y la maicena solo hasta que la mezcla quede homogénea."
         }
       }
     },
@@ -724,6 +908,16 @@
             "Versez le beurre tiède en filet en fouettant doucement, juste assez pour obtenir une crème liquide homogène."
           ],
           "caption": "Versez le beurre salé fondu et tiède en filet tout en fouettant. La crème reste liquide."
+        },
+        "es": {
+          "title": "Termina el relleno de limón",
+          "tip": "Bate con suavidad para que apenas se formen burbujas de aire.",
+          "instructions": [
+            "Incorpora poco a poco el zumo de limón a la mezcla de huevo sin dejar de batir.",
+            "Incorpora la ralladura.",
+            "Vierte la mantequilla tibia en un hilo mientras bates suavemente y deja de batir en cuanto se integre. El relleno seguirá líquido."
+          ],
+          "caption": "Vierte la mantequilla con sal derretida y tibia en un hilo sin dejar de batir. El relleno queda líquido."
         }
       }
     },
@@ -764,6 +958,15 @@
             "Versez la crème dans le fond de tarte en vous arrêtant juste sous le bord."
           ],
           "caption": "Versez la crème liquide dans le fond de tarte chaud en vous arrêtant juste sous le bord."
+        },
+        "es": {
+          "title": "Rellena la base aún templada",
+          "instructions": [
+            "Baja la temperatura del horno a 150 °C con ventilador.",
+            "Coloca la base horneada aún templada sobre una bandeja.",
+            "Vierte el relleno en la base hasta justo por debajo del borde."
+          ],
+          "caption": "Vierte el relleno líquido en la base templada hasta que quede justo por debajo del borde."
         }
       }
     },
@@ -799,6 +1002,9 @@
             },
             "fr": {
               "label": "Vérifier la cuisson de la crème"
+            },
+            "es": {
+              "label": "Comprueba la cocción del relleno"
             }
           }
         }
@@ -822,6 +1028,15 @@
             "Enfournez à mi-hauteur à 150 °C en chaleur tournante pour 25 minutes avant la première vérification."
           ],
           "caption": "Enfournez à mi-hauteur à 150 °C en chaleur tournante. Vérifiez la cuisson au bout de 25 minutes."
+        },
+        "es": {
+          "title": "Hornea el relleno de limón",
+          "timing": "Primera comprobación a los 25 min, normalmente 25–35 min en total",
+          "heat": "150 °C con ventilador",
+          "instructions": [
+            "Hornea la tarta a media altura a 150 °C con ventilador durante 25 minutos antes de comprobar la cocción por primera vez."
+          ],
+          "caption": "Hornea a media altura a 150 °C con ventilador. Empieza a comprobar la cocción a los 25 minutos."
         }
       }
     },
@@ -853,6 +1068,9 @@
             },
             "fr": {
               "label": "Vérifier à nouveau après la cuisson supplémentaire"
+            },
+            "es": {
+              "label": "Vuelve a comprobar la cocción tras el horneado adicional"
             }
           }
         }
@@ -884,6 +1102,19 @@
             "Vérifiez de nouveau la texture et la température avant de sortir la tarte."
           ],
           "caption": "Les bords doivent être pris et le centre légèrement tremblotant. Vérifiez qu’il atteint 75 °C (167 °F)."
+        },
+        "es": {
+          "title": "Comprueba el centro",
+          "timing": "Si hace falta, 3–5 min entre comprobaciones",
+          "heat": "150 °C con ventilador",
+          "tip": "Comprueba cada tarta por separado. Si el borde de la masa empieza a oscurecerse, cúbrelo sin apretar con papel de aluminio.",
+          "instructions": [
+            "Mueve la bandeja con suavidad para comprobar que los bordes han cuajado y que el centro tiembla ligeramente como una gelatina.",
+            "Comprueba con un termómetro de cocina que el centro haya alcanzado al menos 75 °C (167 °F).",
+            "Hornea otros 3–5 minutos si el centro sigue líquido o está por debajo de 75 °C.",
+            "Repite las comprobaciones antes de sacar la tarta."
+          ],
+          "caption": "Los bordes deben estar cuajados y el centro debe temblar ligeramente. Comprueba que alcance los 75 °C (167 °F)."
         }
       }
     },
@@ -919,6 +1150,9 @@
             },
             "fr": {
               "label": "Vérifier que la tarte a refroidi"
+            },
+            "es": {
+              "label": "Comprueba que la tarta se haya enfriado"
             }
           }
         }
@@ -942,6 +1176,15 @@
             "Commencez la meringue lorsque la tarte est prête à garnir."
           ],
           "caption": "Laissez refroidir la tarte cuite dans son moule sur une grille avant d’ajouter la meringue."
+        },
+        "es": {
+          "title": "Deja enfriar la tarta horneada",
+          "wait": "Sobre una rejilla hasta que esté a temperatura ambiente",
+          "instructions": [
+            "Deja la tarta en el molde sobre una rejilla durante 30–60 minutos, hasta que el relleno haya cuajado y esté a temperatura ambiente.",
+            "Empieza a preparar el merengue cuando la tarta esté lista para cubrirla."
+          ],
+          "caption": "Deja enfriar la tarta en el molde sobre una rejilla antes de añadir el merengue."
         }
       }
     },
@@ -982,6 +1225,18 @@
             "Vérifiez que tout le mélange atteint au moins 72 °C (162 °F) avant de le retirer du bain-marie."
           ],
           "caption": "Fouettez les blancs et le sucre au-dessus d’une eau à peine frémissante, sans que le bol touche l’eau."
+        },
+        "es": {
+          "title": "Calienta las claras y el azúcar",
+          "heat": "Agua apenas hirviendo",
+          "tip": "Remueve antes de comprobar la temperatura. Evita que la punta del termómetro toque el bol.",
+          "instructions": [
+            "Mezcla las claras y el azúcar en un bol limpio y resistente al calor.",
+            "Coloca el bol sobre un cazo con agua que apenas hierva, sin que el fondo toque el agua.",
+            "Bate sin parar con las varillas hasta que el azúcar se disuelva, unos 5–7 minutos.",
+            "Comprueba que toda la mezcla haya alcanzado al menos 72 °C (162 °F) antes de retirarla del fuego."
+          ],
+          "caption": "Bate las claras y el azúcar sobre agua que apenas hierva, sin que el fondo del bol toque el agua."
         }
       }
     },
@@ -1007,6 +1262,9 @@
             },
             "fr": {
               "label": "Vérifier la tenue de la meringue"
+            },
+            "es": {
+              "label": "Comprueba los picos del merengue"
             }
           }
         }
@@ -1030,6 +1288,15 @@
             "Fouettez au batteur électrique 5 à 8 minutes, jusqu’à ce que la meringue soit brillante et forme des pics fermes."
           ],
           "caption": "Après avoir atteint au moins 72 °C (162 °F), fouettez hors du feu jusqu’à ce qu’un pic tienne droit."
+        },
+        "es": {
+          "title": "Monta el merengue hasta formar picos firmes",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Retira el bol del fuego.",
+            "Bate con unas varillas eléctricas durante 5–8 minutos, hasta que el merengue esté brillante y forme picos firmes."
+          ],
+          "caption": "Tras calentar la mezcla a un mínimo de 72 °C (162 °F), bátela fuera del fuego hasta que los picos se mantengan erguidos."
         }
       }
     },
@@ -1072,6 +1339,15 @@
             "Soulevez la cuillère par endroits pour former des pics."
           ],
           "caption": "Étalez la meringue sur la crème refroidie jusqu’au bord de la pâte. Soulevez la cuillère pour former des pics."
+        },
+        "es": {
+          "title": "Forma picos con el merengue",
+          "instructions": [
+            "Reparte a cucharadas el merengue recién montado sobre el relleno a temperatura ambiente.",
+            "Extiéndelo hasta el borde de la masa.",
+            "Levanta la cuchara para formar picos ondulados."
+          ],
+          "caption": "Extiende el merengue sobre el relleno frío hasta el borde de la masa. Levanta la cuchara para formar picos."
         }
       }
     },
@@ -1119,6 +1395,17 @@
                 "Tournez le moule si nécessaire.",
                 "Sortez la tarte dès que les pointes sont dorées, généralement au bout de 1 à 2 minutes."
               ]
+            },
+            "es": {
+              "title": "Grill del horno",
+              "heat": "Grill precalentado a temperatura alta",
+              "wait": "Vigila sin parar, normalmente 1–2 min",
+              "instructions": [
+                "Coloca la tarta unos 15 cm por debajo de la resistencia caliente del grill.",
+                "Vigila la tarta en todo momento.",
+                "Gira el molde cuando haga falta.",
+                "Retira la tarta en cuanto se doren las puntas, normalmente al cabo de 1–2 minutos."
+              ]
             }
           }
         },
@@ -1143,6 +1430,16 @@
                 "Tenez le chalumeau à environ 15 cm des pics.",
                 "Balayez les pics avec la flamme sans l’immobiliser, jusqu’à ce que les pointes soient dorées."
               ]
+            },
+            "es": {
+              "title": "Soplete de cocina",
+              "heat": "Soplete de cocina",
+              "wait": "Hasta que se doren las puntas",
+              "instructions": [
+                "Coloca la tarta sobre una superficie resistente al calor.",
+                "Mantén el soplete a unos 15 cm de los picos.",
+                "Pasa la llama sobre los picos sin detenerte hasta que las puntas se doren."
+              ]
             }
           }
         }
@@ -1164,6 +1461,14 @@
             "Dorez les pointes selon l’une des méthodes suivantes."
           ],
           "caption": "Au gril du four. Surveillez la tarte et sortez-la dès que les pointes sont dorées."
+        },
+        "es": {
+          "title": "Tuesta el merengue",
+          "tip": "El grill y el soplete solo doran la superficie. Comprueba la temperatura de las claras al baño maría.",
+          "instructions": [
+            "Tuesta los picos con uno de los siguientes métodos."
+          ],
+          "caption": "Si usas el grill del horno, vigila la tarta de cerca y retírala en cuanto se doren las puntas."
         }
       }
     },
@@ -1201,6 +1506,9 @@
             },
             "fr": {
               "label": "Vérifier que la tarte est froide"
+            },
+            "es": {
+              "label": "Comprueba que la tarta esté fría"
             }
           }
         }
@@ -1224,6 +1532,15 @@
             "Laissez-la au réfrigérateur 1 à 2 heures avant de servir."
           ],
           "caption": "Réfrigérez la tarte meringuée avant de la découper."
+        },
+        "es": {
+          "title": "Enfría la tarta terminada",
+          "wait": "1–2 horas en la nevera",
+          "instructions": [
+            "Mete la tarta terminada en la nevera en las 2 horas siguientes al horneado del relleno.",
+            "Déjala en la nevera durante 1–2 horas antes de servir."
+          ],
+          "caption": "Enfría la tarta con el merengue tostado antes de cortarla."
         }
       }
     },
@@ -1266,6 +1583,15 @@
             "Découpez-la verticalement avec un couteau bien aiguisé."
           ],
           "caption": "Découpez la tarte froide quand la crème au citron est prise et se tient."
+        },
+        "es": {
+          "title": "Corta la tarta fría",
+          "tip": "Limpia la hoja del cuchillo entre corte y corte para que se distingan bien las capas.",
+          "instructions": [
+            "Desmolda la tarta fría.",
+            "Corta en vertical con un cuchillo afilado."
+          ],
+          "caption": "Corta la tarta fría cuando la capa de limón haya cuajado y mantenga la forma."
         }
       }
     }
@@ -1280,6 +1606,10 @@
       "fr": {
         "yieldAssumptions": "Le poids final estimé de 1 150 g suppose une perte d’environ 90 g, due à la pâte retirée des bords et à l’humidité perdue pendant la cuisson, le chauffage et le refroidissement. Pesez la tarte froide pour connaître son poids réel.",
         "dataAssumptions": "Le calcul suppose que la perte de poids correspond principalement à de l’eau et que les nutriments des ingrédients sont conservés. Les valeurs du blanc d’œuf cru servent à estimer celles du blanc pasteurisé. Les valeurs de l’écorce de citron crue servent à estimer celles du zeste, après déduction des fibres des glucides totaux. Pour le jus de citron frais, les fibres NSP de la base CoFID remplacent la valeur AOAC indisponible. Le volume de jus de citron est converti en poids à partir des données de l’USDA. Le poids du zeste correspond à une estimation pour trois citrons moyens. Les traces signalées dans CoFID et les nutriments de l’eau du robinet sont comptés comme nuls."
+      },
+      "es": {
+        "yieldAssumptions": "El peso final estimado de 1150 g supone una pérdida de unos 90 g entre los recortes de masa y la humedad que se pierde al hornear, calentar y enfriar. Pesa la tarta fría para obtener un dato más preciso.",
+        "dataAssumptions": "El cálculo supone que la pérdida de peso corresponde principalmente al agua y que se conservan todos los nutrientes de los ingredientes. Se usan los valores de la clara cruda como aproximación a los de la pasteurizada. Para la ralladura se usan los de la piel de limón cruda y se resta la fibra del total de hidratos de carbono. Para el zumo de limón recién exprimido se usa como aproximación el valor de fibra NSP de CoFID, ya que no se dispone del valor AOAC. El peso del zumo se calcula a partir del volumen con datos del USDA. Para el peso de la ralladura se toman como referencia tres limones medianos. Las trazas indicadas en CoFID y los nutrientes del agua del grifo se contabilizan como cero."
       }
     }
   },
@@ -1293,6 +1623,10 @@
       "fr": {
         "credit": "Pâte brisée adaptée de",
         "label": "la tarte au citron meringuée d’Angela Nilsen, publiée dans Good Food"
+      },
+      "es": {
+        "credit": "Masa quebrada adaptada de",
+        "label": "la tarta de limón y merengue de Angela Nilsen en Good Food"
       }
     }
   },
@@ -1325,6 +1659,21 @@
         "Blé",
         "Œuf",
         "Lait"
+      ]
+    },
+    "es": {
+      "totalTime": "Unas 3 h 30 min a 5 h 20 min sin solapar pasos",
+      "title": "Tarta de limón y merengue",
+      "description": "Masa quebrada de mantequilla con relleno de limón al horno y suaves ondas de merengue suizo tostado.",
+      "ingredientTip": "Reserva las claras de los huevos cuyas yemas uses en la masa y el relleno. Añade más claras hasta alcanzar el peso indicado para el merengue. Pesa los huevos sin cáscara. Si usas claras de brik, elige unas aptas para montar.",
+      "setup": [
+        "Usa {tins}, con fondo desmontable y unos 2,5 cm de profundidad.",
+        "Precalienta el horno a 200 °C sin ventilador (180 °C con ventilador / 400 °F) con una bandeja dentro."
+      ],
+      "allergens": [
+        "Trigo",
+        "Huevo",
+        "Leche"
       ]
     }
   }

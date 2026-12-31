@@ -18,6 +18,9 @@
             },
             "fr": {
               "name": "lait"
+            },
+            "es": {
+              "name": "leche"
             }
           }
         },
@@ -32,6 +35,9 @@
             },
             "fr": {
               "name": "jaunes d’œufs"
+            },
+            "es": {
+              "name": "yemas de huevo"
             }
           }
         },
@@ -46,6 +52,10 @@
             "fr": {
               "name": "sucre cristallisé",
               "note": "type S2"
+            },
+            "es": {
+              "name": "azúcar granulado",
+              "note": "tipo S2"
             }
           }
         },
@@ -58,6 +68,9 @@
             },
             "fr": {
               "name": "farine"
+            },
+            "es": {
+              "name": "harina"
             }
           }
         },
@@ -70,6 +83,9 @@
             },
             "fr": {
               "name": "fécule de maïs"
+            },
+            "es": {
+              "name": "almidón de maíz"
             }
           }
         }
@@ -80,6 +96,9 @@
         },
         "fr": {
           "title": "Crème"
+        },
+        "es": {
+          "title": "Crema pastelera"
         }
       }
     }
@@ -111,6 +130,15 @@
           ],
           "tip": "Fouettez les jaunes pendant que le lait chauffe.",
           "caption": "Surveillez le lait jusqu’au premier bouillon."
+        },
+        "es": {
+          "title": "Lleva la leche a ebullición",
+          "heat": "Al fuego · hasta que hierva",
+          "instructions": [
+            "Lleva la leche a ebullición en un cazo."
+          ],
+          "tip": "Bate las yemas mientras se calienta la leche.",
+          "caption": "Vigila la leche hasta que rompa a hervir."
         }
       }
     },
@@ -144,6 +172,15 @@
             "Fouettez jusqu’à obtenir un mélange lisse."
           ],
           "caption": "Fouettez les jaunes avec le sucre, puis ajoutez la farine et la fécule. Fouettez jusqu’à obtenir un mélange lisse."
+        },
+        "es": {
+          "title": "Bate las yemas",
+          "instructions": [
+            "Bate las yemas con el azúcar.",
+            "Añade la harina y el almidón de maíz a la vez.",
+            "Bate hasta que no queden grumos."
+          ],
+          "caption": "Bate las yemas con el azúcar y añade la harina y el almidón de maíz. Sigue batiendo hasta que no queden grumos."
         }
       }
     },
@@ -177,6 +214,15 @@
             "Reversez le mélange dans la casserole avec le reste de lait."
           ],
           "caption": "Versez environ un tiers du lait chaud en filet sur les jaunes en fouettant."
+        },
+        "es": {
+          "title": "Templa las yemas",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Vierte unos 83 g de leche hirviendo (un tercio) en un hilo constante sobre la mezcla de yemas sin dejar de batir.",
+            "Vuelve a verter la mezcla en el cazo con el resto de la leche."
+          ],
+          "caption": "Vierte aproximadamente un tercio de la leche caliente en un hilo constante sobre la mezcla de yemas sin dejar de batir."
         }
       }
     },
@@ -210,6 +256,15 @@
             "Remuez sans arrêt jusqu’à ce que la crème épaississe et forme de grosses bulles."
           ],
           "caption": "Reversez le mélange dans la casserole. Remuez à feu doux jusqu’à ce que la crème épaississe et forme de grosses bulles."
+        },
+        "es": {
+          "title": "Espesa la crema",
+          "heat": "Fuego bajo",
+          "instructions": [
+            "Vuelve a poner el cazo a fuego bajo.",
+            "Remueve sin parar hasta que la crema espese y suban a la superficie burbujas grandes."
+          ],
+          "caption": "Vuelve a poner la mezcla en el cazo. Remueve a fuego bajo hasta que la crema espese y suban a la superficie burbujas grandes."
         }
       }
     },
@@ -245,6 +300,16 @@
             "Réfrigérez la crème filmée si vous la préparez à l’avance."
           ],
           "caption": "Étalez la crème sur une plaque peu profonde. Pour la conserver, posez le film au contact de la crème avant de la réfrigérer."
+        },
+        "es": {
+          "title": "Enfría la crema",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Pasa la crema a un bol de acero inoxidable o a una bandeja para detener la cocción.",
+            "Si la preparas con antelación, coloca film transparente en contacto directo con la superficie.",
+            "Si la preparas con antelación, guarda la crema tapada en la nevera."
+          ],
+          "caption": "Extiende la crema en una bandeja poco profunda. Si vas a guardarla, coloca film transparente en contacto directo con la superficie antes de meterla en la nevera."
         }
       }
     }
@@ -256,6 +321,9 @@
       },
       "fr": {
         "label": "Notes du carnet de recettes"
+      },
+      "es": {
+        "label": "Notas del recetario del autor"
       }
     }
   },
@@ -267,6 +335,9 @@
         },
         "fr": {
           "text": "Matériel utile : balance, casserole, tamis, fouet, spatule et film alimentaire."
+        },
+        "es": {
+          "text": "Conviene tener a mano una báscula, un cazo, un tamiz, unas varillas, una espátula y film transparente."
         }
       }
     },
@@ -277,6 +348,9 @@
         },
         "fr": {
           "text": "Les blancs d’œufs peuvent être conservés au congélateur."
+        },
+        "es": {
+          "text": "Puedes congelar las claras para otra receta."
         }
       }
     }
@@ -298,6 +372,15 @@
         "Blé (gluten)",
         "Œuf",
         "Lait"
+      ]
+    },
+    "es": {
+      "title": "Crema pastelera",
+      "description": "Una crema de leche y yemas de huevo para rellenar pastelitos de pasta choux o cubrir el fondo de una tarta.",
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevo",
+        "Leche"
       ]
     }
   }

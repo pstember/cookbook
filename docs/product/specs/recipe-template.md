@@ -1,6 +1,6 @@
 # Recipe template
 
-Implemented for all recipes in English and French.
+Implemented for all recipes in English, French and Spanish.
 
 Every recipe uses the same template. It has two layouts of the same content:
 
@@ -32,7 +32,7 @@ The writing rules live in the [recipe authoring guide](../../recipe-authoring.md
 - One stage, one heat setting and one illustration per step. A change of heat starts a new step, and off the heat counts.
 - Heat pills and wait pills are separate from the instructions. Heat is orange and wait is blue.
 - A step can hold a choice. It shows as a “choose one” block with labelled options. Each option has its own instructions and pills.
-- Use a single 640 × 480 WebP per step, with captions in both languages. Use the same dimensions and format for hero and catalogue recipe artwork.
+- Use a single 640 × 480 WebP per step, with captions in all three languages. Use the same dimensions and format for hero and catalogue recipe artwork.
 - Keep sourced ranges, fixed times, minimums and per-batch qualifiers. Display unknown durations explicitly.
 
 ## Colour

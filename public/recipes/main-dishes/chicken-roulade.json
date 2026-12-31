@@ -12,6 +12,9 @@
       },
       "fr": {
         "alt": "Tranches de poulet doré en spirale aux épinards sur une crème au citron et à la moutarde."
+      },
+      "es": {
+        "alt": "Rodajas de pollo dorado con una espiral de espinacas sobre una crema de limón y mostaza de Dijon."
       }
     }
   },
@@ -28,6 +31,10 @@
         "fr": {
           "label": "Cuisson",
           "value": "15 à 20 min au four, plus la cuisson à la poêle"
+        },
+        "es": {
+          "label": "Cocción",
+          "value": "15–20 min en el horno, más el tiempo en la sartén"
         }
       }
     },
@@ -42,6 +49,10 @@
         "fr": {
           "label": "Repos",
           "value": "Au moins 5 min"
+        },
+        "es": {
+          "label": "Reposo",
+          "value": "Al menos 5 min"
         }
       }
     }
@@ -62,6 +73,10 @@
             "fr": {
               "name": "épinards frais",
               "note": "peser avant cuisson"
+            },
+            "es": {
+              "name": "espinacas frescas",
+              "note": "pésalas antes de cocinarlas"
             }
           }
         },
@@ -78,6 +93,10 @@
             "fr": {
               "name": "beurre doux",
               "note": "une noisette pour faire revenir l’ail"
+            },
+            "es": {
+              "name": "mantequilla sin sal",
+              "note": "una nuez pequeña para pochar el ajo"
             }
           }
         },
@@ -97,6 +116,11 @@
               "name": "ail",
               "note": "finement haché",
               "unit": "gousse"
+            },
+            "es": {
+              "name": "ajo",
+              "note": "picado fino",
+              "unit": "diente"
             }
           }
         },
@@ -110,6 +134,9 @@
             },
             "fr": {
               "name": "fromage frais Philadelphia Original"
+            },
+            "es": {
+              "name": "queso crema Philadelphia Original"
             }
           }
         },
@@ -125,6 +152,10 @@
             "fr": {
               "name": "parmesan",
               "note": "râpé finement"
+            },
+            "es": {
+              "name": "queso parmesano",
+              "note": "rallado fino"
             }
           }
         },
@@ -140,6 +171,10 @@
             "fr": {
               "name": "tomates séchées à l’huile",
               "note": "poids égoutté, finement hachées"
+            },
+            "es": {
+              "name": "tomates secos en aceite",
+              "note": "peso escurrido, picados finos"
             }
           }
         },
@@ -156,6 +191,10 @@
             "fr": {
               "name": "zeste de citron",
               "note": "zeste de ½ citron, râpé finement"
+            },
+            "es": {
+              "name": "ralladura de limón",
+              "note": "ralladura fina de ½ limón"
             }
           }
         },
@@ -172,6 +211,10 @@
             "fr": {
               "name": "poivre noir",
               "note": "quelques tours de moulin, selon le goût"
+            },
+            "es": {
+              "name": "pimienta negra",
+              "note": "unas vueltas de molinillo, al gusto"
             }
           }
         }
@@ -182,6 +225,9 @@
         },
         "fr": {
           "title": "Farce aux épinards"
+        },
+        "es": {
+          "title": "Relleno de espinacas"
         }
       }
     },
@@ -202,6 +248,10 @@
             "fr": {
               "name": "blancs de poulet sans peau ni os",
               "note": "deux gros blancs d’environ 225 g chacun"
+            },
+            "es": {
+              "name": "pechugas de pollo sin piel ni hueso",
+              "note": "dos pechugas grandes de unos 225 g cada una"
             }
           }
         },
@@ -220,6 +270,10 @@
             "fr": {
               "name": "moutarde de Dijon",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "mostaza de Dijon",
+              "unit": "cdta."
             }
           }
         },
@@ -239,6 +293,11 @@
               "name": "jambon blanc (facultatif)",
               "unit": "tranches fines",
               "note": "une par blanc de poulet"
+            },
+            "es": {
+              "name": "jamón cocido (opcional)",
+              "unit": "lonchas finas",
+              "note": "una por pechuga"
             }
           }
         },
@@ -255,6 +314,10 @@
             "fr": {
               "name": "sel fin",
               "note": "quantité indicative, selon le goût"
+            },
+            "es": {
+              "name": "sal fina",
+              "note": "cantidad orientativa, al gusto"
             }
           }
         },
@@ -271,6 +334,10 @@
             "fr": {
               "name": "poivre noir",
               "note": "quelques tours de moulin, selon le goût"
+            },
+            "es": {
+              "name": "pimienta negra",
+              "note": "unas vueltas de molinillo, al gusto"
             }
           }
         },
@@ -288,6 +355,10 @@
             "fr": {
               "name": "paprika doux",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "pimentón dulce",
+              "unit": "cdta."
             }
           }
         },
@@ -306,6 +377,10 @@
             "fr": {
               "name": "huile d’olive",
               "unit": "c. à soupe"
+            },
+            "es": {
+              "name": "aceite de oliva",
+              "unit": "cda."
             }
           }
         },
@@ -319,6 +394,9 @@
             },
             "fr": {
               "name": "beurre doux"
+            },
+            "es": {
+              "name": "mantequilla sin sal"
             }
           }
         },
@@ -338,6 +416,11 @@
               "name": "ail",
               "note": "écrasée du plat du couteau, laissée entière",
               "unit": "gousse"
+            },
+            "es": {
+              "name": "ajo",
+              "note": "entero, aplastado de un golpe",
+              "unit": "diente"
             }
           }
         },
@@ -355,6 +438,10 @@
             "fr": {
               "name": "thym frais",
               "unit": "brins"
+            },
+            "es": {
+              "name": "tomillo fresco",
+              "unit": "ramitas"
             }
           }
         }
@@ -365,6 +452,9 @@
         },
         "fr": {
           "title": "Poulet et beurre au thym"
+        },
+        "es": {
+          "title": "Pollo y mantequilla de tomillo"
         }
       }
     },
@@ -381,6 +471,9 @@
             },
             "fr": {
               "name": "beurre doux"
+            },
+            "es": {
+              "name": "mantequilla sin sal"
             }
           }
         },
@@ -400,6 +493,11 @@
               "name": "ail",
               "note": "finement hachée",
               "unit": "gousse"
+            },
+            "es": {
+              "name": "ajo",
+              "note": "muy picado",
+              "unit": "diente"
             }
           }
         },
@@ -417,6 +515,10 @@
             "fr": {
               "name": "bouillon de volaille",
               "note": "prêt à l’emploi, sans vin"
+            },
+            "es": {
+              "name": "caldo de pollo",
+              "note": "listo para usar, sin vino"
             }
           },
           "unit": "ml"
@@ -433,6 +535,9 @@
             },
             "fr": {
               "name": "crème double"
+            },
+            "es": {
+              "name": "nata doble"
             }
           },
           "unit": "ml"
@@ -452,6 +557,10 @@
             "fr": {
               "name": "moutarde de Dijon",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "mostaza de Dijon",
+              "unit": "cdta."
             }
           }
         },
@@ -467,6 +576,10 @@
             "fr": {
               "name": "parmesan",
               "note": "râpé finement"
+            },
+            "es": {
+              "name": "queso parmesano",
+              "note": "rallado fino"
             }
           }
         },
@@ -485,6 +598,10 @@
             "fr": {
               "name": "jus de citron frais",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "zumo de limón recién exprimido",
+              "unit": "cdta."
             }
           }
         },
@@ -501,6 +618,10 @@
             "fr": {
               "name": "poivre noir",
               "note": "quelques tours de moulin, selon le goût"
+            },
+            "es": {
+              "name": "pimienta negra",
+              "note": "unas vueltas de molinillo, al gusto"
             }
           }
         }
@@ -511,6 +632,9 @@
         },
         "fr": {
           "title": "Sauce au citron et à la moutarde de Dijon"
+        },
+        "es": {
+          "title": "Salsa de limón y mostaza de Dijon en sartén"
         }
       }
     }
@@ -542,6 +666,15 @@
             "Remuez à feu moyen jusqu’à ce que toutes les feuilles soient tombées."
           ],
           "caption": "Les feuilles s’assouplissent et perdent leur volume."
+        },
+        "es": {
+          "title": "Ablanda las espinacas en la sartén",
+          "heat": "Fuego medio",
+          "instructions": [
+            "Pon las espinacas lavadas en una sartén con el agua que quede en las hojas.",
+            "Dales vueltas a fuego medio hasta que todas las hojas hayan perdido volumen."
+          ],
+          "caption": "Las hojas se ablandan y pierden volumen."
         }
       }
     },
@@ -571,6 +704,15 @@
             "Hachez finement les épinards."
           ],
           "caption": "Pressez les feuilles au-dessus d’un bol pour en extraire les dernières gouttes."
+        },
+        "es": {
+          "title": "Exprime las espinacas",
+          "instructions": [
+            "Pasa las espinacas a un colador para que se enfríen.",
+            "Exprime las hojas frías a puñados hasta que dejen de gotear.",
+            "Pica las espinacas muy finas."
+          ],
+          "caption": "Exprímelas sobre un bol hasta que salgan las últimas gotas."
         }
       }
     },
@@ -601,6 +743,15 @@
             "Faites revenir doucement l’ail haché jusqu’à ce qu’il parfume le beurre, en le gardant blond pâle."
           ],
           "caption": "L’ail reste pâle dans le beurre."
+        },
+        "es": {
+          "title": "Pocha el ajo del relleno",
+          "heat": "Fuego bajo",
+          "instructions": [
+            "Derrite la nuez de mantequilla a fuego bajo.",
+            "Sofríe suavemente el ajo picado hasta que desprenda su aroma, sin dejar que se dore."
+          ],
+          "caption": "El ajo mantiene su color claro en la mantequilla."
         }
       }
     },
@@ -637,6 +788,15 @@
             "Poivrez au moulin."
           ],
           "caption": "Les épinards et les tomates se répartissent dans le fromage frais."
+        },
+        "es": {
+          "title": "Mezcla el relleno",
+          "instructions": [
+            "Pasa el ajo pochado con toda su mantequilla a un bol.",
+            "Incorpora el Philadelphia, las espinacas picadas, el parmesano del relleno, los tomates y la ralladura de limón.",
+            "Sazona con pimienta negra."
+          ],
+          "caption": "En el queso crema se distinguen trocitos de espinaca y tomate."
         }
       }
     },
@@ -668,6 +828,16 @@
             "Aplatissez doucement les parties épaisses avec le côté plat d’un maillet pour obtenir une épaisseur régulière d’environ 5 mm."
           ],
           "caption": "Une escalope fine et régulière permet de former plusieurs tours."
+        },
+        "es": {
+          "title": "Abre las pechugas en libro y aplánalas",
+          "instructions": [
+            "Haz un corte horizontal en cada pechuga desde la parte más gruesa, sin separar el borde opuesto.",
+            "Abre cada pechuga como un libro.",
+            "Colócala entre dos hojas de papel de horno.",
+            "Golpea suavemente las zonas más gruesas con la cara lisa de un mazo de carne hasta que toda la pechuga tenga unos 5 mm de grosor."
+          ],
+          "caption": "Si el grosor es uniforme, podrás enrollar la pechuga en varias capas."
         }
       }
     },
@@ -709,6 +879,16 @@
             "Répartissez la farce en couche fine et régulière sur les deux blancs, en laissant une bande libre de 1 cm sur le bord opposé."
           ],
           "caption": "La farce recouvre toute la surface sauf une bande qui permettra de fermer la roulade."
+        },
+        "es": {
+          "title": "Reparte el relleno",
+          "instructions": [
+            "Retira las hojas superiores de papel de horno.",
+            "Pincela cada pechuga con una capa fina de mostaza de Dijon, aproximadamente ½ cucharadita por pechuga.",
+            "Si usas jamón, coloca una loncha fina sobre la mostaza de cada pechuga y deja libre el borde más alejado de ti.",
+            "Extiende una capa fina y uniforme de relleno sobre las dos pechugas, dejando 1 cm libre en el borde más alejado de ti."
+          ],
+          "caption": "El relleno cubre la pechuga de lado a lado, salvo una franja que servirá para cerrar el rollo."
         }
       }
     },
@@ -753,6 +933,16 @@
             "Assaisonnez l’extérieur de sel, de poivre noir et de paprika."
           ],
           "caption": "La ficelle maintient les blancs bien enroulés."
+        },
+        "es": {
+          "title": "Enrolla bien las pechugas y átalas",
+          "instructions": [
+            "Dobla sobre el relleno el lado corto de cada pechuga que tengas más cerca para dar una primera vuelta pequeña y apretada.",
+            "Enrolla hacia el borde libre manteniendo las capas bien juntas.",
+            "Ata cada rollo con hilo de cocina en varios puntos para que no se abra.",
+            "Sazona el exterior con sal, pimienta negra y pimentón."
+          ],
+          "caption": "El hilo mantiene cerradas las pechugas enrolladas."
         }
       }
     },
@@ -791,6 +981,9 @@
             },
             "fr": {
               "label": "Vérifier la coloration"
+            },
+            "es": {
+              "label": "Comprueba el dorado"
             }
           }
         }
@@ -816,6 +1009,16 @@
             "Faites dorer pendant 6 à 8 minutes en tout, en tournant les roulades à la pince pour colorer toutes les faces."
           ],
           "caption": "Tournez chaque roulade pour dorer les côtés comme la fermeture."
+        },
+        "es": {
+          "title": "Dora los rollos por todos los lados",
+          "heat": "Fuego medio-alto",
+          "instructions": [
+            "Calienta el aceite de oliva a fuego medio-alto en la sartén apta para horno.",
+            "Pon los rollos en la sartén con el cierre hacia abajo.",
+            "Dóralos durante 6–8 minutos en total, girándolos con unas pinzas hasta que estén dorados por todas partes."
+          ],
+          "caption": "Gira cada rollo para dorar tanto los lados como el cierre."
         }
       }
     },
@@ -857,6 +1060,9 @@
             },
             "fr": {
               "label": "Vérifier le beurre d’arrosage"
+            },
+            "es": {
+              "label": "Comprueba la mantequilla"
             }
           }
         }
@@ -884,6 +1090,17 @@
             "Arrosez les roulades de beurre à la cuillère pendant 1 à 2 minutes avant de les enfourner."
           ],
           "caption": "Le beurre parfumé à l’ail et au thym nappe le poulet doré."
+        },
+        "es": {
+          "title": "Riega los rollos con mantequilla de tomillo",
+          "heat": "Fuego medio",
+          "instructions": [
+            "Baja el fuego a medio.",
+            "Añade la mantequilla para regar el pollo, el diente de ajo aplastado y las ramitas de tomillo.",
+            "Inclina la sartén para recoger la mantequilla espumosa en un lado.",
+            "Riega los rollos con la mantequilla a cucharadas durante 1–2 minutos antes de hornearlos."
+          ],
+          "caption": "La mantequilla con ajo y tomillo cae de la cuchara sobre el pollo dorado."
         }
       }
     },
@@ -925,6 +1142,9 @@
             },
             "fr": {
               "label": "Sonder les deux roulades"
+            },
+            "es": {
+              "label": "Mide la temperatura de ambos rollos"
             }
           }
         }
@@ -950,6 +1170,16 @@
             "Vérifiez que chaque roulade atteint au moins 75 °C à cœur pendant 30 secondes, en prolongeant la cuisson si nécessaire."
           ],
           "caption": "Placez la sonde au cœur de chaque roulade."
+        },
+        "es": {
+          "title": "Hornea hasta alcanzar los 75 °C en el centro",
+          "heat": "Horno con ventilador a 180 °C",
+          "instructions": [
+            "Asa los rollos en el horno precalentado a 180 °C con ventilador durante unos 15–20 minutos.",
+            "A los 15 minutos, introduce una sonda limpia en el centro de la parte más gruesa de cada rollo.",
+            "Comprueba que el centro de cada rollo se mantenga a 75 °C como mínimo durante 30 segundos y prolonga la cocción si hace falta."
+          ],
+          "caption": "Introduce la sonda en el centro de cada rollo."
         }
       }
     },
@@ -987,6 +1217,9 @@
             },
             "fr": {
               "label": "Repos minimum avant la découpe"
+            },
+            "es": {
+              "label": "Reposo mínimo antes de cortar"
             }
           }
         }
@@ -1010,6 +1243,15 @@
             "Laissez reposer au moins 5 minutes avant de trancher, le temps de préparer la sauce."
           ],
           "caption": "Gardez la ficelle pendant le repos."
+        },
+        "es": {
+          "title": "Deja reposar los rollos",
+          "wait": "Reposo antes de cortar",
+          "instructions": [
+            "Pasa los rollos a un plato caliente y deja los jugos, el ajo y el tomillo en la sartén.",
+            "Déjalos reposar al menos 5 minutos antes de cortarlos y aprovecha para preparar la salsa."
+          ],
+          "caption": "Deja los rollos atados durante el reposo."
         }
       },
       "durationMinimum": true
@@ -1041,6 +1283,9 @@
             },
             "fr": {
               "label": "Ajouter le bouillon"
+            },
+            "es": {
+              "label": "Añade el caldo"
             }
           }
         }
@@ -1066,6 +1311,16 @@
             "Faites revenir doucement pendant 30 secondes, juste le temps de parfumer le beurre."
           ],
           "caption": "L’ail haché s’attendrit dans le beurre et le jus de cuisson."
+        },
+        "es": {
+          "title": "Pocha el ajo de la salsa",
+          "heat": "Fuego bajo",
+          "instructions": [
+            "Pon la misma sartén a fuego bajo con los jugos, el ajo aplastado y el tomillo.",
+            "Añade la mantequilla de la salsa y el ajo muy picado.",
+            "Sofríe a fuego suave durante 30 segundos, justo hasta que se note el aroma del ajo."
+          ],
+          "caption": "El ajo fresco se ablanda en los jugos de la sartén mezclados con mantequilla."
         }
       }
     },
@@ -1103,6 +1358,16 @@
             "Faites réduire à feu moyen-vif jusqu’à ce qu’il reste la moitié du bouillon."
           ],
           "caption": "Le bouillon dissout les sucs dorés au fond de la poêle."
+        },
+        "es": {
+          "title": "Desglasa con el caldo de pollo",
+          "heat": "Fuego medio-alto",
+          "instructions": [
+            "Vierte el caldo en la sartén.",
+            "Raspa el fondo con una cuchara de madera para desprender los restos dorados.",
+            "Deja hervir a fuego medio-alto hasta que el caldo se reduzca a la mitad."
+          ],
+          "caption": "El caldo desprende los jugos dorados adheridos al fondo de la sartén."
         }
       }
     },
@@ -1135,6 +1400,9 @@
             },
             "fr": {
               "label": "Vérifier si la sauce nappe la cuillère"
+            },
+            "es": {
+              "label": "Comprueba la salsa con una cuchara"
             }
           }
         }
@@ -1160,6 +1428,16 @@
             "Laissez frémir pendant 3 à 5 minutes, jusqu’à ce que la sauce nappe légèrement le dos d’une cuillère."
           ],
           "caption": "De petites bulles se forment sur les bords de la poêle."
+        },
+        "es": {
+          "title": "Cuece a fuego lento la crema de mostaza de Dijon",
+          "heat": "Fuego bajo",
+          "instructions": [
+            "Pon la sartén a fuego bajo.",
+            "Incorpora la nata doble y la mostaza de Dijon de la salsa.",
+            "Cuece a fuego lento durante 3–5 minutos, hasta que la salsa cubra el dorso de una cuchara con una capa fina."
+          ],
+          "caption": "Aparecen pequeñas burbujas en los bordes de la crema."
         }
       }
     },
@@ -1206,6 +1484,18 @@
             "Poivrez selon votre goût."
           ],
           "caption": "Le parmesan finement râpé fond dans la sauce chaude."
+        },
+        "es": {
+          "title": "Termina la salsa con parmesano y limón",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Retira la sartén del fuego.",
+            "Saca las ramitas de tomillo y el diente de ajo entero aplastado.",
+            "Incorpora el parmesano de la salsa removiendo hasta que se funda.",
+            "Incorpora el zumo de limón.",
+            "Sazona con pimienta negra al gusto."
+          ],
+          "caption": "El parmesano rallado fino se funde en la salsa caliente."
         }
       }
     },
@@ -1262,6 +1552,16 @@
             "Disposez les tranches sur la sauce, face coupée vers le haut pour laisser voir les spirales."
           ],
           "caption": "Chaque tranche dévoile un ruban d’épinards et de tomates sous la croûte dorée."
+        },
+        "es": {
+          "title": "Corta los rollos en rodajas",
+          "instructions": [
+            "Corta y retira todo el hilo una vez que hayan reposado los rollos.",
+            "Corta cada rollo en rodajas gruesas con un cuchillo afilado.",
+            "Reparte la salsa a cucharadas en platos calientes.",
+            "Coloca encima las rodajas con el corte hacia arriba para que se vean las espirales."
+          ],
+          "caption": "Cada rodaja deja ver una espiral de espinacas y tomate bajo la capa dorada."
         }
       }
     }
@@ -1274,6 +1574,9 @@
         },
         "fr": {
           "text": "Étalez la farce en couche fine dès le premier tour. Un amas au milieu forme une poche et fait déborder la farce quand vous roulez."
+        },
+        "es": {
+          "text": "Extiende el relleno en una capa fina incluso donde darás la primera vuelta. Si se acumula en el centro, se forma un hueco y el relleno se sale al enrollar la pechuga."
         }
       }
     },
@@ -1284,6 +1587,9 @@
         },
         "fr": {
           "text": "Faites refroidir les restes dans des récipients peu profonds avant de les réfrigérer."
+        },
+        "es": {
+          "text": "Enfría las sobras en recipientes poco profundos antes de refrigerarlas."
         }
       },
       "source": {
@@ -1294,6 +1600,9 @@
           },
           "fr": {
             "label": "Food Standards Agency · Conservation des restes"
+          },
+          "es": {
+            "label": "Food Standards Agency · Refrigeración de las sobras"
           }
         }
       }
@@ -1309,6 +1618,10 @@
       "fr": {
         "yieldAssumptions": "Le tableau inclut les deux tranches de jambon facultatives (environ 26 g) et toute la sauce, pour un poids final estimé à 896 g. Sans jambon, le plat pèse environ 870 g et apporte environ 248 kcal et 0,84 g de sel pour 100 g. Ces deux estimations supposent une perte d’eau d’environ 100 g pour les épinards essorés, de 50 g pour la réduction du bouillon et de 80 g lors du passage au four et du frémissement de la sauce. Pour affiner le calcul, pesez ensemble le poulet cuit et la sauce.",
         "dataAssumptions": "Le calcul compte deux blancs crus de 225 g chacun, tout le beurre, l’huile et les assaisonnements. Il inclut aussi le thym et la gousse entière retirés avant le service. Les glucides issus des données de l’USDA sont indiqués hors fibres. Faute de valeur publiée, les sucres de 1 g de thym sont comptés comme nuls. La teneur en sel varie selon le bouillon et la moutarde."
+      },
+      "es": {
+        "yieldAssumptions": "La tabla incluye las dos lonchas opcionales de jamón cocido (unos 26 g) y toda la salsa, con un peso final estimado de 896 g. Sin jamón, el rendimiento estimado es de 870 g y el plato aporta unas 248 kcal y 0,84 g de sal por 100 g. En ambos casos se estima que se pierden unos 100 g de agua al exprimir las espinacas, 50 g al reducir el caldo y otros 80 g durante el horneado y la cocción a fuego lento. Pesa el pollo cocinado junto con la salsa para obtener un resultado más preciso.",
+        "dataAssumptions": "El cálculo parte de dos pechugas de pollo crudas de 225 g cada una e incluye toda la mantequilla, el aceite y los condimentos. Se sobreestima ligeramente el aporte del tomillo y el ajo entero que se retiran antes de servir. Los valores de hidratos de carbono del USDA se presentan aquí sin fibra. Al no constar la cantidad de azúcar en 1 g de tomillo, se considera nula. La estimación de sal varía según la marca de caldo y de mostaza."
       }
     }
   },
@@ -1319,6 +1632,9 @@
       },
       "fr": {
         "title": "Vérifier la cuisson à cœur"
+      },
+      "es": {
+        "title": "Comprobación de la temperatura interior"
       }
     },
     "notes": [
@@ -1329,6 +1645,9 @@
           },
           "fr": {
             "text": "Sondez les deux roulades, surtout si l’une est plus épaisse. Gardez la sonde au centre pour vérifier que la température y reste à 75 °C pendant 30 secondes."
+          },
+          "es": {
+            "text": "Comprueba los dos rollos, sobre todo si uno es más grueso. Mantén la sonda en el centro para comprobar que se mantienen los 75 °C durante 30 segundos."
           }
         }
       }
@@ -1342,6 +1661,9 @@
           },
           "fr": {
             "label": "Food Standards Agency · Températures et durées de cuisson"
+          },
+          "es": {
+            "label": "Food Standards Agency · Temperaturas y tiempos de cocción"
           }
         }
       }
@@ -1356,6 +1678,10 @@
       "fr": {
         "counter": "Réfrigérez dans les 2 heures suivant la cuisson.",
         "fridge": "À consommer dans les 48 heures, en conservant le plat entre 0 et 5 °C."
+      },
+      "es": {
+        "counter": "Refrigera antes de que pasen 2 horas desde la cocción.",
+        "fridge": "Conserva a 0–5 °C y consume en un plazo de 48 horas."
       }
     }
   },
@@ -1366,6 +1692,9 @@
       },
       "fr": {
         "label": "Carnet de recettes de l’auteur"
+      },
+      "es": {
+        "label": "Notas del autor sobre la receta"
       }
     }
   },
@@ -1396,6 +1725,20 @@
         "Lait (Philadelphia, parmesan, beurre et crème)",
         "Moutarde",
         "Vérifiez les étiquettes de la moutarde et des tomates pour les sulfites, et celle du bouillon pour le céleri, le blé ou d’autres allergènes."
+      ]
+    },
+    "es": {
+      "title": "Rollos de pollo con espinacas y Philadelphia",
+      "description": "Cada rodaja dorada deja ver una espiral de espinacas, parmesano y tomate seco. Sirve las rodajas sobre una base de salsa cremosa de limón y mostaza de Dijon preparada en la sartén.",
+      "setup": [
+        "Precalienta el horno con ventilador a 180 °C.",
+        "Usa una sartén apta para horno en la que quepan los dos rollos uno al lado del otro, hilo de cocina y un termómetro de sonda.",
+        "Para que la salsa no lleve alcohol, elige un caldo de pollo elaborado sin vino y una mostaza de Dijon hecha con vinagre de alcohol."
+      ],
+      "allergens": [
+        "Leche (Philadelphia, parmesano, mantequilla y nata)",
+        "Mostaza",
+        "Comprueba si la mostaza y los tomates contienen sulfitos y si el caldo contiene apio, trigo u otros alérgenos."
       ]
     }
   }

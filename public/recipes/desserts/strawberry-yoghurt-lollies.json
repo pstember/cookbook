@@ -15,6 +15,10 @@
         "fr": {
           "label": "Congélation",
           "value": "Au moins 6 h"
+        },
+        "es": {
+          "label": "Congelación",
+          "value": "Al menos 6 h"
         }
       }
     }
@@ -33,6 +37,9 @@
             },
             "fr": {
               "name": "de yaourt grec entier"
+            },
+            "es": {
+              "name": "yogur griego entero"
             }
           }
         },
@@ -48,6 +55,10 @@
             "fr": {
               "name": "de fraises",
               "note": "fraîches ou décongelées"
+            },
+            "es": {
+              "name": "fresas",
+              "note": "frescas o descongeladas"
             }
           }
         },
@@ -63,6 +74,10 @@
             "fr": {
               "name": "de banane mûre",
               "note": "environ une petite banane pelée"
+            },
+            "es": {
+              "name": "plátano maduro",
+              "note": "aproximadamente un plátano pequeño pelado"
             }
           }
         },
@@ -76,6 +91,9 @@
             },
             "fr": {
               "name": "de sirop de glucose"
+            },
+            "es": {
+              "name": "jarabe de glucosa"
             }
           }
         },
@@ -91,6 +109,10 @@
             "fr": {
               "name": "de jus de citron",
               "note": "facultatif"
+            },
+            "es": {
+              "name": "zumo de limón",
+              "note": "opcional"
             }
           }
         }
@@ -101,6 +123,9 @@
         },
         "fr": {
           "title": "Préparation pour bâtonnets glacés"
+        },
+        "es": {
+          "title": "Mezcla para los polos"
         }
       }
     }
@@ -134,6 +159,14 @@
             "Mixez jusqu’à obtenir une préparation lisse."
           ],
           "caption": "Mixez les fraises, la banane et le yaourt jusqu’à obtenir une préparation lisse."
+        },
+        "es": {
+          "title": "Tritura la fruta con el yogur",
+          "instructions": [
+            "Pon en la batidora el yogur, las fresas, el plátano, el jarabe de glucosa y, si quieres, el zumo de limón.",
+            "Tritura hasta obtener una mezcla homogénea."
+          ],
+          "caption": "Tritura las fresas, el plátano y el yogur hasta obtener una mezcla homogénea."
         }
       }
     },
@@ -165,6 +198,14 @@
             "Insérez les bâtonnets."
           ],
           "caption": "Remplissez les moules et insérez les bâtonnets avant de congeler."
+        },
+        "es": {
+          "title": "Llena los moldes",
+          "instructions": [
+            "Vierte la mezcla en los moldes para polos.",
+            "Introduce los palitos."
+          ],
+          "caption": "Llena los moldes y coloca los palitos antes de congelar los polos."
         }
       }
     },
@@ -194,6 +235,9 @@
             },
             "fr": {
               "label": "Vérifier la prise des glaces"
+            },
+            "es": {
+              "label": "Comprueba si los polos están congelados"
             }
           }
         }
@@ -215,6 +259,14 @@
           ],
           "wait": "Au moins 6 h ou toute une nuit",
           "caption": "Congelez les moules remplis, avec les bâtonnets en place."
+        },
+        "es": {
+          "title": "Congela los polos",
+          "instructions": [
+            "Deja los moldes llenos en el congelador al menos 6 horas o toda la noche, hasta que los polos estén sólidos."
+          ],
+          "wait": "Al menos 6 h o toda la noche",
+          "caption": "Mete los moldes llenos en el congelador con los palitos puestos."
         }
       }
     },
@@ -246,6 +298,14 @@
             "Démoulez chaque glace en tirant doucement sur son bâtonnet."
           ],
           "caption": "Passez brièvement l’extérieur du moule sous l’eau tiède, puis démoulez la glace en tirant doucement sur le bâtonnet."
+        },
+        "es": {
+          "title": "Desmolda los polos",
+          "instructions": [
+            "Pasa el exterior de cada molde brevemente por agua templada.",
+            "Saca cada polo con cuidado tirando del palito."
+          ],
+          "caption": "Pasa el exterior del molde brevemente por agua templada y saca el polo con cuidado tirando del palito."
         }
       }
     },
@@ -275,6 +335,9 @@
             },
             "fr": {
               "label": "Vérifier la texture"
+            },
+            "es": {
+              "label": "Comprueba la textura"
             }
           }
         }
@@ -296,6 +359,14 @@
           ],
           "wait": "10 à 15 min, facultatif",
           "caption": "Pour une texture plus tendre, laissez la glace s’assouplir légèrement avant de servir."
+        },
+        "es": {
+          "title": "Deja que se ablanden antes de servir si lo prefieres",
+          "instructions": [
+            "Si te gustan menos duros, deja que los polos se ablanden durante 10–15 minutos."
+          ],
+          "wait": "10–15 min, opcional",
+          "caption": "Si prefieres una textura más suave, deja que el polo se ablande un poco antes de servirlo."
         }
       }
     }
@@ -308,6 +379,9 @@
         },
         "fr": {
           "text": "Pour varier, remplacez le sirop de glucose par 15 g de sirop d’érable ou deux dattes réhydratées. Ces variantes peuvent modifier la fermeté des glaces."
+        },
+        "es": {
+          "text": "Para variar el endulzante, prueba con 15 g de sirope de arce o dos dátiles remojados. Ambos pueden alterar la dureza de los polos al congelarse."
         }
       }
     },
@@ -318,6 +392,9 @@
         },
         "fr": {
           "text": "Essayez de remplacer les fraises et le yaourt par de la mangue et du lait de coco. Pour obtenir des couches de couleurs différentes, congelez deux préparations aux fruits dans le même moule. Vous pouvez aussi ajouter de la vanille, de la cannelle, des fruits finement coupés ou des céréales concassées."
+        },
+        "es": {
+          "text": "Prueba a sustituir las fresas y el yogur por mango y leche de coco. Para hacer polos de dos capas, congela dos mezclas de fruta en el mismo molde. También puedes añadir vainilla, canela, fruta muy picada o cereales triturados."
         }
       }
     }
@@ -332,6 +409,10 @@
       "fr": {
         "yieldAssumptions": "On suppose que la préparation congelée conserve le poids des ingrédients et que les pertes par évaporation ou lors du transvasement sont négligeables.",
         "dataAssumptions": "Le calcul inclut le jus de citron facultatif. Les produits de référence sont un yaourt grec à 5 % de matière grasse et le sirop de glucose indiqué. Les traces signalées dans CoFID sont comptées comme nulles."
+      },
+      "es": {
+        "yieldAssumptions": "Se supone que la mezcla congelada conserva el peso de los ingredientes y que las pérdidas por evaporación y trasvase son insignificantes.",
+        "dataAssumptions": "El cálculo incluye el zumo de limón opcional y toma como referencia un yogur griego con un 5 % de materia grasa y el jarabe de glucosa indicado. Las cantidades que CoFID registra como trazas se consideran nulas."
       }
     }
   },
@@ -360,6 +441,19 @@
       ],
       "allergens": [
         "Lait"
+      ]
+    },
+    "es": {
+      "title": "Polos de fresa y yogur",
+      "totalTime": "Al menos 6 h, más el tiempo de triturar y desmoldar",
+      "restTime": "Al menos 6 h de congelación y, si quieres ablandarlos, 10–15 min más",
+      "description": "Polos cremosos de fresas y plátano triturados con yogur griego.",
+      "yield": "Unos 5 polos",
+      "setup": [
+        "Ten a mano una batidora, moldes para polos y palitos."
+      ],
+      "allergens": [
+        "Leche"
       ]
     }
   }

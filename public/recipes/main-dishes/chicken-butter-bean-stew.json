@@ -16,6 +16,10 @@
         "fr": {
           "label": "Cuisson",
           "value": "41 à 44 min, plus la montée en température"
+        },
+        "es": {
+          "label": "Cocción",
+          "value": "41–44 min, más el tiempo de calentamiento"
         }
       }
     }
@@ -36,6 +40,10 @@
             "fr": {
               "name": "haricots cannellini",
               "note": "une boîte de 400 g, poids égoutté"
+            },
+            "es": {
+              "name": "alubias cannellini",
+              "note": "de una lata de 400 g, escurridas"
             }
           }
         },
@@ -50,6 +58,10 @@
             "fr": {
               "name": "coulis de tomates",
               "note": "la moitié d’une brique de 500 g"
+            },
+            "es": {
+              "name": "tomate tamizado (passata)",
+              "note": "la mitad de un brik de 500 g"
             }
           }
         },
@@ -67,6 +79,10 @@
             "fr": {
               "name": "bouillon de volaille réduit en sel",
               "note": "répartir en 75 g et 125 g"
+            },
+            "es": {
+              "name": "caldo de pollo bajo en sodio",
+              "note": "reparte en dos porciones de 75 g y 125 g"
             }
           }
         },
@@ -81,6 +97,10 @@
             "fr": {
               "name": "tomates concassées",
               "note": "une boîte"
+            },
+            "es": {
+              "name": "tomate troceado",
+              "note": "una lata"
             }
           }
         },
@@ -95,6 +115,10 @@
             "fr": {
               "name": "gros haricots blancs",
               "note": "deux boîtes de 400 g, poids égoutté"
+            },
+            "es": {
+              "name": "judiones",
+              "note": "de dos latas de 400 g, escurridos"
             }
           }
         }
@@ -105,6 +129,9 @@
         },
         "fr": {
           "title": "Sauce aux haricots et à la tomate"
+        },
+        "es": {
+          "title": "Base de alubias y tomate"
         }
       }
     },
@@ -122,6 +149,10 @@
             "fr": {
               "name": "hauts de cuisse de poulet désossés, sans peau",
               "note": "coupés en morceaux d’une bouchée"
+            },
+            "es": {
+              "name": "contramuslos de pollo deshuesados y sin piel",
+              "note": "cortados en trozos de bocado"
             }
           }
         },
@@ -136,6 +167,10 @@
             "fr": {
               "name": "poivrons rouges",
               "note": "environ 2 poivrons moyens, en dés"
+            },
+            "es": {
+              "name": "pimientos rojos",
+              "note": "unos 2 medianos, en dados"
             }
           }
         },
@@ -150,6 +185,10 @@
             "fr": {
               "name": "carotte",
               "note": "environ 1 grosse carotte, en petits dés"
+            },
+            "es": {
+              "name": "zanahoria",
+              "note": "aproximadamente 1 grande, en daditos"
             }
           }
         },
@@ -164,6 +203,10 @@
             "fr": {
               "name": "oignon jaune",
               "note": "environ 1 oignon moyen, finement haché"
+            },
+            "es": {
+              "name": "cebolla amarilla",
+              "note": "aproximadamente 1 mediana, picada fina"
             }
           }
         },
@@ -178,6 +221,10 @@
             "fr": {
               "name": "ail",
               "note": "environ 3 gousses, hachées"
+            },
+            "es": {
+              "name": "ajo",
+              "note": "unos 3 dientes, muy picados"
             }
           }
         },
@@ -192,6 +239,10 @@
             "fr": {
               "name": "paprika doux fumé",
               "note": "environ 1½ c. à café"
+            },
+            "es": {
+              "name": "pimentón dulce ahumado",
+              "note": "aproximadamente 1½ cucharaditas"
             }
           }
         },
@@ -206,6 +257,10 @@
             "fr": {
               "name": "huile d’avocat",
               "note": "environ 1 c. à soupe"
+            },
+            "es": {
+              "name": "aceite de aguacate",
+              "note": "aproximadamente 1 cucharada"
             }
           }
         },
@@ -226,6 +281,11 @@
               "name": "sel de mer et poivre noir",
               "quantity": "Au goût",
               "note": "quantité totale indicative. Commencez par en mettre peu, puis ajustez au goût"
+            },
+            "es": {
+              "name": "sal marina y pimienta negra",
+              "quantity": "Al gusto",
+              "note": "cantidad total orientativa. Empieza con menos y ajusta al gusto"
             }
           }
         }
@@ -236,6 +296,9 @@
         },
         "fr": {
           "title": "Poulet et légumes"
+        },
+        "es": {
+          "title": "Pollo y verduras"
         }
       }
     }
@@ -251,6 +314,11 @@
         "counter": "Réfrigérez dans les 2 heures suivant la cuisson.",
         "fridge": "48 heures entre 0 et 5 °C.",
         "freezer": "2 à 3 mois pour le mijoté à −18 °C ou moins, pour une qualité optimale."
+      },
+      "es": {
+        "counter": "Refrigera antes de que pasen 2 horas desde la cocción.",
+        "fridge": "48 horas a 0–5 °C.",
+        "freezer": "Para conservar la calidad del guiso, consúmelo en 2–3 meses si lo congelas a −18 °C o menos."
       }
     }
   },
@@ -261,6 +329,9 @@
       },
       "fr": {
         "label": "Carnet de recettes de l’auteur"
+      },
+      "es": {
+        "label": "Notas del recetario del autor"
       }
     }
   },
@@ -291,6 +362,14 @@
             "Réservez la sauce."
           ],
           "caption": "Mixez les haricots blancs cannellini avec le coulis de tomates et le bouillon jusqu’à obtenir une sauce lisse."
+        },
+        "es": {
+          "title": "Tritura la salsa de alubias",
+          "instructions": [
+            "Tritura las alubias cannellini escurridas con la passata y 75 g de caldo hasta obtener una salsa fina.",
+            "Reserva la salsa."
+          ],
+          "caption": "Tritura las alubias cannellini con la passata y el caldo hasta que la salsa quede fina."
         }
       }
     },
@@ -327,6 +406,16 @@
             "Déposez le poulet doré dans une assiette."
           ],
           "caption": "Déposez le poulet sur une assiette dès que les morceaux sont dorés à l’extérieur."
+        },
+        "es": {
+          "title": "Dora el pollo",
+          "heat": "Fuego medio-alto",
+          "instructions": [
+            "Calienta el aceite en la cazuela honda a fuego medio-alto.",
+            "Dora el pollo durante 4–5 minutos.",
+            "Pasa el pollo dorado a un plato."
+          ],
+          "caption": "Pasa el pollo a un plato cuando esté dorado por fuera."
         }
       }
     },
@@ -369,6 +458,17 @@
             "Poursuivez la cuisson 1 minute."
           ],
           "caption": "Faites revenir les légumes en dés jusqu’à ce qu’ils soient tendres, puis incorporez l’ail et le paprika."
+        },
+        "es": {
+          "title": "Pocha las verduras",
+          "heat": "Fuego medio",
+          "instructions": [
+            "Baja el fuego a medio.",
+            "Pocha la cebolla, la zanahoria y los pimientos durante 6–8 minutos, hasta que estén tiernos.",
+            "Incorpora el ajo y el pimentón.",
+            "Cocina un minuto más."
+          ],
+          "caption": "Pocha las verduras en dados e incorpora el ajo y el pimentón."
         }
       }
     },
@@ -403,6 +503,9 @@
             },
             "fr": {
               "label": "Faire mijoter à couvert"
+            },
+            "es": {
+              "label": "Cuece a fuego lento con tapa"
             }
           }
         }
@@ -430,6 +533,17 @@
             "Laissez mijoter à feu doux 20 minutes avant d’ajouter les gros haricots blancs."
           ],
           "caption": "Faites mijoter le poulet et les légumes à couvert avant d’ajouter les gros haricots entiers."
+        },
+        "es": {
+          "title": "Cuece a fuego lento con la cazuela tapada",
+          "heat": "Fuego bajo",
+          "instructions": [
+            "Vuelve a poner el pollo con sus jugos en la cazuela.",
+            "Incorpora la salsa triturada, el tomate troceado y los 125 g de caldo restantes.",
+            "Tapa la cazuela.",
+            "Cuece a fuego lento durante 20 minutos antes de añadir los judiones."
+          ],
+          "caption": "Cuece el pollo y las verduras a fuego lento con la cazuela tapada antes de añadir los judiones enteros."
         }
       }
     },
@@ -465,6 +579,9 @@
             },
             "fr": {
               "label": "Laisser réduire à découvert"
+            },
+            "es": {
+              "label": "Reduce sin tapar"
             }
           }
         }
@@ -490,6 +607,16 @@
             "Laissez mijoter à découvert 10 minutes de plus, jusqu’à ce que la sauce épaississe."
           ],
           "caption": "Incorporez les haricots de Lima entiers et laissez la sauce épaissir à découvert."
+        },
+        "es": {
+          "title": "Reduce la salsa con los judiones",
+          "heat": "Fuego bajo",
+          "instructions": [
+            "Destapa la cazuela.",
+            "Incorpora los judiones escurridos.",
+            "Cuece a fuego lento y sin tapar otros 10 minutos, hasta que el guiso espese."
+          ],
+          "caption": "Incorpora los judiones enteros y deja que la salsa espese sin tapar la cazuela."
         }
       }
     },
@@ -531,6 +658,15 @@
             "Salez et poivrez à votre goût."
           ],
           "caption": "Vérifiez qu’un morceau épais de poulet atteint 74 °C (165 °F) à cœur."
+        },
+        "es": {
+          "title": "Comprueba la cocción y sazona el guiso",
+          "heat": "Fuego bajo",
+          "instructions": [
+            "Antes de servir, comprueba con un termómetro de cocina que el centro de un trozo grande de pollo alcance los 74 °C (165 °F).",
+            "Salpimienta al gusto."
+          ],
+          "caption": "Comprueba que el centro de un trozo grueso de pollo alcance los 74 °C (165 °F)."
         }
       }
     }
@@ -543,6 +679,9 @@
         },
         "fr": {
           "text": "Les notes d’origine estiment le poids du plat cuit à environ 2,4 kg. Elles suggèrent des portions d’environ 450 g pour les adultes et de 300 g pour les jeunes enfants. Écrasez légèrement les gros haricots blancs avant de les servir à un jeune enfant."
+        },
+        "es": {
+          "text": "La receta original calcula que salen unos 2,4 kg de guiso. Sugiere unos 450 g por adulto y 300 g por niño pequeño. Aplasta un poco los judiones antes de servírselos a un niño pequeño."
         }
       }
     },
@@ -553,6 +692,9 @@
         },
         "fr": {
           "text": "Pour un repas plus copieux, accompagnez une portion adulte de 150 g de quinoa cuit et de 50 g de yaourt grec sans matière grasse."
+        },
+        "es": {
+          "text": "Para una comida más completa, las notas sugieren acompañar una ración de adulto con 150 g de quinoa cocida y 50 g de yogur griego desnatado."
         }
       }
     },
@@ -563,6 +705,9 @@
         },
         "fr": {
           "text": "Réfrigérez la demi-brique de coulis restante pour la frittata aux tomates et aux épinards."
+        },
+        "es": {
+          "text": "Guarda el medio brik de passata que sobra en la nevera para la frittata de tomate y espinacas."
         }
       }
     },
@@ -575,6 +720,9 @@
           },
           "fr": {
             "label": "Food Standards Agency · Conservation des restes"
+          },
+          "es": {
+            "label": "Food Standards Agency · Refrigeración de las sobras"
           }
         }
       },
@@ -584,6 +732,9 @@
         },
         "fr": {
           "text": "Répartissez les restes en petites portions pour les refroidir. Réfrigérez-les dans les 2 heures suivant la cuisson."
+        },
+        "es": {
+          "text": "Enfría las sobras en porciones pequeñas. Refrigéralas antes de que pasen 2 horas desde la cocción."
         }
       }
     },
@@ -596,6 +747,9 @@
           },
           "fr": {
             "label": "FoodSafety.gov · Conservation au froid"
+          },
+          "es": {
+            "label": "FoodSafety.gov · Tabla de conservación de alimentos en frío"
           }
         }
       },
@@ -605,6 +759,9 @@
         },
         "fr": {
           "text": "La durée au congélateur correspond à la qualité du plat cuit."
+        },
+        "es": {
+          "text": "El tiempo de congelación es orientativo y se refiere a la calidad del plato cocinado."
         }
       }
     }
@@ -623,6 +780,9 @@
           },
           "fr": {
             "text": "Avant de servir, vérifiez à l’aide d’un thermomètre de cuisine qu’un gros morceau de poulet atteint 74 °C (165 °F) à cœur."
+          },
+          "es": {
+            "text": "Antes de servir, comprueba con un termómetro de cocina que el centro de un trozo grande de pollo haya alcanzado los 74 °C (165 °F)."
           }
         }
       }
@@ -636,6 +796,9 @@
           },
           "fr": {
             "label": "FoodSafety.gov · Températures de cuisson"
+          },
+          "es": {
+            "label": "FoodSafety.gov · Temperaturas de cocción"
           }
         }
       }
@@ -646,6 +809,9 @@
       },
       "fr": {
         "title": "Vérifier la cuisson du poulet"
+      },
+      "es": {
+        "title": "Comprueba el pollo"
       }
     }
   },
@@ -674,6 +840,19 @@
       "allergens": [
         "Vérifiez les allergènes du bouillon de volaille, notamment la présence de céleri.",
         "Lait si vous servez avec du yaourt grec"
+      ]
+    },
+    "es": {
+      "title": "Guiso de pollo con judiones a la española",
+      "description": "Un guiso con un toque ahumado que se prepara en una sola cazuela, con pollo tierno, judiones enteros y una base cremosa de alubias cannellini trituradas.",
+      "servings": "4 raciones de adulto + 2 de niño pequeño",
+      "setup": [
+        "Usa una cazuela honda de 3,5–4 litros con tapa.",
+        "Separa 75 g de caldo para triturar las alubias y 125 g para la cazuela."
+      ],
+      "allergens": [
+        "Comprueba en la etiqueta del caldo de pollo si contiene alérgenos, como el apio.",
+        "Leche si se sirve con yogur griego"
       ]
     }
   }

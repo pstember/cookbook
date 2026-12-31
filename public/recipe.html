@@ -12,26 +12,27 @@
   <script type="module" src="src/recipe-page.js"></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#recipe" data-fr="Aller à la recette">Skip to the recipe</a>
+  <a class="skip-link" href="#recipe" data-fr="Aller à la recette" data-es="Ir a la receta">Skip to the recipe</a>
   <header class="site-header">
     <div class="site-bar wrap">
       <a class="brand" href="./" data-catalogue-link="">
         <svg class="brand-icon" aria-hidden="true"><use href="assets/illustrations/icons.svg#brand"></use></svg>
-        <span data-fr="Le petit livre de cuisine">The Little Cookbook</span>
+        <span data-fr="Le petit livre de cuisine" data-es="El pequeño recetario">The Little Cookbook</span>
       </a>
-      <nav id="recipe-nav" aria-label="Recipe sections" data-fr-aria-label="Sections de la recette" hidden>
-        <a href="#ingredients" data-fr="Ingrédients">Ingredients</a>
-        <a href="#method" data-fr="Préparation">Method</a>
-        <a href="#recipe-notes">Notes</a>
-        <a href="#nutrition">Nutrition</a>
+      <nav id="recipe-nav" aria-label="Recipe sections" data-fr-aria-label="Sections de la recette" data-es-aria-label="Secciones de la receta" hidden>
+        <a href="#ingredients" data-fr="Ingrédients" data-es="Ingredientes">Ingredients</a>
+        <a href="#method" data-fr="Préparation" data-es="Preparación">Method</a>
+        <a href="#recipe-notes" data-es="Notas">Notes</a>
+        <a href="#nutrition" data-es="Nutrición">Nutrition</a>
       </nav>
-      <nav class="language-switch" id="recipe-language" aria-label="Language" data-fr-aria-label="Langue" hidden>
+      <nav class="language-switch" id="recipe-language" aria-label="Language" data-fr-aria-label="Langue" data-es-aria-label="Idioma" hidden>
         <a id="language-en" hreflang="en" lang="en">English</a>
         <a id="language-fr" hreflang="fr" lang="fr">Français</a>
+        <a id="language-es" hreflang="es" lang="es">Español</a>
       </nav>
-      <button class="button print-button" type="button" id="print" aria-label="Print recipe" data-fr-aria-label="Imprimer la recette" hidden>
+      <button class="button print-button" type="button" id="print" aria-label="Print recipe" data-fr-aria-label="Imprimer la recette" data-es-aria-label="Imprimir receta" hidden>
         <svg class="icon" aria-hidden="true"><use href="assets/illustrations/icons.svg#print"></use></svg>
-        <span data-fr="Imprimer">Print recipe</span>
+        <span data-fr="Imprimer" data-es="Imprimir">Print recipe</span>
       </button>
     </div>
   </header>
@@ -40,104 +41,105 @@
     <noscript>
       <p class="notice">Enable JavaScript to load this recipe and its cooking controls.</p>
       <p lang="fr" class="notice">Activez JavaScript pour afficher la recette et ses commandes.</p>
+      <p lang="es" class="notice">Activa JavaScript para ver esta receta y usar sus controles.</p>
     </noscript>
     <section id="recipe-unavailable" class="recipe-section" aria-labelledby="recipe-unavailable-title" hidden>
-      <h1 id="recipe-unavailable-title" data-fr="Recette indisponible">Recipe unavailable</h1>
-      <p data-fr="Parcourez le livre de cuisine pour trouver une recette.">Browse the cookbook to find a recipe.</p>
-      <a class="button jump-button" href="./#recipes" data-catalogue-link="#recipes" data-fr="Voir les recettes">Browse recipes</a>
+      <h1 id="recipe-unavailable-title" data-fr="Recette indisponible" data-es="Receta no disponible">Recipe unavailable</h1>
+      <p data-fr="Parcourez le livre de cuisine pour trouver une recette." data-es="Busca una receta en el recetario.">Browse the cookbook to find a recipe.</p>
+      <a class="button jump-button" href="./#recipes" data-catalogue-link="#recipes" data-fr="Voir les recettes" data-es="Ver recetas">Browse recipes</a>
     </section>
     <article id="recipe-content" aria-labelledby="recipe-title" hidden>
-      <p class="recipe-return"><a href="./#recipes" data-catalogue-link="#recipes" data-fr="Répertoire des recettes">Recipe index</a></p>
+      <p class="recipe-return"><a href="./#recipes" data-catalogue-link="#recipes" data-fr="Répertoire des recettes" data-es="Índice de recetas">Recipe index</a></p>
       <header class="recipe-hero">
-        <div class="binder-band" aria-hidden="true"><span id="binder-category"></span><span data-fr="Le petit livre de cuisine">The Little Cookbook</span></div>
+        <div class="binder-band" aria-hidden="true"><span id="binder-category"></span><span data-fr="Le petit livre de cuisine" data-es="El pequeño recetario">The Little Cookbook</span></div>
         <div class="hero" id="recipe-hero-panel">
           <div class="hero-copy">
             <p class="category" id="recipe-category"></p>
             <h1 id="recipe-title"></h1>
             <p class="hero-description" id="recipe-description" hidden></p>
-            <a class="button jump-button" id="recipe-jump" href="#ingredients" hidden>Jump to recipe</a>
+            <a class="button jump-button" id="recipe-jump" href="#ingredients" hidden data-es="Ir a la receta">Jump to recipe</a>
           </div>
           <img class="hero-art" id="recipe-image" alt="" width="640" height="480" fetchpriority="high" hidden>
         </div>
-        <dl class="facts" id="recipe-facts" aria-label="Recipe timings and yield" data-fr-aria-label="Durées et quantité" hidden></dl>
+        <dl class="facts" id="recipe-facts" aria-label="Recipe timings and yield" data-fr-aria-label="Durées et quantité" data-es-aria-label="Tiempos y cantidades" hidden></dl>
       </header>
 
       <section class="recipe-section timeline-section" aria-labelledby="timeline-title">
-        <h2 id="timeline-title" data-fr="Déroulement">Timeline</h2>
+        <h2 id="timeline-title" data-fr="Déroulement" data-es="Cronograma">Timeline</h2>
         <div id="recipe-timeline"></div>
       </section>
 
       <section class="recipe-section" id="recipe-plan" aria-labelledby="recipe-plan-title">
-        <h2 id="recipe-plan-title" data-fr="En un coup d’œil">At a glance</h2>
-        <p class="section-hint" data-fr="Suivez chaque ingrédient de gauche à droite jusqu’à son utilisation.">Follow each ingredient from left to right to see where it is used.</p>
+        <h2 id="recipe-plan-title" data-fr="En un coup d’œil" data-es="De un vistazo">At a glance</h2>
+        <p class="section-hint" data-fr="Suivez chaque ingrédient de gauche à droite jusqu’à son utilisation." data-es="Sigue cada ingrediente de izquierda a derecha para ver en qué paso se usa.">Follow each ingredient from left to right to see where it is used.</p>
         <div id="recipe-chart"></div>
       </section>
 
       <section class="recipe-section" id="ingredients" aria-labelledby="ingredients-title" hidden>
         <div class="section-heading">
           <div>
-            <h2 id="ingredients-title" data-fr="Ingrédients">Ingredients</h2>
-            <p data-fr="Cochez les ingrédients au fur et à mesure.">Tick off each ingredient as you go.</p>
+            <h2 id="ingredients-title" data-fr="Ingrédients" data-es="Ingredientes">Ingredients</h2>
+            <p data-fr="Cochez les ingrédients au fur et à mesure." data-es="Marca cada ingrediente a medida que lo uses.">Tick off each ingredient as you go.</p>
           </div>
           <div class="servings-picker" id="servings-picker" hidden>
-            <label for="servings" data-fr="Portions">Servings</label>
+            <label for="servings" data-fr="Portions" data-es="Raciones">Servings</label>
             <div class="select-wrap"><select id="servings"></select></div>
           </div>
         </div>
         <div class="ingredient-grid" id="ingredient-groups"></div>
         <div class="ingredient-footer">
           <div class="ingredient-notes" id="ingredient-notes"></div>
-          <button class="text-button" id="clear-ingredients" type="button" data-fr="Tout décocher" disabled>Clear checks</button>
+          <button class="text-button" id="clear-ingredients" type="button" data-fr="Tout décocher" data-es="Desmarcar todo" disabled>Clear checks</button>
         </div>
       </section>
 
       <section class="recipe-section method-section" id="method" aria-labelledby="method-title" hidden>
         <div class="section-heading">
           <div>
-            <h2 id="method-title" data-fr="Préparation">The method</h2>
-            <p id="method-intro" data-fr="Cochez chaque étape une fois terminée.">Mark each step when it’s done.</p>
+            <h2 id="method-title" data-fr="Préparation" data-es="Preparación">The method</h2>
+            <p id="method-intro" data-fr="Cochez chaque étape une fois terminée." data-es="Marca cada paso cuando lo termines.">Mark each step when it’s done.</p>
           </div>
           <div class="step-progress">
             <p id="step-count" role="status"></p>
-            <progress id="step-progress" aria-label="Steps completed" data-fr-aria-label="Étapes terminées"></progress>
+            <progress id="step-progress" aria-label="Steps completed" data-fr-aria-label="Étapes terminées" data-es-aria-label="Pasos completados"></progress>
           </div>
         </div>
         <ol class="step-list" id="recipe-steps" role="list"></ol>
       </section>
 
       <section class="recipe-section recipe-notes" id="recipe-notes" aria-labelledby="recipe-notes-title" hidden>
-        <div class="section-heading"><h2 id="recipe-notes-title" data-fr="Notes de cuisine">Notes from the kitchen</h2></div>
+        <div class="section-heading"><h2 id="recipe-notes-title" data-fr="Notes de cuisine" data-es="Notas de cocina">Notes from the kitchen</h2></div>
         <div class="recipe-notes-copy" id="recipe-notes-copy"></div>
       </section>
 
       <section class="recipe-section safety-section" id="food-safety" aria-labelledby="safety-title" hidden></section>
 
       <section class="recipe-section recipe-notes" id="related-recipes" aria-labelledby="related-recipes-title" hidden>
-        <div class="section-heading"><h2 id="related-recipes-title" data-fr="Recettes associées">Related recipes</h2></div>
+        <div class="section-heading"><h2 id="related-recipes-title" data-fr="Recettes associées" data-es="Recetas relacionadas">Related recipes</h2></div>
         <ul class="related-recipes" id="related-recipes-list"></ul>
       </section>
 
       <section class="recipe-section nutrition-section" id="nutrition" aria-labelledby="nutrition-title" hidden>
         <div class="nutrition-intro">
-          <h2 id="nutrition-title">Nutrition</h2>
-          <p data-fr="Valeurs estimées pour 100 g de produit fini.">Estimated values per 100 g of finished food.</p>
+          <h2 id="nutrition-title" data-es="Nutrición">Nutrition</h2>
+          <p data-fr="Valeurs estimées pour 100 g de produit fini." data-es="Valores estimados por 100 g de producto terminado.">Estimated values per 100 g of finished food.</p>
           <div id="nutrition-method"></div>
         </div>
         <div class="nutrition-card" id="nutrition-card"></div>
       </section>
 
       <section class="recipe-section" id="allergens" aria-labelledby="allergens-title">
-        <h2 id="allergens-title" data-fr="Allergènes">Allergens</h2>
+        <h2 id="allergens-title" data-fr="Allergènes" data-es="Alérgenos">Allergens</h2>
         <ul id="allergen-list" class="allergen-list"></ul>
       </section>
 
       <section class="recipe-section" id="storage" aria-labelledby="storage-title">
-        <h2 id="storage-title" data-fr="Conservation">Storage</h2>
+        <h2 id="storage-title" data-fr="Conservation" data-es="Conservación">Storage</h2>
         <dl id="storage-list" class="storage-list"></dl>
       </section>
 
       <section class="recipe-section recipe-notes" id="recipe-source" aria-labelledby="recipe-source-title" hidden>
-        <div class="section-heading"><h2 id="recipe-source-title">Source</h2></div>
+        <div class="section-heading"><h2 id="recipe-source-title" data-es="Fuente">Source</h2></div>
         <p id="recipe-source-copy"></p>
       </section>
     </article>
@@ -147,9 +149,9 @@
     <div class="wrap footer-inner">
       <a class="brand" href="./" data-catalogue-link="">
         <svg class="brand-icon" aria-hidden="true"><use href="assets/illustrations/icons.svg#brand"></use></svg>
-        <span data-fr="Le petit livre de cuisine">The Little Cookbook</span>
+        <span data-fr="Le petit livre de cuisine" data-es="El pequeño recetario">The Little Cookbook</span>
       </a>
-      <a class="back-link" href="#top" data-fr="Haut de page">Back to top</a>
+      <a class="back-link" href="#top" data-fr="Haut de page" data-es="Volver arriba">Back to top</a>
     </div>
   </footer>
 </body>

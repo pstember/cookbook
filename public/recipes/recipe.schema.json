@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Little Cookbook recipe",
-  "description": "One bilingual recipe with shared cooking data and English and French copy.",
+  "description": "One recipe with shared cooking data and English, French and Spanish copy.",
   "type": "object",
   "required": ["schemaVersion", "id", "category", "groups", "steps", "copy"],
   "properties": {
@@ -40,8 +40,8 @@
     "tone": { "enum": ["yellow", "blue", "pink", "green", "oat"] },
     "languages": {
       "type": "object",
-      "required": ["en", "fr"],
-      "propertyNames": { "enum": ["en", "fr"] },
+      "required": ["en", "fr", "es"],
+      "propertyNames": { "enum": ["en", "fr", "es"] },
       "additionalProperties": { "type": "object" }
     },
     "group": {

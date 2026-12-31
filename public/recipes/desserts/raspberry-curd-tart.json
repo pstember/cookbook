@@ -17,6 +17,9 @@
             },
             "fr": {
               "name": "de farine de blé"
+            },
+            "es": {
+              "name": "harina de trigo común"
             }
           }
         },
@@ -29,6 +32,9 @@
             },
             "fr": {
               "name": "de beurre doux froid en dés"
+            },
+            "es": {
+              "name": "mantequilla sin sal fría, en dados"
             }
           }
         },
@@ -41,6 +47,9 @@
             },
             "fr": {
               "name": "de sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar extrafino"
             }
           }
         },
@@ -55,6 +64,9 @@
             },
             "fr": {
               "name": "de jaune d’œuf"
+            },
+            "es": {
+              "name": "yema de huevo"
             }
           }
         },
@@ -67,6 +79,9 @@
             },
             "fr": {
               "name": "d’eau froide"
+            },
+            "es": {
+              "name": "agua fría"
             }
           }
         }
@@ -77,6 +92,9 @@
         },
         "fr": {
           "title": "Pâte brisée"
+        },
+        "es": {
+          "title": "Masa quebrada"
         }
       }
     },
@@ -94,6 +112,10 @@
             "fr": {
               "name": "de framboises surgelées",
               "note": "Pesez 300 g de purée tamisée pour le crémeux."
+            },
+            "es": {
+              "name": "frambuesas congeladas",
+              "note": "Usa 300 g del puré colado para el relleno."
             }
           }
         },
@@ -108,6 +130,9 @@
             },
             "fr": {
               "name": "d’œufs entiers"
+            },
+            "es": {
+              "name": "huevos enteros"
             }
           }
         },
@@ -122,6 +147,9 @@
             },
             "fr": {
               "name": "de jaunes d’œufs"
+            },
+            "es": {
+              "name": "yemas de huevo"
             }
           }
         },
@@ -134,6 +162,9 @@
             },
             "fr": {
               "name": "de sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar extrafino"
             }
           }
         },
@@ -146,6 +177,9 @@
             },
             "fr": {
               "name": "de fécule de maïs"
+            },
+            "es": {
+              "name": "maicena (almidón de maíz)"
             }
           }
         },
@@ -158,6 +192,9 @@
             },
             "fr": {
               "name": "de beurre doux froid en dés"
+            },
+            "es": {
+              "name": "mantequilla sin sal fría, en dados"
             }
           }
         }
@@ -168,6 +205,9 @@
         },
         "fr": {
           "title": "Crémeux de framboise"
+        },
+        "es": {
+          "title": "Crema de frambuesa"
         }
       }
     }
@@ -203,6 +243,15 @@
             "Rassemblez délicatement la pâte."
           ],
           "caption": "Frottez le beurre et la farine du bout des doigts pour obtenir une texture sableuse."
+        },
+        "es": {
+          "title": "Prepara la masa quebrada",
+          "instructions": [
+            "Con las yemas de los dedos, frota la mantequilla fría con la harina y el azúcar hasta obtener migas finas.",
+            "Añade la yema y el agua fría.",
+            "Presiona la masa suavemente para unirla."
+          ],
+          "caption": "Incorpora la mantequilla frotando con las yemas de los dedos hasta obtener migas finas."
         }
       }
     },
@@ -238,6 +287,16 @@
             "Piquez le fond à la fourchette."
           ],
           "caption": "Faites épouser à la pâte les cannelures du moule."
+        },
+        "es": {
+          "title": "Forra el molde de la tarta",
+          "instructions": [
+            "Estira la masa hasta que tenga unos 3 mm de grosor.",
+            "Forra con la masa un molde para tartas de 23 cm.",
+            "Recorta la masa al ras del borde.",
+            "Pincha la base con un tenedor."
+          ],
+          "caption": "Ajusta la masa con cuidado al borde acanalado del molde."
         }
       }
     },
@@ -266,6 +325,9 @@
             },
             "fr": {
               "label": "Cuire le fond à blanc"
+            },
+            "es": {
+              "label": "Hornea la base en blanco"
             }
           }
         }
@@ -289,6 +351,15 @@
           ],
           "caption": "La pâte repose au frais dans son moule avant la cuisson.",
           "wait": "30 min au réfrigérateur"
+        },
+        "es": {
+          "title": "Enfría la base antes de hornearla",
+          "instructions": [
+            "Mete el molde forrado en la nevera durante 30 minutos antes de hornear la masa en blanco.",
+            "Mientras tanto, precalienta el horno a 200 °C sin ventilador o a 180 °C con ventilador, con una bandeja dentro."
+          ],
+          "caption": "Enfría la masa en el molde antes de hornearla.",
+          "wait": "30 min en la nevera"
         }
       }
     },
@@ -317,6 +388,9 @@
             },
             "fr": {
               "label": "Retirer les billes de cuisson"
+            },
+            "es": {
+              "label": "Retira las bolas de horneado"
             }
           }
         },
@@ -329,6 +403,9 @@
             },
             "fr": {
               "label": "Vérifier la coloration du fond"
+            },
+            "es": {
+              "label": "Comprueba la base de masa quebrada"
             }
           }
         }
@@ -360,6 +437,19 @@
           ],
           "caption": "Soulevez le papier avec les billes pour que le fond puisse dorer.",
           "heat": "200 °C statique / 180 °C chaleur tournante"
+        },
+        "es": {
+          "title": "Hornea la base en blanco",
+          "instructions": [
+            "Cubre la masa fría con papel de horno.",
+            "Llena el molde con bolas de cerámica para hornear.",
+            "Coloca el molde sobre la bandeja caliente.",
+            "Hornea durante 15 minutos.",
+            "Retira el papel y las bolas.",
+            "Hornea la masa sin cubrir otros 5–10 minutos, hasta que la base esté seca y dorada."
+          ],
+          "caption": "Retira el papel con las bolas de horneado para que la base se dore.",
+          "heat": "200 °C sin ventilador / 180 °C con ventilador"
         }
       }
     },
@@ -393,6 +483,15 @@
           ],
           "caption": "La grille laisse s’échapper la chaleur du fond de tarte.",
           "wait": "Jusqu’à complet refroidissement"
+        },
+        "es": {
+          "title": "Deja enfriar la base",
+          "instructions": [
+            "Coloca la base horneada sobre una rejilla.",
+            "Deja que se enfríe por completo antes de rellenarla."
+          ],
+          "caption": "Deja que el calor se disipe a través de la rejilla.",
+          "wait": "Hasta que se enfríe por completo"
         }
       }
     },
@@ -413,6 +512,9 @@
             },
             "fr": {
               "label": "Passer les framboises au tamis"
+            },
+            "es": {
+              "label": "Pasa las frambuesas por un colador"
             }
           }
         }
@@ -440,6 +542,17 @@
           ],
           "caption": "Les framboises cuisent dans leur propre jus.",
           "timing": "1 min à partir de l’ébullition"
+        },
+        "es": {
+          "title": "Cuece las frambuesas congeladas",
+          "instructions": [
+            "Pon las frambuesas congeladas en un cazo sin añadir agua.",
+            "Calienta a fuego lento hasta que suelten el jugo.",
+            "Lleva a ebullición.",
+            "Deja hervir durante 1 minuto."
+          ],
+          "caption": "Las frambuesas se ablandan y burbujean en su propio jugo.",
+          "timing": "1 min desde que rompa a hervir"
         }
       }
     },
@@ -469,6 +582,15 @@
             "Pesez 300 g de purée chaude sans pépins pour le crémeux."
           ],
           "caption": "Pressez la pulpe contre les mailles pour récupérer la purée."
+        },
+        "es": {
+          "title": "Cuela y pesa el puré",
+          "instructions": [
+            "Aplasta las frambuesas calientes.",
+            "Pásalas por un colador fino sobre un bol, presionando para que solo queden las semillas en el colador.",
+            "Pesa 300 g de puré templado sin semillas para la crema."
+          ],
+          "caption": "Presiona la pulpa contra la malla del colador para extraer el puré."
         }
       }
     },
@@ -501,6 +623,15 @@
             "Fouettez jusqu’à obtenir un mélange lisse."
           ],
           "caption": "Fouettez pour éliminer les grumeaux de fécule."
+        },
+        "es": {
+          "title": "Bate los huevos",
+          "instructions": [
+            "Mezcla el azúcar y la maicena en un bol.",
+            "Añade los dos huevos enteros y las dos yemas.",
+            "Bate con las varillas hasta obtener una mezcla homogénea."
+          ],
+          "caption": "Bate hasta que no queden grumos de maicena."
         }
       }
     },
@@ -530,6 +661,13 @@
             "Versez progressivement les 300 g de purée chaude sur les œufs en fouettant sans arrêt."
           ],
           "caption": "Versez la purée en filet tout en fouettant."
+        },
+        "es": {
+          "title": "Incorpora el puré de frambuesa",
+          "instructions": [
+            "Vierte poco a poco los 300 g de puré templado en la mezcla de huevo sin dejar de batir."
+          ],
+          "caption": "Añade el puré en un hilo fino sin dejar de batir."
         }
       }
     },
@@ -554,6 +692,9 @@
             },
             "fr": {
               "label": "Retirer le crémeux du feu"
+            },
+            "es": {
+              "label": "Retira la crema del fuego"
             }
           }
         }
@@ -581,6 +722,17 @@
           "caption": "Le fouet laisse des traces visibles dans le crémeux épaissi.",
           "heat": "Feu moyen",
           "timing": "1 min dès les premières grosses bulles"
+        },
+        "es": {
+          "title": "Espesa la crema",
+          "instructions": [
+            "Vuelve a verter la mezcla en el cazo.",
+            "Cuece a fuego medio hasta que estallen burbujas grandes en la superficie, sin dejar de batir y pasando también las varillas por los bordes del cazo.",
+            "Sigue batiendo durante 1 minuto desde que aparezcan las primeras burbujas grandes."
+          ],
+          "caption": "Las varillas dejan surcos visibles en la crema espesa.",
+          "heat": "Fuego medio",
+          "timing": "1 min desde que aparezcan las primeras burbujas grandes"
         }
       }
     },
@@ -613,6 +765,14 @@
             "Incorporez le beurre froid en plusieurs fois, en remuant jusqu’à ce que le crémeux soit lisse et brillant."
           ],
           "caption": "Incorporez les dés de beurre hors du feu."
+        },
+        "es": {
+          "title": "Incorpora la mantequilla fría",
+          "instructions": [
+            "Retira el cazo del fuego.",
+            "Incorpora los dados de mantequilla fría en pequeñas tandas, removiendo hasta que la crema quede lisa y brillante."
+          ],
+          "caption": "Incorpora cada tanda de mantequilla fuera del fuego."
         }
       }
     },
@@ -650,6 +810,14 @@
             "Lissez la surface à la spatule."
           ],
           "caption": "Versez le crémeux de framboise directement dans le fond cuit."
+        },
+        "es": {
+          "title": "Rellena la base de la tarta",
+          "instructions": [
+            "Vierte enseguida la crema en la base de la tarta ya completamente fría.",
+            "Alisa la superficie con una espátula."
+          ],
+          "caption": "Vierte la crema de frambuesa directamente en la base horneada."
         }
       }
     },
@@ -685,6 +853,9 @@
             },
             "fr": {
               "label": "Vérifier la prise du crémeux"
+            },
+            "es": {
+              "label": "Comprueba que la crema haya cuajado"
             }
           }
         }
@@ -708,6 +879,15 @@
           ],
           "caption": "Le crémeux se raffermit au frais et tient à la découpe.",
           "wait": "Au moins 4 h au réfrigérateur"
+        },
+        "es": {
+          "title": "Refrigera hasta que cuaje",
+          "instructions": [
+            "Deja la tarta rellena en la nevera durante al menos 4 horas.",
+            "Corta la tarta cuando el relleno frío mantenga la forma."
+          ],
+          "caption": "Enfría la tarta rellena hasta que las porciones mantengan la forma al cortarlas.",
+          "wait": "Al menos 4 h en la nevera"
         }
       }
     }
@@ -720,6 +900,9 @@
         },
         "fr": {
           "text": "Vérifiez la texture avant d’ajouter le beurre. Les œufs et la fécule épaississent la purée sur le feu, jusqu’à ce que le fouet y laisse des traces. Le beurre apporte du fondant et se raffermit au frais."
+        },
+        "es": {
+          "text": "Comprueba la textura antes de añadir la mantequilla. Al calentarse, los huevos y la maicena espesan el puré hasta que las varillas dejan surcos visibles. La mantequilla suaviza la crema y le da firmeza al enfriarse."
         }
       }
     }
@@ -731,6 +914,9 @@
       },
       "fr": {
         "label": "Tarte au crémeux de framboise, avec la pâte brisée de la tarte au citron du livre."
+      },
+      "es": {
+        "label": "Tarta de crema de frambuesa con una base adaptada de la tarta de limón del recetario."
       }
     }
   },
@@ -761,6 +947,20 @@
         "Blé (gluten)",
         "Œufs",
         "Lait (beurre)"
+      ]
+    },
+    "es": {
+      "title": "Tarta de crema de frambuesa",
+      "description": "Una base dorada de masa quebrada con una crema sedosa de frambuesas congeladas. Cuece el relleno en un cazo y enfría la tarta hasta que puedas cortarla limpiamente.",
+      "yield": "Una tarta de 23 cm (6–8 porciones)",
+      "restTime": "30 min para la masa, más el tiempo de enfriado y al menos 4 h para la tarta rellena",
+      "setup": [
+        "Usa un molde para tartas de 23 cm con fondo desmontable, bolas de cerámica para hornear y un colador fino."
+      ],
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevos",
+        "Leche (mantequilla)"
       ]
     }
   }

@@ -12,6 +12,9 @@
       },
       "fr": {
         "alt": "Un bol à liseré bleu rempli de sauce bolognaise au bœuf et au porc."
+      },
+      "es": {
+        "alt": "Un cuenco de borde azul con un ragú espeso de vacuno y cerdo, de color pardo rojizo."
       }
     }
   },
@@ -29,6 +32,10 @@
         "fr": {
           "label": "Durée totale",
           "value": "Prévoir environ 5 à 6 h 30"
+        },
+        "es": {
+          "label": "Tiempo total",
+          "value": "Calcula unas 5–6½ h"
         }
       }
     },
@@ -43,6 +50,10 @@
         "fr": {
           "label": "Cuisson",
           "value": "3 à 4 h de mijotage après les premières cuissons"
+        },
+        "es": {
+          "label": "Cocción",
+          "value": "3–4 h a fuego lento después de dorar la carne y reducir el caldo"
         }
       }
     },
@@ -57,6 +68,10 @@
         "fr": {
           "label": "Repos",
           "value": "15 à 20 min"
+        },
+        "es": {
+          "label": "Reposo",
+          "value": "15–20 min"
         }
       }
     }
@@ -70,6 +85,9 @@
         },
         "fr": {
           "title": "Concassée de tomates"
+        },
+        "es": {
+          "title": "Tomate concassé"
         }
       },
       "ingredients": [
@@ -89,6 +107,11 @@
               "name": "tomates allongées bien mûres",
               "note": "environ 1,25 kg de tomates entières pour 1 kg de chair et de jus",
               "unit": "tomates moyennes"
+            },
+            "es": {
+              "name": "tomates pera maduros",
+              "note": "unos 1,25 kg de tomates enteros para obtener 1 kg de pulpa y jugo",
+              "unit": "tomates medianos"
             }
           }
         },
@@ -107,6 +130,11 @@
               "name": "oignon",
               "unit": "oignon moyen",
               "note": "le plus petit des deux, pesé épluché"
+            },
+            "es": {
+              "name": "cebolla",
+              "unit": "cebolla mediana",
+              "note": "usa la más pequeña, pelada"
             }
           }
         },
@@ -124,6 +152,10 @@
             "fr": {
               "name": "ail",
               "unit": "petites gousses"
+            },
+            "es": {
+              "name": "ajo",
+              "unit": "dientes pequeños"
             }
           }
         },
@@ -141,6 +173,10 @@
             "fr": {
               "name": "huile d’olive",
               "unit": "c. à soupe"
+            },
+            "es": {
+              "name": "aceite de oliva",
+              "unit": "cda."
             }
           }
         },
@@ -158,6 +194,10 @@
             "fr": {
               "name": "piment d’Espelette",
               "unit": "pincées"
+            },
+            "es": {
+              "name": "pimiento de Espelette",
+              "unit": "pizcas"
             }
           }
         }
@@ -171,6 +211,9 @@
         },
         "fr": {
           "title": "Viandes"
+        },
+        "es": {
+          "title": "Carne"
         }
       },
       "ingredients": [
@@ -189,6 +232,11 @@
               "name": "bœuf haché",
               "note": "paleron, 15 à 20 % de matière grasse",
               "unit": "barquette de 500 g"
+            },
+            "es": {
+              "name": "carne picada de vacuno",
+              "note": "de aguja, con un 15–20 % de grasa",
+              "unit": "bandeja de 500 g"
             }
           }
         },
@@ -207,6 +255,11 @@
               "name": "porc haché",
               "note": "de préférence dans l’épaule",
               "unit": "barquette de 500 g"
+            },
+            "es": {
+              "name": "carne picada de cerdo",
+              "note": "preferiblemente de paleta",
+              "unit": "bandeja de 500 g"
             }
           }
         },
@@ -226,6 +279,11 @@
               "name": "huile d’olive",
               "note": "pour l’ensemble des fournées",
               "unit": "c. à soupe"
+            },
+            "es": {
+              "name": "aceite de oliva",
+              "note": "para todas las tandas",
+              "unit": "cda."
             }
           }
         }
@@ -239,6 +297,9 @@
         },
         "fr": {
           "title": "Soffritto"
+        },
+        "es": {
+          "title": "Sofrito"
         }
       },
       "ingredients": [
@@ -257,6 +318,11 @@
               "name": "oignon",
               "unit": "oignon moyen",
               "note": "le plus gros des deux, pesé épluché"
+            },
+            "es": {
+              "name": "cebolla",
+              "unit": "cebolla mediana",
+              "note": "usa la más grande, pelada"
             }
           }
         },
@@ -273,6 +339,10 @@
             "fr": {
               "name": "céleri-branche",
               "unit": "branches moyennes"
+            },
+            "es": {
+              "name": "ramas de apio",
+              "unit": "ramas medianas"
             }
           }
         },
@@ -289,6 +359,10 @@
             "fr": {
               "name": "carotte",
               "unit": "grosse ou 2 petites carottes"
+            },
+            "es": {
+              "name": "zanahoria",
+              "unit": "zanahoria grande o 2 pequeñas"
             }
           }
         },
@@ -306,6 +380,10 @@
             "fr": {
               "name": "ail",
               "unit": "gousses"
+            },
+            "es": {
+              "name": "ajo",
+              "unit": "dientes"
             }
           }
         },
@@ -324,6 +402,11 @@
               "name": "beurre doux",
               "unit": "c. à soupe",
               "note": "environ un dixième d’une plaquette de 250 g"
+            },
+            "es": {
+              "name": "mantequilla sin sal",
+              "unit": "cda.",
+              "note": "aproximadamente una décima parte de un bloque de 250 g"
             }
           }
         }
@@ -337,6 +420,9 @@
         },
         "fr": {
           "title": "Sauce"
+        },
+        "es": {
+          "title": "Ragú"
         }
       },
       "ingredients": [
@@ -355,6 +441,11 @@
               "name": "double concentré de tomates",
               "note": "en plus des tomates ou du coulis",
               "unit": "c. à soupe rases"
+            },
+            "es": {
+              "name": "concentrado doble de tomate",
+              "note": "además de los tomates o la passata",
+              "unit": "cucharadas rasas"
             }
           }
         },
@@ -384,6 +475,16 @@
                 "combine": "Ajouter 200 ml avec les tomates",
                 "simmer": "Verser 125 ml petit à petit"
               }
+            },
+            "es": {
+              "name": "caldo de vacuno preparado",
+              "note": "un brik de 500 ml más 125 ml, sin vino y preferiblemente sin sal",
+              "unit": "ml",
+              "chartActions": {
+                "stock": "Reduce 300 ml",
+                "combine": "Añade 200 ml con el tomate",
+                "simmer": "Añade 125 ml poco a poco"
+              }
             }
           }
         },
@@ -408,6 +509,14 @@
               "note": "pour la concassée de tomates",
               "chartActions": {
                 "concassee": "Laisser frémir avec les tomates, puis retirer"
+              }
+            },
+            "es": {
+              "name": "tomillo fresco",
+              "unit": "ramitas",
+              "note": "para el tomate concassé",
+              "chartActions": {
+                "concassee": "Cuece con el tomate y retira"
               }
             }
           }
@@ -436,6 +545,15 @@
                 "finish": "Retirer avant le repos"
               },
               "unit": "bouquet"
+            },
+            "es": {
+              "name": "ramillete de hierbas aromáticas",
+              "note": "1 hoja de laurel, 4 tallos de perejil y 1 ramita de tomillo atados juntos, o 1 bolsita de bouquet garni ya preparada",
+              "chartActions": {
+                "combine": "Añade 1 ramillete o 1 bolsita",
+                "finish": "Retira antes del reposo"
+              },
+              "unit": "ramillete"
             }
           }
         },
@@ -467,6 +585,17 @@
                 "rest": "Rectifier"
               },
               "unit": "c. à café rase"
+            },
+            "es": {
+              "name": "sal fina",
+              "note": "cantidad total para toda la cazuela, menos si el caldo lleva sal",
+              "chartActions": {
+                "sweat": "Una pizca para la cebolla",
+                "brown": "Sala la carne",
+                "soffritto": "Una pizca para las verduras",
+                "rest": "Ajusta al gusto"
+              },
+              "unit": "cdta. rasa"
             }
           }
         },
@@ -496,6 +625,16 @@
                 "rest": "Rectifier"
               },
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "pimienta negra",
+              "note": "cantidad total para toda la cazuela, recién molida",
+              "chartActions": {
+                "concassee": "Pon pimienta al tomate",
+                "brown": "Pon pimienta a la carne",
+                "rest": "Ajusta al gusto"
+              },
+              "unit": "cdta."
             }
           }
         }
@@ -532,6 +671,16 @@
           ],
           "timing": "Tomates fraîches uniquement",
           "caption": "Une croix peu profonde entaille seulement la peau."
+        },
+        "es": {
+          "title": "Haz un corte en los tomates",
+          "instructions": [
+            "Llena un bol con agua y hielo.",
+            "Quita el pedúnculo y la parte dura que lo rodea a 12–15 tomates pera medianos (unos 1,25 kg enteros).",
+            "Haz un corte superficial en cruz en el extremo opuesto de cada tomate."
+          ],
+          "timing": "Solo para tomates frescos",
+          "caption": "El corte en cruz apenas atraviesa la piel."
         }
       }
     },
@@ -559,6 +708,9 @@
             },
             "fr": {
               "label": "Vérifier la peau"
+            },
+            "es": {
+              "label": "Comprueba la piel"
             }
           }
         }
@@ -589,6 +741,19 @@
           "heat": "Eau bouillante",
           "timing": "20 à 30 s par lot",
           "caption": "La peau commence à se soulever au niveau des entailles."
+        },
+        "es": {
+          "title": "Escalda los tomates",
+          "instructions": [
+            "Pon agua a hervir en un cazo.",
+            "Sumerge en el agua hirviendo una primera tanda de los 12–15 tomates con el corte en cruz.",
+            "Escáldalos durante 20–30 segundos, justo hasta que la piel se levante por el corte.",
+            "Pásalos enseguida al agua con hielo con una espumadera.",
+            "Repite la operación con el resto de los tomates."
+          ],
+          "heat": "Agua hirviendo",
+          "timing": "20–30 s por tanda",
+          "caption": "La piel empieza a levantarse por los cortes."
         }
       }
     },
@@ -619,6 +784,15 @@
           ],
           "timing": "Tomates fraîches uniquement",
           "caption": "La peau se détache en lanières."
+        },
+        "es": {
+          "title": "Pela los tomates",
+          "instructions": [
+            "Saca los 12–15 tomates del agua con hielo en cuanto se enfríen.",
+            "Retira la piel con las yemas de los dedos, empezando por la cruz."
+          ],
+          "timing": "Solo para tomates frescos",
+          "caption": "La piel se desprende en tiras."
         }
       }
     },
@@ -653,6 +827,17 @@
           ],
           "timing": "Tomates fraîches uniquement",
           "caption": "La passoire retient les pépins et laisse passer le jus."
+        },
+        "es": {
+          "title": "Recoge el jugo de los tomates",
+          "instructions": [
+            "Corta los tomates pelados en cuartos.",
+            "Con una cuchara, pasa las semillas y la pulpa gelatinosa a un colador fino colocado sobre un bol.",
+            "Presiona con una cuchara para recoger el jugo.",
+            "Corta la pulpa en trozos irregulares. Con el jugo colado deberías tener alrededor de 1 kg de tomate preparado."
+          ],
+          "timing": "Solo para tomates frescos",
+          "caption": "El colador retiene las semillas y deja pasar el jugo."
         }
       }
     },
@@ -695,6 +880,19 @@
           ],
           "timing": "Avant la cuisson des oignons",
           "caption": "Les dés d’oignon, de céleri et de carotte ont la taille de petits grains de viande hachée."
+        },
+        "es": {
+          "title": "Corta las verduras en dados y pica el ajo",
+          "instructions": [
+            "Pela 2 cebollas medianas, 1 zanahoria grande (o 2 pequeñas) y 6–7 dientes de ajo.",
+            "Quita las hebras duras de 3 ramas medianas de apio (125 g).",
+            "Corta las cebollas, el apio y la zanahoria en dados de 2–3 mm, sin mezclar las dos cebollas.",
+            "Pica finos, por separado, 4 dientes de ajo pequeños para el tomate y 2–3 dientes para el sofrito.",
+            "Reserva la cebolla más pequeña en dados (100 g) con los 4 dientes de ajo picados para el tomate.",
+            "Reserva la cebolla más grande en dados (125 g) con el apio y la zanahoria (125 g de cada uno) para el sofrito."
+          ],
+          "timing": "Antes de pochar las cebollas",
+          "caption": "Los dados de cebolla, apio y zanahoria tienen el tamaño de los trocitos de carne picada."
         }
       }
     },
@@ -723,6 +921,9 @@
             },
             "fr": {
               "label": "Vérifier l’oignon"
+            },
+            "es": {
+              "label": "Comprueba la cebolla"
             }
           }
         },
@@ -735,6 +936,9 @@
             },
             "fr": {
               "label": "Ajouter les tomates"
+            },
+            "es": {
+              "label": "Añade el tomate"
             }
           }
         }
@@ -763,6 +967,18 @@
           ],
           "heat": "Feu moyen",
           "caption": "L’oignon devient translucide sans prendre couleur."
+        },
+        "es": {
+          "title": "Pocha la cebolla y el ajo",
+          "instructions": [
+            "Calienta 2½ cucharadas de aceite de oliva (unos 34 g) en un cazo.",
+            "Añade la cebolla más pequeña en dados (100 g) con una pizca de sal fina.",
+            "Póchala durante 5–8 minutos, hasta que esté translúcida.",
+            "Incorpora los 4 dientes de ajo pequeños picados (unos 11 g) que reservaste para el tomate.",
+            "Cocina durante 1 minuto, hasta que se note el aroma del ajo."
+          ],
+          "heat": "Fuego medio",
+          "caption": "La cebolla está translúcida y los bordes no se han dorado."
         }
       }
     },
@@ -794,6 +1010,9 @@
             },
             "fr": {
               "label": "Vérifier la concassée"
+            },
+            "es": {
+              "label": "Comprueba el tomate concassé"
             }
           }
         }
@@ -828,6 +1047,21 @@
           ],
           "heat": "Feu moyen-doux",
           "caption": "Les morceaux fondants de tomate se tiennent sur la cuillère."
+        },
+        "es": {
+          "title": "Reduce el tomate",
+          "instructions": [
+            "Añade 1 kg de tomate troceado con su jugo colado o entre 875 g y 1 kg de pulpa de tomate en conserva o de passata natural.",
+            "Condimenta con 2–3 ramitas de tomillo fresco, 2–3 pizcas de pimiento de Espelette y unas vueltas de molinillo de pimienta negra.",
+            "Cuece a fuego lento y sin tapar durante unos 30–45 minutos, hasta que el tomate espese pero siga jugoso.",
+            "Remueve de vez en cuando y con más frecuencia hacia el final.",
+            "Pasa una cuchara de madera por el fondo del cazo. Si el surco se cierra enseguida, deja cocer un poco más.",
+            "Deja de reducir cuando el surco tarde unos 2–3 segundos en cerrarse. Puede quedar algo de jugo en la superficie.",
+            "Retira las 2–3 ramitas de tomillo.",
+            "Reserva el tomate concassé."
+          ],
+          "heat": "Fuego medio-bajo",
+          "caption": "Los trozos de tomate están tiernos y se mantienen unidos en la cuchara."
         }
       }
     },
@@ -858,6 +1092,9 @@
             },
             "fr": {
               "label": "Vérifier la coloration"
+            },
+            "es": {
+              "label": "Comprueba el dorado"
             }
           }
         }
@@ -894,6 +1131,22 @@
           "heat": "Feu moyen-vif",
           "timing": "2 à 3 min sur la première face par fournée",
           "caption": "Une croûte bien dorée se forme au contact de la cocotte."
+        },
+        "es": {
+          "title": "Dora la carne picada",
+          "instructions": [
+            "Calienta una fina capa de aceite de oliva en una cazuela ancha de fondo grueso. Calcula 2½ cucharadas (unos 34 g) en total para las cuatro tandas.",
+            "Sazona 500 g de carne picada de vacuno y 500 g de carne picada de cerdo con una pizca de sal y unas vueltas de molinillo de pimienta negra.",
+            "Extiende los primeros 250 g de carne en una sola capa, dejando huecos entre los trozos.",
+            "Deja que se dore bien por debajo durante 2–3 minutos sin moverla.",
+            "Dale la vuelta a la carne con una espátula plana.",
+            "Desmenúzala mientras se dora por el otro lado.",
+            "Pasa la carne con sus jugos a un bol.",
+            "Repite la operación con las otras tres tandas de 250 g, añadiendo aceite cuando haga falta."
+          ],
+          "heat": "Fuego medio-alto",
+          "timing": "2–3 min por la primera cara en cada tanda",
+          "caption": "Se forma una costra bien dorada donde la carne toca el fondo de la cazuela."
         }
       }
     },
@@ -924,6 +1177,9 @@
             },
             "fr": {
               "label": "Vérifier la carotte"
+            },
+            "es": {
+              "label": "Comprueba la zanahoria"
             }
           }
         },
@@ -936,6 +1192,9 @@
             },
             "fr": {
               "label": "Vérifier l’ail"
+            },
+            "es": {
+              "label": "Comprueba el ajo"
             }
           }
         }
@@ -970,6 +1229,21 @@
           ],
           "heat": "Feu moyen-doux",
           "caption": "Les petits dés sont fondants, brillants et à peine dorés."
+        },
+        "es": {
+          "title": "Pocha las verduras del sofrito",
+          "instructions": [
+            "Baja el fuego a medio-bajo.",
+            "Retira el exceso de grasa con una cuchara, dejando unas 2½ cucharadas y todos los restos dorados del fondo.",
+            "Derrite en la cazuela 25 g de mantequilla sin sal (aproximadamente 1¾ cucharadas).",
+            "Añade la cebolla, el apio y la zanahoria en dados, 125 g de cada ingrediente (1 cebolla, 3 ramas de apio y 1 zanahoria grande), con una pizca de sal.",
+            "Pocha las verduras durante 20–25 minutos, hasta que la zanahoria se aplaste fácilmente con la cuchara.",
+            "Raspa el fondo a menudo a medida que las verduras suelten sus jugos.",
+            "Incorpora los 2–3 dientes de ajo picados restantes (unos 7,5 g).",
+            "Cocina durante 1–2 minutos, hasta que se note el aroma del ajo."
+          ],
+          "heat": "Fuego medio-bajo",
+          "caption": "Los daditos están tiernos, brillantes y ligeramente dorados."
         }
       }
     },
@@ -1000,6 +1274,9 @@
             },
             "fr": {
               "label": "Vérifier la couleur"
+            },
+            "es": {
+              "label": "Comprueba el color"
             }
           }
         }
@@ -1026,6 +1303,17 @@
           ],
           "heat": "Feu moyen-doux",
           "caption": "Le concentré prend une teinte rouge brique au fond de la cocotte."
+        },
+        "es": {
+          "title": "Tuesta el concentrado de tomate",
+          "instructions": [
+            "Aparta el sofrito hacia los bordes.",
+            "Pon en el centro 25 g de concentrado doble de tomate (aproximadamente 1½ cucharadas rasas).",
+            "Remueve el concentrado en contacto con el fondo caliente durante 2–3 minutos, hasta que adquiera un color rojo ladrillo.",
+            "Mezcla el sofrito con el concentrado tostado."
+          ],
+          "heat": "Fuego medio-bajo",
+          "caption": "El concentrado toma un color rojo ladrillo al contacto con el fondo caliente."
         }
       }
     },
@@ -1060,6 +1348,9 @@
             },
             "fr": {
               "label": "Vérifier la réduction"
+            },
+            "es": {
+              "label": "Comprueba la reducción"
             }
           }
         }
@@ -1090,6 +1381,19 @@
           ],
           "heat": "Feu moyen-vif",
           "caption": "Le bouillon décolle les sucs sous la viande."
+        },
+        "es": {
+          "title": "Reincorpora la carne y reduce el caldo",
+          "instructions": [
+            "Vuelve a poner en la cazuela, junto al sofrito, las 4 tandas de carne dorada con sus jugos.",
+            "Mide 625 ml de caldo de vacuno preparado, sin vino y preferiblemente sin sal.",
+            "Vierte 300 ml sobre la carne.",
+            "Desprende con la espátula los últimos restos dorados del fondo.",
+            "Lleva el caldo a un hervor alegre.",
+            "Reduce durante 10–15 minutos, hasta que el caldo cubra la carne con una capa brillante y apenas quede líquido en el fondo."
+          ],
+          "heat": "Fuego medio-alto",
+          "caption": "El caldo ayuda a desprender los restos dorados del fondo de la cazuela."
         }
       }
     },
@@ -1142,6 +1446,19 @@
           "heat": "Feu moyen",
           "timing": "Jusqu’aux premières bulles",
           "caption": "La concassée rejoint la viande après la première réduction du bouillon."
+        },
+        "es": {
+          "title": "Añade el tomate concassé",
+          "instructions": [
+            "Incorpora con suavidad todo el tomate concassé del paso 7.",
+            "Vierte otros 200 ml de caldo de vacuno y reserva 125 ml para la cocción a fuego lento.",
+            "Ata 1 hoja de laurel, 4 tallos de perejil y 1 ramita de tomillo fresco o usa 1 bolsita de bouquet garni ya preparada.",
+            "Sumerge el ramillete de hierbas o la bolsita en la salsa.",
+            "Calienta hasta que apenas empiece a hervir."
+          ],
+          "heat": "Fuego medio",
+          "timing": "Hasta las primeras burbujas",
+          "caption": "El tomate se incorpora a la carne una vez reducida la primera parte del caldo."
         }
       }
     },
@@ -1181,6 +1498,9 @@
             },
             "fr": {
               "label": "Vérifier la tendreté"
+            },
+            "es": {
+              "label": "Comprueba si la carne está tierna"
             }
           }
         },
@@ -1193,6 +1513,9 @@
             },
             "fr": {
               "label": "Remuer à nouveau"
+            },
+            "es": {
+              "label": "Vuelve a remover"
             }
           }
         }
@@ -1227,6 +1550,21 @@
           "heat": "Feu très doux",
           "timing": "2 h 30 à 3 h 30",
           "caption": "Sous le couvercle entrouvert, seules quelques bulles percent la surface."
+        },
+        "es": {
+          "title": "Cuece a fuego muy lento",
+          "instructions": [
+            "Baja el fuego hasta que solo suba alguna burbuja de vez en cuando.",
+            "Deja la tapa entreabierta.",
+            "Cuece a fuego lento durante 2½–3½ horas antes de los últimos 30 minutos de cocción sin tapa.",
+            "Remueve hasta el fondo cada 20–30 minutos.",
+            "Añade los últimos 125 ml de caldo de vacuno a chorritos a medida que espese la salsa.",
+            "Aligera la salsa con un poco de agua caliente si se acaba el caldo.",
+            "Comprueba la carne al cabo de 2½ horas. Si hace falta, cuece hasta una hora más, hasta que la carne esté tierna y las verduras casi se deshagan."
+          ],
+          "heat": "Fuego muy bajo",
+          "timing": "2 h 30 min–3 h 30 min",
+          "caption": "La tapa queda entreabierta y apenas suben unas burbujas a la superficie."
         }
       }
     },
@@ -1266,6 +1604,9 @@
             },
             "fr": {
               "label": "Vérifier la consistance"
+            },
+            "es": {
+              "label": "Comprueba la consistencia"
             }
           }
         }
@@ -1292,6 +1633,17 @@
           ],
           "heat": "Feu très doux",
           "caption": "La cuillère trace un sillon au fond de la cocotte."
+        },
+        "es": {
+          "title": "Ajusta la textura",
+          "instructions": [
+            "Destapa la cazuela.",
+            "Cuece a fuego lento los últimos 30 minutos para completar 3–4 horas de cocción suave en total.",
+            "Remueve con más frecuencia a medida que espese la salsa.",
+            "Retira las hierbas aromáticas (1 ramillete o 1 bolsita)."
+          ],
+          "heat": "Fuego muy bajo",
+          "caption": "La cuchara deja un surco en el fondo de la cazuela."
         }
       },
       "options": [
@@ -1310,6 +1662,13 @@
                 "Gardez une sauce assez souple pour que le sillon de la cuillère se referme lentement.",
                 "Après le repos, mélangez aux pâtes chaudes avec un peu de leur eau de cuisson."
               ]
+            },
+            "es": {
+              "title": "Para pasta",
+              "instructions": [
+                "Deja la salsa lo bastante fluida para que el surco de la cuchara se cierre despacio.",
+                "Tras el reposo, mézclala con la pasta caliente y un chorrito del agua de cocción."
+              ]
             }
           }
         },
@@ -1327,6 +1686,13 @@
               "instructions": [
                 "Visez une sauce facile à étaler, sans eau sur les bords.",
                 "Gardez-la un peu plus fluide pour des feuilles sèches sans précuisson."
+              ]
+            },
+            "es": {
+              "title": "Para lasaña",
+              "instructions": [
+                "Busca una textura que permita extender la salsa sin que se acumule agua en los bordes.",
+                "Déjala un poco más líquida si vas a poner las placas secas directamente en la fuente."
               ]
             }
           }
@@ -1370,6 +1736,9 @@
             },
             "fr": {
               "label": "Passer au service"
+            },
+            "es": {
+              "label": "Listo para servir"
             }
           }
         }
@@ -1396,6 +1765,17 @@
           ],
           "wait": "Hors du feu",
           "caption": "La sauce brillante se tient sur la cuillère."
+        },
+        "es": {
+          "title": "Ajusta el punto de sal y deja reposar",
+          "instructions": [
+            "Retira la cazuela del fuego.",
+            "Prueba el ragú ahora que se ha reducido el caldo.",
+            "Ajusta la sazón al gusto. Calcula en total alrededor de 1 cucharadita rasa de sal fina y ½ cucharadita de pimienta negra, incluidas las pizcas que ya has añadido. Usa menos sal si el caldo ya está salado.",
+            "Deja reposar el ragú durante 15–20 minutos antes de mezclarlo con la pasta o de montar las capas de la lasaña."
+          ],
+          "wait": "Fuera del fuego",
+          "caption": "El ragú queda brillante y forma un montoncito en la cuchara."
         }
       }
     }
@@ -1408,6 +1788,9 @@
         },
         "fr": {
           "text": "Hors saison, une bonne pulpe en boîte peut donner plus de goût que des tomates fraîches. Le coulis donne une sauce plus lisse. Dans les deux cas, gardez l’oignon, l’ail et le thym et faites réduire jusqu’à épaississement."
+        },
+        "es": {
+          "text": "Fuera de temporada, una buena pulpa de tomate en conserva puede dar más sabor a la salsa que el tomate fresco. La passata le da una textura más fina. En ambos casos, mantén la cebolla, el ajo y el tomillo y reduce hasta que espese."
         }
       }
     },
@@ -1418,6 +1801,9 @@
         },
         "fr": {
           "text": "Saisissez la viande avant les légumes. Si la cocotte est trop pleine, la viande cuit à la vapeur. La croûte ramollit au fil de la cuisson, mais la sauce garde ce goût de viande rissolée."
+        },
+        "es": {
+          "text": "Dora la carne antes que las verduras. Si llenas demasiado la cazuela, se acumula vapor, así que hazlo por tandas. La costra se ablanda durante la cocción, pero el sabor tostado queda en la salsa."
         }
       }
     },
@@ -1428,6 +1814,9 @@
         },
         "fr": {
           "text": "Pour une sauce plus douce, remplacez le bœuf par le même poids de veau haché. Quelques feuilles de basilic déchirées parfument la sauce au moment de servir."
+        },
+        "es": {
+          "text": "Para un ragú más suave, sustituye la carne de vacuno por el mismo peso de carne picada de ternera. Unas hojas de albahaca troceadas a mano le van muy bien justo antes de servir."
         }
       }
     },
@@ -1438,6 +1827,9 @@
         },
         "fr": {
           "text": "Si possible, préparez la bolognaise la veille. Un peu d’eau suffit pour détendre la sauce au réchauffage."
+        },
+        "es": {
+          "text": "Prepara el ragú el día anterior si puedes. Un chorrito de agua ayuda a aligerar la salsa fría al recalentarla."
         }
       }
     }
@@ -1452,6 +1844,10 @@
       "fr": {
         "yieldAssumptions": "L’estimation porte sur la sauce seule, avec environ 1 kg de tomates préparées, jus filtré compris. Une perte d’environ 1,25 kg lors de la saisie, de la réduction et du mijotage donne environ dix portions de 200 g. Une sauce plus réduite pèse moins et apporte plus de calories aux 100 g.",
         "dataAssumptions": "Le calcul comprend toute l’huile, le beurre et le gras des viandes, 625 ml de bouillon sans sel ajouté et 6,25 g de sel. Retirer du gras réduit l’apport calorique. Les teneurs en gras et en sel dépendent surtout des viandes et du bouillon. Le calcul utilise les valeurs du paprika pour le piment d’Espelette et du thym frais pour le bouquet garni. Il inclut les herbes retirées en fin de cuisson."
+      },
+      "es": {
+        "yieldAssumptions": "La estimación solo incluye la salsa. Calcula alrededor de 1 kg de tomate preparado, incluido el jugo colado. Con una pérdida aproximada de 1,25 kg entre el dorado, la reducción y la cocción a fuego lento, salen unas diez raciones de 200 g. Una salsa más espesa pesa menos y aporta más calorías por 100 g.",
+        "dataAssumptions": "El cálculo incluye todo el aceite, la mantequilla y la grasa de la carne, 625 ml de caldo sin sal y 6,25 g de sal añadida. Si retiras grasa, el valor estimado disminuye. El contenido de grasa y sal varía según la carne picada y la marca de caldo. En el cálculo se usa pimentón en lugar de pimiento de Espelette y tomillo fresco en lugar del ramillete de hierbas. Se cuentan las hierbas aunque luego se retiren."
       }
     }
   },
@@ -1462,6 +1858,9 @@
       },
       "fr": {
         "title": "Préparation à l’avance"
+      },
+      "es": {
+        "title": "Preparación con antelación"
       }
     },
     "notes": [
@@ -1472,6 +1871,9 @@
           },
           "fr": {
             "text": "Répartissez la sauce dans des récipients peu profonds pour la refroidir rapidement. Réfrigérez-la dans les 2 h suivant la cuisson. Décongelez les portions au réfrigérateur et utilisez-les dans les 24 h après décongélation."
+          },
+          "es": {
+            "text": "Reparte la salsa en recipientes poco profundos para que se enfríe rápido. Guárdala en la nevera antes de que pasen 2 horas desde la cocción. Descongela las raciones en la nevera y consúmelas en las 24 horas siguientes a la descongelación."
           }
         }
       },
@@ -1482,6 +1884,9 @@
           },
           "fr": {
             "text": "Ne réchauffez la sauce qu’une fois. Remuez souvent jusqu’à ce qu’elle soit bien chaude et fumante à cœur. Pour des lasagnes montées avec la sauce froide, la cuisson au four compte comme réchauffage."
+          },
+          "es": {
+            "text": "Recalienta solo una vez, removiendo con frecuencia hasta que toda la salsa esté bien caliente y desprenda vapor. Si preparas una lasaña con ragú refrigerado, el horneado cuenta como recalentamiento."
           }
         }
       }
@@ -1495,6 +1900,9 @@
           },
           "fr": {
             "label": "Food Standards Agency · Réfrigération, congélation et décongélation"
+          },
+          "es": {
+            "label": "Food Standards Agency · Refrigeración, congelación y descongelación"
           }
         }
       },
@@ -1506,6 +1914,9 @@
           },
           "fr": {
             "label": "Food Standards Agency · Réchauffage des restes"
+          },
+          "es": {
+            "label": "Food Standards Agency · Cómo recalentar las sobras"
           }
         }
       }
@@ -1522,6 +1933,11 @@
         "counter": "Réfrigérez dans les 2 h suivant la cuisson.",
         "fridge": "48 h maximum entre 0 et 5 °C.",
         "freezer": "De préférence dans les 2 à 3 mois à −18 °C."
+      },
+      "es": {
+        "counter": "Refrigera antes de que pasen 2 horas desde la cocción.",
+        "fridge": "Hasta 48 horas a 0–5 °C.",
+        "freezer": "Para conservar la calidad del ragú, consúmelo en 2–3 meses si lo congelas a −18 °C."
       }
     }
   },
@@ -1535,6 +1951,10 @@
       "fr": {
         "credit": "D’après les notes de l’auteur. La concassée de tomates préparée à part s’inspire de la recette de",
         "label": "Philippe Etchebest · Les lasagnes de bœuf"
+      },
+      "es": {
+        "credit": "De las notas del autor, con el tomate concassé preparado aparte según una idea de",
+        "label": "Philippe Etchebest · Lasaña de ternera"
       }
     }
   },
@@ -1569,6 +1989,22 @@
         "Céleri",
         "Lait (beurre)",
         "Vérifiez sur l’étiquette du bouillon la présence de blé ou d’autres allergènes."
+      ]
+    },
+    "es": {
+      "title": "Ragú a la boloñesa a fuego lento",
+      "description": "Dora por tandas 1 kg de carne picada, mitad de vacuno y mitad de cerdo. Cuécela a fuego lento con un sofrito de verduras muy picadas y un tomate concassé preparado aparte. Un poco de pimiento de Espelette da un toque picante a este ragú sin vino para pasta o lasaña.",
+      "setup": [
+        "Usa una cazuela ancha de fondo grueso con tapa, un cazo, un colador fino y un bol con agua y hielo.",
+        "Usa dos cebollas medianas en total. Las cantidades por unidades y cucharadas son aproximadas.",
+        "Parte de unos 1,25 kg de tomates enteros para obtener 1 kg de pulpa y jugo. También puedes usar entre 875 g y 1 kg de pulpa de tomate en conserva o de tomate tamizado (passata) natural y empezar en el paso 5.",
+        "Usa los 25 g de concentrado doble de tomate en el paso 10, elijas el tomate que elijas.",
+        "Elige 625 ml de caldo de vacuno preparado sin vino. Comprueba el punto de sal una vez reducido el caldo."
+      ],
+      "allergens": [
+        "Apio",
+        "Leche (mantequilla)",
+        "Consulta la etiqueta del caldo para comprobar si contiene trigo u otros alérgenos."
       ]
     }
   }

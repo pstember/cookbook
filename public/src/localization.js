@@ -1,20 +1,24 @@
-export const locale = new URLSearchParams(globalThis.location?.search).get("lang") === "fr" ? "fr" : "en";
-export const ui = (english, french) => locale === "fr" ? french : english;
+export const languages = ["en", "fr", "es"];
+const requested = new URLSearchParams(globalThis.location?.search).get("lang");
+export const locale = languages.includes(requested) ? requested : "en";
+export const ui = (en, fr, es) => ({ en, fr, es })[locale];
+export const languageTag = (language = locale) => language === "en" ? "en-GB" : language;
+export const bookTitle = ui("The Little Cookbook", "Le petit livre de cuisine", "El pequeño recetario");
 
-const frenchCategories = new Map([
-  ["Main dishes", "Plats principaux"],
-  ["Sides", "Accompagnements"],
-  ["Breakfast & brunch", "Petits-déjeuners et brunchs"],
-  ["Baking basics", "Bases de pâtisserie"],
-  ["Desserts", "Desserts"],
+const categoryLabels = new Map([
+  ["Main dishes", { fr: "Plats principaux", es: "Platos principales" }],
+  ["Sides", { fr: "Accompagnements", es: "Guarniciones" }],
+  ["Breakfast & brunch", { fr: "Petits-déjeuners et brunchs", es: "Desayunos y brunch" }],
+  ["Baking basics", { fr: "Bases de pâtisserie", es: "Panadería y repostería básica" }],
+  ["Desserts", { fr: "Desserts", es: "Postres" }],
 ]);
 
 export function categoryLabel(category, language = locale) {
-  return language === "fr" ? frenchCategories.get(category) ?? category : category;
+  return categoryLabels.get(category)?.[language] ?? category;
 }
 
 export function catalogueHref(language = locale) {
-  return language === "fr" ? "./?lang=fr" : "./";
+  return language === "en" ? "./" : `./?lang=${language}`;
 }
 
 function localize(value, language) {
@@ -30,5 +34,5 @@ function localize(value, language) {
 
 export function recipeForLocale(recipe, language = locale) {
   const { $schema, schemaVersion, ...fields } = recipe;
-  return { ...localize(fields, language), lang: language === "fr" ? "fr" : "en-GB" };
+  return { ...localize(fields, language), lang: languageTag(language) };
 }

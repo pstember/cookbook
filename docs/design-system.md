@@ -20,7 +20,7 @@ Use `.wrap` as the shared page container. Hero copy uses display typography with
 
 - Use `.panel` for a cream surface with shared edges and elevation. Ingredient and method cards use the same surface styles.
 - Use `.button` on native links or buttons. Add `.jump-button` for a primary action. Use `aria-pressed` on category filter buttons to expose their selected state.
-- Use `.language-switch` for the English and French links. Mark the current language with `aria-current="page"` and use each language’s own name.
+- Use `.language-switch` for the English, French and Spanish links. Mark the current language with `aria-current="page"` and use each language’s own name.
 - Give `.text-input` controls an associated label. Use `.visually-hidden` for a label when the control and nearby context already make the purpose clear.
 - Use `.check` with native labelled checkboxes for ingredient and cooking progress. Keep print styles focused on recipe content.
 - Use the local illustration set under `public/assets/illustrations/`. Set `thumbnail` in the recipe data to use a dedicated local card illustration. Cards can also use the recipe’s hero image or a decorative category illustration.
@@ -41,4 +41,4 @@ Keep heat and wait pills with their step or option. Place each timer beside its 
 
 Use 640 × 480 WebP files for recipe heroes, thumbnails and method illustrations. Match the collection’s warm gouache and coloured-pencil style. Frame the equipment, hand position and ingredient texture that illustrate the action. Check the finished crop at phone and print sizes.
 
-Use one distinct image per numbered step. Save it as `public/assets/illustrations/steps/<recipe-id>/<step-id>.webp`. Set the step’s `illustration` to the path relative to `public/` and set `copy.en.caption` and `copy.fr.caption` in the recipe JSON. Captions describe the visible cue. The method supplies quantities, temperatures and times.
+Use one distinct image per numbered step. Save it as `public/assets/illustrations/steps/<recipe-id>/<step-id>.webp`. Set the step’s `illustration` to the path relative to `public/` and set `copy.en.caption`, `copy.fr.caption` and `copy.es.caption` in the recipe JSON. Captions describe the visible cue. The method supplies quantities, temperatures and times.

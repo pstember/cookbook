@@ -16,6 +16,10 @@
         "fr": {
           "label": "Moule",
           "value": "10 cm"
+        },
+        "es": {
+          "label": "Molde",
+          "value": "10 cm"
         }
       }
     },
@@ -28,6 +32,10 @@
         },
         "fr": {
           "label": "Cuisson",
+          "value": "20–25 min"
+        },
+        "es": {
+          "label": "Horneado",
           "value": "20–25 min"
         }
       }
@@ -43,6 +51,10 @@
         "fr": {
           "title": "Four et moule",
           "detail": "Préchauffez à 200 °C et beurrez un moule de 10 cm."
+        },
+        "es": {
+          "title": "Horno y molde",
+          "detail": "Precalienta el horno a 200 °C y engrasa un molde de 10 cm con mantequilla."
         }
       }
     },
@@ -58,6 +70,10 @@
             "fr": {
               "title": "Œuf + sucre",
               "detail": "Fouettez environ 10 min, jusqu’à ce que le mélange triple de volume."
+            },
+            "es": {
+              "title": "Huevo y azúcar",
+              "detail": "Bate unos 10 min, hasta que la mezcla triplique su volumen."
             }
           }
         },
@@ -71,6 +87,10 @@
             "fr": {
               "title": "Chocolat + beurre",
               "detail": "Faites fondre au bain-marie, puis retirez du feu."
+            },
+            "es": {
+              "title": "Chocolate y mantequilla",
+              "detail": "Fúndelos al baño maría a fuego suave y retíralos del fuego."
             }
           }
         }
@@ -83,6 +103,10 @@
         "fr": {
           "title": "Préparez deux mélanges",
           "detail": "Préparez-les séparément avant de les réunir."
+        },
+        "es": {
+          "title": "Prepara dos mezclas",
+          "detail": "Prepáralas por separado antes de unirlas."
         }
       }
     },
@@ -96,6 +120,10 @@
         "fr": {
           "title": "Assemblez, cuisez et laissez refroidir",
           "detail": "Incorporez la farine, le cacao, les cacahuètes et le chocolat fondu à l’œuf fouetté. Vérifiez la cuisson dès 20 min. Laissez refroidir avant de découper."
+        },
+        "es": {
+          "title": "Mezcla, hornea y deja enfriar",
+          "detail": "Incorpora al huevo batido la harina, el cacao, los cacahuetes y el chocolate fundido con movimientos envolventes. Comprueba la cocción a los 20 min. Deja enfriar antes de cortar."
         }
       }
     }
@@ -118,6 +146,10 @@
             "fr": {
               "name": "œuf",
               "note": "pesé sans coquille"
+            },
+            "es": {
+              "name": "huevo",
+              "note": "pesado sin cáscara"
             }
           }
         },
@@ -130,6 +162,9 @@
             },
             "fr": {
               "name": "farine"
+            },
+            "es": {
+              "name": "harina"
             }
           }
         },
@@ -142,6 +177,9 @@
             },
             "fr": {
               "name": "sucre"
+            },
+            "es": {
+              "name": "azúcar"
             }
           }
         },
@@ -154,6 +192,9 @@
             },
             "fr": {
               "name": "cacao"
+            },
+            "es": {
+              "name": "cacao en polvo"
             }
           }
         },
@@ -168,6 +209,10 @@
             "fr": {
               "name": "cacahuètes",
               "note": "ou amandes torréfiées"
+            },
+            "es": {
+              "name": "cacahuetes",
+              "note": "o almendras tostadas"
             }
           }
         },
@@ -180,6 +225,9 @@
             },
             "fr": {
               "name": "beurre"
+            },
+            "es": {
+              "name": "mantequilla"
             }
           }
         },
@@ -192,6 +240,9 @@
             },
             "fr": {
               "name": "chocolat noir"
+            },
+            "es": {
+              "name": "chocolate negro"
             }
           }
         }
@@ -202,6 +253,9 @@
         },
         "fr": {
           "title": "Pâte à brownie"
+        },
+        "es": {
+          "title": "Masa de brownie"
         }
       }
     }
@@ -229,6 +283,9 @@
             },
             "fr": {
               "label": "Vérifier le volume du mélange"
+            },
+            "es": {
+              "label": "Comprueba la mezcla batida"
             }
           }
         }
@@ -254,6 +311,16 @@
             "Fouettez l’œuf et le sucre environ 10 minutes, jusqu’à ce que le mélange soit crémeux et ait triplé de volume."
           ],
           "caption": "Soulevez le fouet pour voir le ruban épais formé par l’œuf et le sucre fouettés."
+        },
+        "es": {
+          "title": "Bate el huevo con el azúcar",
+          "timing": "Unos 10 min de batido",
+          "instructions": [
+            "Precalienta el horno a 200 °C.",
+            "Engrasa un molde de 10 cm con mantequilla.",
+            "Bate el huevo con el azúcar unos 10 minutos, hasta que la mezcla quede cremosa y triplique su volumen."
+          ],
+          "caption": "Levanta las varillas para ver cómo la mezcla de huevo y azúcar cae formando una cinta gruesa."
         }
       }
     },
@@ -286,6 +353,16 @@
             "Faites fondre le chocolat et le beurre dans le bol."
           ],
           "caption": "Mélangez le chocolat et le beurre dans le bol au-dessus de l’eau frémissante, jusqu’à ce qu’ils fondent."
+        },
+        "es": {
+          "title": "Funde el chocolate",
+          "heat": "Agua a fuego lento",
+          "tip": "Calienta el chocolate y la mantequilla solo lo necesario para fundirlos.",
+          "instructions": [
+            "Coloca un bol sobre un cazo con agua que hierva suavemente.",
+            "Funde el chocolate con la mantequilla en el bol."
+          ],
+          "caption": "Remueve el chocolate y la mantequilla en el bol al baño maría a fuego suave hasta que se fundan."
         }
       }
     },
@@ -327,6 +404,18 @@
             "Incorporez les cacahuètes concassées et le mélange de chocolat et de beurre."
           ],
           "caption": "Incorporez les cacahuètes concassées et le chocolat fondu à la pâte."
+        },
+        "es": {
+          "title": "Mezcla la masa con movimientos envolventes",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Retira del fuego el bol con el chocolate fundido.",
+            "Mezcla el chocolate y la mantequilla fundidos.",
+            "Tamiza la harina y el cacao sobre el huevo batido.",
+            "Incorpóralos con una espátula y movimientos envolventes.",
+            "Incorpora los cacahuetes picados y la mezcla de chocolate fundido con movimientos envolventes."
+          ],
+          "caption": "Incorpora los cacahuetes picados y el chocolate fundido a la masa con movimientos envolventes."
         }
       }
     },
@@ -357,6 +446,9 @@
             },
             "fr": {
               "label": "Vérifier la cuisson"
+            },
+            "es": {
+              "label": "Comprueba el brownie"
             }
           }
         }
@@ -386,6 +478,18 @@
             "Sortez le moule lorsque la pique ressort propre ou avec quelques miettes humides."
           ],
           "caption": "Versez la pâte épaisse dans le moule beurré à l’aide d’une spatule."
+        },
+        "es": {
+          "title": "Hornea el brownie",
+          "heat": "200 °C",
+          "instructions": [
+            "Usa una espátula para pasar la masa al molde engrasado con mantequilla.",
+            "Hornea a 200 °C durante 20–25 minutos.",
+            "Introduce una brocheta en el centro a los 20 minutos.",
+            "Sigue horneando si sale con restos de masa cruda.",
+            "Saca el molde cuando la brocheta salga limpia o con unas pocas migas húmedas."
+          ],
+          "caption": "Pasa la masa espesa al molde engrasado con ayuda de una espátula."
         }
       }
     },
@@ -419,6 +523,14 @@
             "Laissez le brownie refroidir complètement dans le moule avant de le découper."
           ],
           "caption": "Laissez refroidir complètement le brownie dans son moule avant de le découper."
+        },
+        "es": {
+          "title": "Deja enfriar en el molde",
+          "wait": "Hasta que se enfríe por completo",
+          "instructions": [
+            "Deja el brownie en el molde hasta que se enfríe por completo antes de cortarlo."
+          ],
+          "caption": "Deja enfriar el brownie por completo en el molde antes de cortarlo."
         }
       }
     }
@@ -433,6 +545,9 @@
           },
           "fr": {
             "label": "Conseils de King Arthur Baking"
+          },
+          "es": {
+            "label": "Recomendaciones de King Arthur Baking"
           }
         }
       },
@@ -442,6 +557,9 @@
         },
         "fr": {
           "text": "Le test à la pique et le refroidissement complet sont des repères généraux pour les brownies."
+        },
+        "es": {
+          "text": "La prueba de la brocheta y el enfriado completo son recomendaciones generales para preparar brownies."
         }
       }
     }
@@ -454,6 +572,9 @@
       },
       "fr": {
         "label": "Vidéo de la recette"
+      },
+      "es": {
+        "label": "Vídeo de la receta"
       }
     }
   },
@@ -490,6 +611,23 @@
         "Lait",
         "Cacahuètes, ou amandes en cas de substitution",
         "Vérifiez les autres allergènes éventuels sur l’emballage du chocolat noir."
+      ]
+    },
+    "es": {
+      "cookingTime": "20–25 min de horneado, más el tiempo de fundir el chocolate",
+      "restTime": "Hasta que se enfríe por completo en el molde",
+      "title": "Brownies de chocolate",
+      "description": "Un brownie pequeño de chocolate negro con cacahuetes, horneado en un molde de 10 cm.",
+      "setup": [
+        "Precalienta el horno a 200 °C.",
+        "Engrasa un molde de 10 cm con mantequilla."
+      ],
+      "allergens": [
+        "Trigo",
+        "Huevo",
+        "Leche",
+        "Cacahuetes o almendras si las usas en su lugar",
+        "Consulta la etiqueta del chocolate negro por si contiene otros alérgenos."
       ]
     }
   }
