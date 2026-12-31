@@ -19,6 +19,10 @@
             "fr": {
               "name": "coulis de tomates",
               "note": "la moitié d’une brique de 500 g"
+            },
+            "es": {
+              "name": "tomate tamizado (passata)",
+              "note": "la mitad de un envase estándar de 500 g"
             }
           }
         },
@@ -31,6 +35,9 @@
             },
             "fr": {
               "name": "jeunes pousses d’épinards"
+            },
+            "es": {
+              "name": "espinacas baby"
             }
           }
         },
@@ -47,6 +54,10 @@
             "fr": {
               "name": "gros œufs",
               "note": "pesés sans la coquille"
+            },
+            "es": {
+              "name": "huevos grandes",
+              "note": "pesados sin cáscara"
             }
           }
         },
@@ -63,6 +74,10 @@
             "fr": {
               "name": "gros œufs supplémentaires",
               "note": "ou 100 g de blancs d’œufs liquides"
+            },
+            "es": {
+              "name": "huevos grandes adicionales",
+              "note": "o 100 g de claras líquidas"
             }
           }
         },
@@ -77,6 +92,10 @@
             "fr": {
               "name": "cheddar ou feta",
               "note": "râpé ou émiettée"
+            },
+            "es": {
+              "name": "queso cheddar o feta",
+              "note": "rallado o desmenuzado"
             }
           }
         },
@@ -91,6 +110,10 @@
             "fr": {
               "name": "huile d’avocat",
               "note": "environ ½ c. à soupe"
+            },
+            "es": {
+              "name": "aceite de aguacate",
+              "note": "aprox. ½ cda."
             }
           }
         },
@@ -107,6 +130,10 @@
             "fr": {
               "name": "origan séché",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "orégano seco",
+              "unit": "cdta."
             }
           }
         },
@@ -127,6 +154,11 @@
               "name": "sel de mer et poivre noir",
               "quantity": "Au goût",
               "note": "quantité totale indicative. Commencez par en mettre peu, puis ajustez au goût"
+            },
+            "es": {
+              "name": "sal marina y pimienta negra",
+              "quantity": "Al gusto",
+              "note": "cantidad total orientativa. Empieza con menos y ajusta al gusto"
             }
           }
         }
@@ -136,6 +168,9 @@
           "title": "Frittata"
         },
         "fr": {
+          "title": "Frittata"
+        },
+        "es": {
           "title": "Frittata"
         }
       }
@@ -170,6 +205,15 @@
             "Battez le tout avec le sel et le poivre."
           ],
           "caption": "Battez les œufs avec le sel et le poivre avant de cuire les épinards."
+        },
+        "es": {
+          "title": "Bate los huevos",
+          "instructions": [
+            "Casca los cinco huevos en un bol.",
+            "Añade los dos huevos adicionales o 100 g de claras líquidas.",
+            "Bate con la sal y la pimienta."
+          ],
+          "caption": "Bate los huevos con sal y pimienta antes de cocinar las espinacas."
         }
       }
     },
@@ -210,6 +254,17 @@
           ],
           "heat": "Feu moyen",
           "caption": "Versez le coulis de tomate sur les épinards juste tombés."
+        },
+        "es": {
+          "title": "Cocina la base de espinacas y tomate",
+          "instructions": [
+            "Calienta el aceite a fuego medio en la sartén apta para horno.",
+            "Saltea las espinacas en el aceite durante 2 minutos para que pierdan volumen.",
+            "Añade el tomate tamizado y el orégano.",
+            "Cocina 2 minutos más, hasta que la salsa burbujee."
+          ],
+          "heat": "Fuego medio",
+          "caption": "Vierte el tomate tamizado sobre las espinacas ya rehogadas."
         }
       }
     },
@@ -240,6 +295,9 @@
             },
             "fr": {
               "label": "Vérifier les bords"
+            },
+            "es": {
+              "label": "Comprueba los bordes"
             }
           }
         }
@@ -265,6 +323,16 @@
           ],
           "heat": "Feu moyen",
           "caption": "Versez les œufs battus et mélangez-les délicatement à la sauce frémissante."
+        },
+        "es": {
+          "title": "Cuaja los bordes al fuego",
+          "instructions": [
+            "Vierte los huevos batidos sobre la mezcla burbujeante de tomate y espinacas.",
+            "Remueve suavemente en círculos con una espátula.",
+            "Cocina sin mover durante 4–5 minutos, hasta que cuajen los bordes."
+          ],
+          "heat": "Fuego medio",
+          "caption": "Vierte los huevos batidos y mézclalos con la salsa burbujeante con movimientos circulares suaves."
         }
       }
     },
@@ -296,6 +364,9 @@
             },
             "fr": {
               "label": "Vérifier la cuisson de la frittata"
+            },
+            "es": {
+              "label": "Comprueba la frittata"
             }
           }
         }
@@ -323,6 +394,17 @@
           ],
           "heat": "Gril moyen à fort · environ 200 °C",
           "caption": "Vérifiez que la frittata sortie du gril atteint 71 °C (160 °F) à cœur."
+        },
+        "es": {
+          "title": "Gratina la frittata",
+          "instructions": [
+            "Reparte el queso sobre la frittata.",
+            "Pon la sartén bajo el gratinador precalentado durante 4–5 minutos, hasta que la frittata se hinche y cuaje.",
+            "Comprueba con un termómetro de cocina que el centro alcance los 71 °C (160 °F).",
+            "Sigue gratinando si el centro está por debajo de esa temperatura."
+          ],
+          "heat": "Gratinador a potencia media-alta · unos 200 °C",
+          "caption": "Comprueba que el centro de la frittata gratinada alcance los 71 °C (160 °F)."
         }
       }
     },
@@ -361,6 +443,16 @@
           ],
           "heat": "Hors du feu",
           "caption": "Découpez la frittata cuite en parts ou en lanières."
+        },
+        "es": {
+          "title": "Corta la frittata",
+          "instructions": [
+            "Retira la sartén del gratinador.",
+            "Corta la frittata en porciones triangulares.",
+            "Corta la ración infantil en tiras fáciles de agarrar."
+          ],
+          "heat": "Fuera del fuego",
+          "caption": "Corta la frittata cuajada en porciones triangulares o en tiras."
         }
       }
     }
@@ -373,6 +465,9 @@
         },
         "fr": {
           "text": "Si vous avez préparé le mijoté de poulet et de haricots blancs, utilisez ici la demi-brique de coulis restante."
+        },
+        "es": {
+          "text": "Si has preparado el guiso de pollo con judiones, aprovecha aquí el medio envase de tomate tamizado que te queda."
         }
       }
     }
@@ -391,6 +486,9 @@
           },
           "fr": {
             "text": "Avant de découper la frittata, vérifiez qu’elle atteint 71 °C (160 °F) à cœur à l’aide d’un thermomètre de cuisine."
+          },
+          "es": {
+            "text": "Antes de cortar, comprueba con un termómetro de cocina que el centro alcance los 71 °C (160 °F)."
           }
         }
       }
@@ -404,6 +502,9 @@
           },
           "fr": {
             "label": "FoodSafety.gov · Températures de cuisson"
+          },
+          "es": {
+            "label": "Temperaturas de cocción de FoodSafety.gov"
           }
         }
       }
@@ -414,6 +515,9 @@
       },
       "fr": {
         "title": "Vérifier la cuisson à cœur"
+      },
+      "es": {
+        "title": "Comprueba el centro"
       }
     }
   },
@@ -442,6 +546,19 @@
       "allergens": [
         "Œufs",
         "Lait"
+      ]
+    },
+    "es": {
+      "title": "Frittata de tomate y espinacas al estilo español",
+      "cookingTime": "12–14 min, o más si el centro no llega a 71 °C",
+      "description": "Una frittata de tomate y espinacas para aprovechar el tomate tamizado que sobra del guiso de pollo con judiones.",
+      "servings": "2 raciones de adulto y 1 de niño pequeño",
+      "setup": [
+        "Precalienta el gratinador a potencia media-alta, unos 200 °C. Usa una sartén apta para horno."
+      ],
+      "allergens": [
+        "Huevos",
+        "Leche"
       ]
     }
   }

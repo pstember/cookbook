@@ -16,6 +16,10 @@
         "fr": {
           "label": "Réfrigération",
           "value": "2–4 h"
+        },
+        "es": {
+          "label": "Refrigeración",
+          "value": "2–4 h"
         }
       }
     }
@@ -36,6 +40,9 @@
             },
             "fr": {
               "name": "d’eau"
+            },
+            "es": {
+              "name": "agua"
             }
           }
         },
@@ -48,6 +55,9 @@
             },
             "fr": {
               "name": "de sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar granulado"
             }
           }
         },
@@ -62,6 +72,10 @@
             "fr": {
               "name": "de fraises fraîches",
               "note": "coupées en quartiers"
+            },
+            "es": {
+              "name": "fresas frescas",
+              "note": "cortadas en cuartos"
             }
           }
         },
@@ -74,6 +88,9 @@
             },
             "fr": {
               "name": "de framboises fraîches"
+            },
+            "es": {
+              "name": "frambuesas frescas"
             }
           }
         },
@@ -86,6 +103,9 @@
             },
             "fr": {
               "name": "de myrtilles fraîches"
+            },
+            "es": {
+              "name": "arándanos frescos"
             }
           }
         },
@@ -105,6 +125,11 @@
               "name": "de crème de cassis",
               "unit": "c. à soupe",
               "note": "facultatif. Le poids varie selon la marque"
+            },
+            "es": {
+              "name": "licor de grosella negra (crème de cassis)",
+              "unit": "cda.",
+              "note": "opcional. El peso varía según la marca"
             }
           }
         }
@@ -115,6 +140,9 @@
         },
         "fr": {
           "title": "Fruits rouges et sirop"
+        },
+        "es": {
+          "title": "Frutos rojos y almíbar"
         }
       }
     },
@@ -133,6 +161,9 @@
             },
             "fr": {
               "name": "de crème liquide entière"
+            },
+            "es": {
+              "name": "nata para montar"
             }
           }
         },
@@ -145,6 +176,9 @@
             },
             "fr": {
               "name": "de sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar granulado"
             }
           }
         },
@@ -161,6 +195,10 @@
             "fr": {
               "name": "d’extrait de vanille",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "extracto de vainilla",
+              "unit": "cdta."
             }
           }
         },
@@ -175,6 +213,10 @@
             "fr": {
               "name": "de mascarpone",
               "note": "à température ambiante"
+            },
+            "es": {
+              "name": "mascarpone",
+              "note": "a temperatura ambiente"
             }
           }
         }
@@ -185,6 +227,9 @@
         },
         "fr": {
           "title": "Crème au mascarpone"
+        },
+        "es": {
+          "title": "Crema de mascarpone"
         }
       }
     },
@@ -209,6 +254,11 @@
               "name": "de biscuits à la cuillère",
               "unit": "paquet",
               "note": "ou boudoirs (savoiardi). Le poids des paquets varie. Prévoyez environ 28 biscuits"
+            },
+            "es": {
+              "name": "bizcochos de soletilla",
+              "unit": "paquete",
+              "note": "tipo savoiardi o ladyfingers. El tamaño del paquete varía. Calcula unos 28 bizcochos"
             }
           }
         },
@@ -224,6 +274,10 @@
             "fr": {
               "name": "de sucre glace",
               "note": "quantité indicative pour saupoudrer. La recette d’origine ne précise pas de quantité"
+            },
+            "es": {
+              "name": "azúcar glas",
+              "note": "cantidad orientativa para espolvorear. La receta original no indica la cantidad"
             }
           }
         },
@@ -239,6 +293,10 @@
             "fr": {
               "name": "d’amandes effilées grillées",
               "note": "quantité indicative pour la garniture. La recette d’origine ne précise pas de quantité"
+            },
+            "es": {
+              "name": "bastoncitos de almendra tostada",
+              "note": "cantidad orientativa para decorar. La receta original no indica la cantidad"
             }
           }
         },
@@ -254,6 +312,10 @@
             "fr": {
               "name": "de fruits rouges supplémentaires",
               "note": "quantité indicative pour la garniture. La recette d’origine ne précise pas de quantité"
+            },
+            "es": {
+              "name": "más frutos rojos",
+              "note": "cantidad orientativa para decorar. La receta original no indica la cantidad"
             }
           }
         }
@@ -264,6 +326,9 @@
         },
         "fr": {
           "title": "Montage"
+        },
+        "es": {
+          "title": "Montaje"
         }
       }
     }
@@ -275,6 +340,9 @@
       },
       "fr": {
         "fridge": "Couvrez les restes et conservez-les au réfrigérateur pendant un jour au maximum."
+      },
+      "es": {
+        "fridge": "Guarda las sobras tapadas en la nevera un día como máximo."
       }
     }
   },
@@ -304,6 +372,14 @@
             "Faites chauffer jusqu’à dissolution du sucre."
           ],
           "caption": "Faites chauffer le sucre et l’eau jusqu’à dissolution du sucre."
+        },
+        "es": {
+          "title": "Disuelve el azúcar del almíbar",
+          "instructions": [
+            "Mezcla el agua y el azúcar del almíbar en un cazo.",
+            "Calienta hasta que se disuelva el azúcar."
+          ],
+          "caption": "Calienta juntos el azúcar y el agua hasta que el azúcar se disuelva."
         }
       }
     },
@@ -333,6 +409,9 @@
             },
             "fr": {
               "label": "Égoutter les fruits"
+            },
+            "es": {
+              "label": "Escurre los frutos rojos"
             }
           }
         }
@@ -364,6 +443,19 @@
             "Incorporez la crème de cassis au sirop si vous en utilisez."
           ],
           "caption": "Filtrez les fruits infusés au-dessus d’un bol pour récupérer le sirop."
+        },
+        "es": {
+          "title": "Deja reposar la fruta y escúrrela",
+          "heat": "Fuera del fuego",
+          "wait": "10 min",
+          "instructions": [
+            "Retira el cazo del fuego.",
+            "Añade las fresas, las frambuesas y los arándanos.",
+            "Deja reposar los frutos rojos en el almíbar durante 10 minutos.",
+            "Escurre la fruta en un colador sobre un bol para recoger el almíbar.",
+            "Incorpora al almíbar el licor de grosella negra si lo usas."
+          ],
+          "caption": "Escurre los frutos rojos tras el reposo sobre un bol para recoger el almíbar."
         }
       }
     },
@@ -396,6 +488,15 @@
             "Fouettez juste assez pour que la crème forme des pics fermes."
           ],
           "caption": "Arrêtez de fouetter quand la crème au mascarpone forme une pointe qui tient droite."
+        },
+        "es": {
+          "title": "Monta la crema de mascarpone",
+          "instructions": [
+            "Monta la nata con el azúcar y la vainilla hasta que forme picos suaves.",
+            "Añade el mascarpone.",
+            "Bate solo hasta que la crema forme picos firmes."
+          ],
+          "caption": "Deja de batir cuando la crema de mascarpone forme un pico que se mantenga erguido."
         }
       }
     },
@@ -431,6 +532,15 @@
           ],
           "tip": "La recette d’origine compte environ 14 biscuits par couche. Un trempage bref les garde entiers.",
           "caption": "Trempez brièvement chaque biscuit à la cuillère dans le sirop avant de le déposer dans le plat."
+        },
+        "es": {
+          "title": "Coloca los bizcochos en la fuente",
+          "instructions": [
+            "Sumerge un instante en el almíbar la mitad de los bizcochos, de uno en uno.",
+            "Colócalos en una sola capa en una fuente cuadrada de 20 cm de lado."
+          ],
+          "tip": "La receta original usa unos 14 bizcochos por capa. Sumérgelos solo un instante para que no se rompan.",
+          "caption": "Sumerge un instante cada bizcocho en el almíbar de frutos rojos antes de colocarlo en la fuente."
         }
       }
     },
@@ -476,6 +586,18 @@
             "Étalez le reste de crème sur les fruits."
           ],
           "caption": "Étalez la crème au mascarpone sur les fruits, puis répétez les couches de biscuits, de fruits et de crème."
+        },
+        "es": {
+          "title": "Monta las capas de fruta y crema",
+          "instructions": [
+            "Reparte la mitad de los frutos rojos escurridos sobre los bizcochos.",
+            "Cubre la fruta con la mitad de la crema de mascarpone.",
+            "Sumerge un instante los bizcochos restantes en el almíbar.",
+            "Coloca los bizcochos mojados sobre la crema.",
+            "Cubre los bizcochos con el resto de los frutos rojos.",
+            "Extiende la crema restante sobre la fruta."
+          ],
+          "caption": "Extiende la crema de mascarpone sobre la fruta y repite las capas de bizcochos, fruta y crema."
         }
       }
     },
@@ -510,6 +632,9 @@
             },
             "fr": {
               "label": "Vérifier le tiramisu réfrigéré"
+            },
+            "es": {
+              "label": "Comprueba el tiramisú frío"
             }
           }
         }
@@ -533,6 +658,15 @@
             "Réfrigérez 2 à 4 heures avant de garnir."
           ],
           "caption": "Couvrez le tiramisu et placez le plat au réfrigérateur."
+        },
+        "es": {
+          "title": "Enfría el tiramisú",
+          "wait": "2–4 h",
+          "instructions": [
+            "Tapa la fuente.",
+            "Deja el tiramisú en la nevera durante 2–4 horas antes de decorarlo."
+          ],
+          "caption": "Tapa el tiramisú ya montado y mete la fuente en la nevera."
         }
       }
     },
@@ -573,6 +707,14 @@
             "Parsemez le dessus d’amandes grillées et de fruits rouges supplémentaires."
           ],
           "caption": "Parsemez le sucre glace d’amandes effilées grillées et de fruits rouges frais juste avant de servir."
+        },
+        "es": {
+          "title": "Decora justo antes de servir",
+          "instructions": [
+            "Espolvorea el tiramisú frío con azúcar glas.",
+            "Reparte por encima las almendras tostadas y los frutos rojos que reservaste para decorar."
+          ],
+          "caption": "Reparte los bastoncitos de almendra tostada y los frutos rojos frescos sobre el azúcar glas justo antes de servir."
         }
       }
     }
@@ -587,6 +729,10 @@
       "fr": {
         "label": "Bigger Bolder Baking, par Gemma Stafford",
         "credit": "Recette adaptée de"
+      },
+      "es": {
+        "label": "Bigger Bolder Baking de Gemma Stafford",
+        "credit": "Receta adaptada de"
       }
     }
   },
@@ -617,6 +763,20 @@
         "Lait",
         "Blé (gluten) et œuf dans les biscuits à la cuillère (vérifiez l’étiquette)",
         "Amandes"
+      ]
+    },
+    "es": {
+      "title": "Tiramisú de frutos rojos",
+      "totalTime": "Unas 4 h 10 min con 4 h de refrigeración",
+      "restTime": "10 min de reposo en almíbar y después 2–4 h en la nevera",
+      "description": "Capas de bizcochos de soletilla bañados en almíbar de frutos rojos, fruta fresca y crema montada de mascarpone.",
+      "setup": [
+        "Usa una fuente cuadrada de 20 cm de lado y calcula unos 14 bizcochos de soletilla por capa."
+      ],
+      "allergens": [
+        "Leche",
+        "Trigo (gluten) y huevo en los bizcochos de soletilla (consulta el envase)",
+        "Almendras"
       ]
     }
   }

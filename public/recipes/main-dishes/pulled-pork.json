@@ -16,6 +16,10 @@
         "fr": {
           "label": "Cuisson et repos",
           "value": "Environ 7 h 40, hors préparation"
+        },
+        "es": {
+          "label": "Cocción y reposo",
+          "value": "Unas 7 h 40 min, más la preparación"
         }
       }
     },
@@ -30,6 +34,10 @@
         "fr": {
           "label": "Cuisson",
           "value": "Environ 7 h"
+        },
+        "es": {
+          "label": "Cocción",
+          "value": "Unas 7 h"
         }
       }
     },
@@ -43,6 +51,10 @@
         },
         "fr": {
           "label": "Repos",
+          "value": "40 min"
+        },
+        "es": {
+          "label": "Reposo",
           "value": "40 min"
         }
       }
@@ -67,6 +79,10 @@
             "fr": {
               "name": "épaule de porc",
               "note": "poids conseillé, les notes d’origine ne précisant pas la taille de la pièce"
+            },
+            "es": {
+              "name": "paleta de cerdo",
+              "note": "peso orientativo de la pieza, ya que las notas originales no indicaban el peso"
             }
           }
         },
@@ -85,6 +101,10 @@
             "fr": {
               "name": "vinaigre de cidre",
               "note": "quantité totale indicative pour vaporiser et pour la papillote. Utilisez-en au besoin"
+            },
+            "es": {
+              "name": "vinagre de manzana",
+              "note": "cantidad total orientativa para pulverizar sobre la carne y añadir al envolverla. Usa lo que necesites"
             }
           }
         },
@@ -103,6 +123,10 @@
             "fr": {
               "name": "miel",
               "note": "quantité indicative, à doser au goût pour la papillote"
+            },
+            "es": {
+              "name": "miel",
+              "note": "cantidad orientativa, añade al gusto al envolver la carne"
             }
           }
         }
@@ -113,6 +137,9 @@
         },
         "fr": {
           "title": "Porc"
+        },
+        "es": {
+          "title": "Cerdo"
         }
       }
     },
@@ -128,6 +155,9 @@
             },
             "fr": {
               "name": "paprika"
+            },
+            "es": {
+              "name": "pimentón"
             }
           }
         },
@@ -140,6 +170,9 @@
             },
             "fr": {
               "name": "cassonade foncée"
+            },
+            "es": {
+              "name": "azúcar moreno oscuro"
             }
           }
         },
@@ -152,6 +185,9 @@
             },
             "fr": {
               "name": "sel casher"
+            },
+            "es": {
+              "name": "sal kosher"
             }
           }
         },
@@ -168,6 +204,10 @@
             "fr": {
               "name": "moutarde en poudre",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "mostaza molida",
+              "unit": "cdta."
             }
           }
         },
@@ -180,6 +220,9 @@
             },
             "fr": {
               "name": "poivre noir fraîchement moulu"
+            },
+            "es": {
+              "name": "pimienta negra recién molida"
             }
           }
         },
@@ -192,6 +235,9 @@
             },
             "fr": {
               "name": "flocons de chipotle"
+            },
+            "es": {
+              "name": "copos de chile chipotle"
             }
           }
         },
@@ -204,6 +250,9 @@
             },
             "fr": {
               "name": "origan séché"
+            },
+            "es": {
+              "name": "orégano seco"
             }
           }
         },
@@ -216,6 +265,9 @@
             },
             "fr": {
               "name": "ail granulé"
+            },
+            "es": {
+              "name": "ajo granulado"
             }
           }
         },
@@ -228,6 +280,9 @@
             },
             "fr": {
               "name": "oignon granulé"
+            },
+            "es": {
+              "name": "cebolla granulada"
             }
           }
         }
@@ -238,6 +293,9 @@
         },
         "fr": {
           "title": "Mélange d’épices"
+        },
+        "es": {
+          "title": "Adobo seco"
         }
       }
     }
@@ -253,6 +311,11 @@
         "counter": "Réfrigérez dans les 2 heures suivant la cuisson.",
         "fridge": "48 heures entre 0 et 5 °C.",
         "freezer": "2 à 6 mois pour le porc cuit à −18 °C ou moins, pour une qualité optimale."
+      },
+      "es": {
+        "counter": "Refrigera antes de que pasen 2 horas desde la cocción.",
+        "fridge": "48 horas a 0–5 °C.",
+        "freezer": "Para conservar la calidad del cerdo cocinado, consúmelo en 2–6 meses si lo congelas a −18 °C o menos."
       }
     }
   },
@@ -263,6 +326,9 @@
       },
       "fr": {
         "label": "Carnet de recettes de l’auteur"
+      },
+      "es": {
+        "label": "Notas del recetario del autor"
       }
     }
   },
@@ -304,6 +370,16 @@
             "Pressez les épices sur toutes les faces de l’épaule pour la recouvrir uniformément."
           ],
           "caption": "Pressez le mélange au paprika sur toutes les faces de l’épaule avant de la mettre au barbecue."
+        },
+        "es": {
+          "title": "Sazona la paleta",
+          "instructions": [
+            "Prepara la barbacoa para cocinar con calor indirecto a 135 °C (275 °F).",
+            "Empieza a cerrar poco a poco las rejillas de ventilación cuando el interior de la barbacoa supere los 93 °C (200 °F).",
+            "Mezcla los ingredientes del adobo seco mientras se calienta la barbacoa.",
+            "Reparte el adobo por todos los lados de la pieza y presiona para que se adhiera por igual."
+          ],
+          "caption": "Presiona el adobo de pimentón contra toda la superficie de la paleta antes de ponerla en la barbacoa."
         }
       }
     },
@@ -355,6 +431,21 @@
             "Poursuivez la cuisson jusqu’à environ 71 °C (160 °F) à cœur."
           ],
           "caption": "Vaporisez du vinaigre de cidre sur le porc pendant que la croûte fonce."
+        },
+        "es": {
+          "title": "Asa la paleta en la barbacoa",
+          "heat": "Barbacoa con calor indirecto a 135 °C (275 °F)",
+          "wait": "1–2 h antes de pulverizar por primera vez",
+          "timing": "Primera comprobación de la temperatura hacia las 4 h",
+          "instructions": [
+            "Coloca la paleta en la zona de calor indirecto.",
+            "Déjala sin tocar durante las primeras 1–2 horas.",
+            "Pulveriza vinagre de manzana sobre la superficie.",
+            "Repite la pulverización cada 45–60 minutos.",
+            "Empieza a comprobar la temperatura del centro con una sonda unas 4 horas después de poner la paleta en la barbacoa.",
+            "Asa la paleta hasta que el centro alcance unos 71 °C (160 °F)."
+          ],
+          "caption": "Pulveriza vinagre de manzana sobre la paleta a medida que se oscurezca la costra."
         }
       }
     },
@@ -397,6 +488,16 @@
             "Refermez bien le papier aluminium autour de l’épaule."
           ],
           "caption": "Ajoutez un dernier trait de vinaigre et un peu de miel, puis repliez le papier aluminium autour du rôti."
+        },
+        "es": {
+          "title": "Envuelve la paleta con vinagre y miel",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Pasa la paleta a una hoja de papel de aluminio.",
+            "Añade un último chorrito de vinagre y un poco de miel.",
+            "Envuelve la paleta ajustando bien el papel de aluminio."
+          ],
+          "caption": "Añade el último chorrito de vinagre y un poco de miel. Ciñe bien el papel de aluminio a la pieza."
         }
       }
     },
@@ -443,6 +544,18 @@
             "Prolongez la cuisson jusqu’à ce que la sonde s’enfonce presque sans résistance."
           ],
           "caption": "À environ 96 °C (205 °F) à cœur, la sonde doit s’enfoncer facilement dans la viande."
+        },
+        "es": {
+          "title": "Asa hasta que la sonda entre con facilidad",
+          "heat": "Barbacoa con calor indirecto a 135 °C (275 °F)",
+          "timing": "Unas 7 h de cocción en total",
+          "instructions": [
+            "Devuelve la paleta envuelta a la barbacoa.",
+            "Comprueba la temperatura del centro con una sonda.",
+            "Cuando alcance unos 96 °C (205 °F), introduce la sonda en la carne para comprobar la textura.",
+            "Sigue asando hasta que la sonda se deslice en la carne sin apenas resistencia."
+          ],
+          "caption": "Cuando el centro alcance unos 96 °C (205 °F), la sonda debería entrar en la carne con facilidad."
         }
       }
     },
@@ -478,6 +591,9 @@
             },
             "fr": {
               "label": "Laisser échapper la vapeur"
+            },
+            "es": {
+              "label": "Abre el papel de aluminio"
             }
           }
         },
@@ -490,6 +606,9 @@
             },
             "fr": {
               "label": "Laisser reposer le porc"
+            },
+            "es": {
+              "label": "Deja reposar la carne"
             }
           }
         }
@@ -519,6 +638,18 @@
             "Laissez reposer 30 minutes avant d’effilocher."
           ],
           "caption": "Ouvrez le papier aluminium pour laisser échapper la vapeur avant de recouvrir le porc pour le repos."
+        },
+        "es": {
+          "title": "Deja salir el vapor y deja reposar la carne",
+          "heat": "Fuera del fuego",
+          "wait": "10 min destapada + 30 min tapada",
+          "instructions": [
+            "Retira la paleta de la barbacoa.",
+            "Abre el papel de aluminio durante 10 minutos para que salga el vapor.",
+            "Vuelve a cubrir la paleta.",
+            "Deja reposar la carne durante 30 minutos antes de desmenuzarla."
+          ],
+          "caption": "Abre el papel de aluminio para que salga el vapor antes de volver a cubrir la paleta para el reposo."
         }
       }
     },
@@ -555,6 +686,13 @@
             "Effilochez l’épaule reposée à l’aide de deux fourchettes."
           ],
           "caption": "Après le repos, effilochez la viande tendre avec deux fourchettes."
+        },
+        "es": {
+          "title": "Desmenuza la carne",
+          "instructions": [
+            "Separa la carne de la paleta en hebras con dos tenedores tras el reposo."
+          ],
+          "caption": "Una vez que haya reposado, desmenuza la carne tierna con dos tenedores."
         }
       }
     }
@@ -567,6 +705,9 @@
         },
         "fr": {
           "text": "La durée de cuisson varie selon la taille de la pièce et la régularité de la température du barbecue."
+        },
+        "es": {
+          "text": "El tiempo de cocción varía según el tamaño de la pieza y la estabilidad de la temperatura de la barbacoa."
         }
       }
     },
@@ -579,6 +720,9 @@
           },
           "fr": {
             "label": "Food Standards Agency · Conservation des restes"
+          },
+          "es": {
+            "label": "Food Standards Agency · Refrigeración de las sobras"
           }
         }
       },
@@ -588,6 +732,9 @@
         },
         "fr": {
           "text": "Répartissez les restes en petites portions pour les refroidir. Réfrigérez-les dans les 2 heures suivant la cuisson."
+        },
+        "es": {
+          "text": "Enfría las sobras en porciones pequeñas. Refrigéralas antes de que pasen 2 horas desde la cocción."
         }
       }
     },
@@ -600,6 +747,9 @@
           },
           "fr": {
             "label": "FoodSafety.gov · Conservation au froid"
+          },
+          "es": {
+            "label": "FoodSafety.gov · Tabla de conservación de alimentos en frío"
           }
         }
       },
@@ -609,6 +759,9 @@
         },
         "fr": {
           "text": "La durée au congélateur correspond à la qualité du plat cuit."
+        },
+        "es": {
+          "text": "El tiempo de congelación es orientativo y se refiere a la calidad del plato cocinado."
         }
       }
     }
@@ -634,6 +787,17 @@
       ],
       "allergens": [
         "Moutarde"
+      ]
+    },
+    "es": {
+      "title": "Cerdo desmenuzado a la barbacoa",
+      "description": "Cerdo asado a fuego lento con un adobo seco de pimentón de sabor ahumado, vinagre de manzana y un poco de miel.",
+      "setup": [
+        "Prepara la barbacoa para cocinar con calor indirecto a 135 °C (275 °F).",
+        "Cuando el interior supere los 93 °C (200 °F), empieza a cerrar poco a poco las rejillas de ventilación para que la temperatura no suba más de lo previsto."
+      ],
+      "allergens": [
+        "Mostaza"
       ]
     }
   }

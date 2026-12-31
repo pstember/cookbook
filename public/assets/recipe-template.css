@@ -175,6 +175,7 @@
   .recipe-chart { min-width: 0; font-size: 7.5pt; line-height: 1.16; }
   .recipe-chart thead th { font-size: 7pt; background: var(--category-wash); color: var(--category-ink); }
   .recipe-chart :is(th,td) { padding: 2pt 3pt; border-color: #b8ada6; }
+  .recipe-chart:has(thead th:nth-child(10)) :is(th,td) { padding-inline: 1pt; font-size: 7pt; }
   .recipe-chart .component-start:not(:first-child) > * { border-top: 1.25pt solid var(--category-ink); }
   .recipe-chart .chart-group { background: var(--category-wash); color: var(--category-ink); }
   .chart-amount, .chart-ingredient, .chart-action { background: #fff; }
@@ -222,4 +223,6 @@
   .allergen-list { margin: 3pt 0; }
   .allergen-list li, .storage-list > div { padding: 2pt 5pt; }
   .storage-list { margin: 0; }
+  #allergens, #storage { break-inside: avoid; break-after: avoid; }
+  #recipe-source { break-inside: avoid; }
 }

@@ -15,6 +15,10 @@
         "fr": {
           "label": "Diamètre du moule",
           "value": "10 cm"
+        },
+        "es": {
+          "label": "Diámetro del molde",
+          "value": "10 cm"
         }
       }
     },
@@ -28,6 +32,10 @@
         "fr": {
           "label": "Cuisson",
           "value": "15 à 18 min"
+        },
+        "es": {
+          "label": "Horneado",
+          "value": "15–18 min"
         }
       }
     },
@@ -41,6 +49,10 @@
         "fr": {
           "label": "Repos de la ganache au frais",
           "value": "Au moins 30 min"
+        },
+        "es": {
+          "label": "Refrigeración del relleno",
+          "value": "Al menos 30 min"
         }
       }
     }
@@ -68,6 +80,10 @@
             "fr": {
               "name": "gros œuf",
               "note": "à température ambiante, pesé sans coquille"
+            },
+            "es": {
+              "name": "huevo grande",
+              "note": "a temperatura ambiente, pesado sin cáscara"
             }
           }
         },
@@ -80,6 +96,9 @@
             },
             "fr": {
               "name": "sucre en poudre fin"
+            },
+            "es": {
+              "name": "azúcar extrafino"
             }
           }
         },
@@ -94,6 +113,10 @@
             "fr": {
               "name": "farine de blé",
               "note": "tamisée"
+            },
+            "es": {
+              "name": "harina de trigo común",
+              "note": "tamizada"
             }
           }
         },
@@ -108,6 +131,10 @@
             "fr": {
               "name": "beurre doux",
               "note": "fondu et refroidi"
+            },
+            "es": {
+              "name": "mantequilla sin sal",
+              "note": "derretida y enfriada"
             }
           }
         },
@@ -124,6 +151,10 @@
             "fr": {
               "name": "extrait de vanille",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "extracto de vainilla",
+              "unit": "cdta."
             }
           }
         }
@@ -134,6 +165,9 @@
         },
         "fr": {
           "title": "Génoise"
+        },
+        "es": {
+          "title": "Bizcocho genovés"
         }
       }
     },
@@ -154,6 +188,10 @@
             "fr": {
               "name": "sucre blanc",
               "unit": "c. à soupe"
+            },
+            "es": {
+              "name": "azúcar blanco",
+              "unit": "cda."
             }
           }
         },
@@ -170,6 +208,10 @@
             "fr": {
               "name": "eau chaude",
               "unit": "c. à soupe"
+            },
+            "es": {
+              "name": "agua caliente",
+              "unit": "cda."
             }
           }
         }
@@ -180,6 +222,9 @@
         },
         "fr": {
           "title": "Sirop de sucre"
+        },
+        "es": {
+          "title": "Almíbar"
         }
       }
     },
@@ -196,6 +241,9 @@
             },
             "fr": {
               "name": "Nutella"
+            },
+            "es": {
+              "name": "Nutella"
             }
           }
         },
@@ -211,6 +259,9 @@
             },
             "fr": {
               "name": "crème double"
+            },
+            "es": {
+              "name": "nata doble"
             }
           }
         }
@@ -221,6 +272,9 @@
         },
         "fr": {
           "title": "Ganache montée"
+        },
+        "es": {
+          "title": "Ganache montada"
         }
       }
     },
@@ -239,6 +293,10 @@
             "fr": {
               "name": "mascarpone ou fromage frais entier",
               "note": "bien froid"
+            },
+            "es": {
+              "name": "mascarpone o queso crema entero",
+              "note": "frío"
             }
           }
         },
@@ -250,6 +308,9 @@
               "name": "Nutella"
             },
             "fr": {
+              "name": "Nutella"
+            },
+            "es": {
               "name": "Nutella"
             }
           }
@@ -269,6 +330,10 @@
             "fr": {
               "name": "sel marin ou noisettes concassées",
               "note": "décoration facultative, environ 0,4 g de sel marin ou 5 g de noisettes concassées"
+            },
+            "es": {
+              "name": "sal marina o avellanas picadas",
+              "note": "decoración opcional, unos 0,4 g de sal marina o 5 g de avellanas picadas"
             }
           }
         }
@@ -279,6 +344,9 @@
         },
         "fr": {
           "title": "Glaçage et décoration"
+        },
+        "es": {
+          "title": "Cobertura y decoración"
         }
       }
     }
@@ -290,6 +358,9 @@
       },
       "fr": {
         "fridge": "Gardez le gâteau terminé au réfrigérateur. Durée de conservation non testée."
+      },
+      "es": {
+        "fridge": "Guarda la tarta terminada en la nevera. No se ha comprobado cuánto tiempo se conserva."
       }
     }
   },
@@ -300,6 +371,9 @@
       },
       "fr": {
         "label": "Le carnet de recettes de l’auteur"
+      },
+      "es": {
+        "label": "El recetario del autor"
       }
     }
   },
@@ -328,6 +402,14 @@
             "Chauffez la crème dans une petite casserole jusqu’aux premiers frémissements."
           ],
           "caption": "Chauffez la crème jusqu’à l’apparition des premières petites bulles."
+        },
+        "es": {
+          "title": "Calienta la nata",
+          "heat": "Hasta que empiece a hervir",
+          "instructions": [
+            "Calienta la nata en un cazo pequeño hasta que empiece a hervir suavemente."
+          ],
+          "caption": "Calienta la nata justo hasta que empiecen a formarse pequeñas burbujas."
         }
       }
     },
@@ -358,6 +440,15 @@
             "Remuez jusqu’à obtenir une ganache lisse et brillante."
           ],
           "caption": "Versez la crème chaude sur le Nutella, puis remuez jusqu’à obtenir une ganache lisse et brillante."
+        },
+        "es": {
+          "title": "Mezcla la ganache",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Vierte la nata caliente sobre la Nutella en un bol.",
+            "Remueve hasta que la mezcla esté lisa y brillante."
+          ],
+          "caption": "Vierte la nata caliente sobre la Nutella y remueve hasta que la mezcla esté lisa y brillante."
         }
       }
     },
@@ -384,6 +475,9 @@
             },
             "fr": {
               "label": "Vérifier la ganache froide"
+            },
+            "es": {
+              "label": "Comprueba que la ganache esté fría"
             }
           }
         }
@@ -407,6 +501,15 @@
             "Réfrigérez la ganache pendant au moins 30 minutes avant de la fouetter."
           ],
           "caption": "Mettez la ganache au réfrigérateur avant de la monter."
+        },
+        "es": {
+          "title": "Enfría la ganache",
+          "wait": "Al menos 30 min en la nevera",
+          "tip": "Empieza a preparar el bizcocho mientras se enfría la ganache.",
+          "instructions": [
+            "Deja la ganache en la nevera al menos 30 minutos antes de montarla."
+          ],
+          "caption": "Una vez mezclada, enfría la ganache en la nevera antes de montarla."
         }
       }
     },
@@ -448,6 +551,18 @@
             "Fouettez l’œuf et le sucre fin dans un bol au-dessus d’une eau frémissante pendant environ 2 minutes, jusqu’à ce que le mélange soit tiède."
           ],
           "caption": "Fouettez l’œuf entier et le sucre fin au-dessus d’une eau frémissante."
+        },
+        "es": {
+          "title": "Templa el huevo y el azúcar",
+          "heat": "Agua a hervor suave",
+          "timing": "Unos 2 min al baño maría",
+          "instructions": [
+            "Precalienta el horno a 170 °C (340 °F).",
+            "Engrasa un molde redondo de 10 cm.",
+            "Forra el molde con papel de horno.",
+            "Bate el huevo y el azúcar extrafino en un bol al baño maría, con el agua a hervor suave, unos 2 minutos hasta que la mezcla esté tibia."
+          ],
+          "caption": "Templa el huevo entero y el azúcar extrafino al baño maría con el agua a hervor suave."
         }
       }
     },
@@ -484,6 +599,16 @@
             "Soulevez le fouet pour vérifier que la pâte retombe en ruban épais."
           ],
           "caption": "Soulevez le fouet. La préparation pâle doit retomber en ruban épais et laisser une trace à la surface."
+        },
+        "es": {
+          "title": "Bate hasta alcanzar el punto de cinta",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Retira el bol del fuego.",
+            "Bate durante 5–7 minutos, hasta que la mezcla se aclare, espese y triplique aproximadamente su volumen.",
+            "Levanta las varillas para comprobar que la mezcla dibuje una cinta gruesa en la superficie."
+          ],
+          "caption": "Levanta las varillas. La masa, ya pálida, debe caer en forma de cinta gruesa y dejar un rastro en la superficie."
         }
       }
     },
@@ -517,6 +642,15 @@
             "Versez la pâte dans le moule chemisé."
           ],
           "caption": "Après avoir incorporé délicatement la farine, le beurre et la vanille, versez la pâte dans le moule chemisé."
+        },
+        "es": {
+          "title": "Incorpora la harina",
+          "instructions": [
+            "Incorpora la harina tamizada en dos tandas con movimientos envolventes.",
+            "Incorpora la mantequilla derretida y la vainilla con movimientos envolventes.",
+            "Vierte la masa en el molde forrado."
+          ],
+          "caption": "Una vez incorporadas la harina, la mantequilla y la vainilla con movimientos envolventes, vierte la masa en el molde forrado con papel de horno."
         }
       }
     },
@@ -545,6 +679,9 @@
             },
             "fr": {
               "label": "Vérifier la cuisson de la génoise"
+            },
+            "es": {
+              "label": "Comprueba la cocción del bizcocho"
             }
           }
         }
@@ -566,6 +703,14 @@
             "Faites cuire la génoise à 170 °C (340 °F) pendant 15 à 18 minutes, en vérifiant la cuisson dès 15 minutes."
           ],
           "caption": "Faites cuire la petite génoise dans le moule rond chemisé."
+        },
+        "es": {
+          "title": "Hornea el bizcocho genovés",
+          "heat": "Horno a 170 °C (340 °F)",
+          "instructions": [
+            "Hornea el bizcocho a 170 °C (340 °F) durante 15–18 minutos y comprueba la cocción a partir de los 15 minutos."
+          ],
+          "caption": "Hornea el pequeño bizcocho genovés en el molde redondo forrado."
         }
       }
     },
@@ -597,6 +742,14 @@
             "Laissez refroidir complètement la génoise avant de la découper."
           ],
           "caption": "Laissez refroidir la génoise avant de la couper en disques."
+        },
+        "es": {
+          "title": "Deja enfriar el bizcocho",
+          "wait": "Hasta que se enfríe por completo",
+          "instructions": [
+            "Deja que el bizcocho se enfríe por completo antes de cortarlo."
+          ],
+          "caption": "Deja enfriar el bizcocho genovés antes de cortarlo en capas."
         }
       }
     },
@@ -627,6 +780,15 @@
             "Laissez refroidir le sirop."
           ],
           "caption": "Remuez le sucre dans l’eau chaude jusqu’à ce que le sirop soit limpide."
+        },
+        "es": {
+          "title": "Prepara el almíbar",
+          "wait": "Hasta que se enfríe el almíbar",
+          "instructions": [
+            "Mezcla el azúcar blanco con el agua caliente hasta que se disuelva.",
+            "Deja enfriar el almíbar."
+          ],
+          "caption": "Remueve el azúcar en el agua caliente hasta que el almíbar quede transparente."
         }
       }
     },
@@ -659,6 +821,14 @@
             "Fouettez vigoureusement la ganache froide pendant environ 30 secondes, jusqu’à ce qu’elle s’éclaircisse et devienne mousseuse."
           ],
           "caption": "Fouettez la ganache froide jusqu’à ce qu’elle s’éclaircisse et devienne mousseuse."
+        },
+        "es": {
+          "title": "Monta la ganache fría",
+          "timing": "Unos 30 s",
+          "instructions": [
+            "Bate enérgicamente la ganache fría durante unos 30 segundos, hasta que se aclare y quede esponjosa."
+          ],
+          "caption": "Bate la ganache fría hasta que se aclare y quede esponjosa."
         }
       }
     },
@@ -691,6 +861,14 @@
             "Fouettez le mascarpone ou le fromage frais bien froid avec le Nutella dans un autre bol pendant environ 1 minute, jusqu’à ce que le glaçage soit assez épais pour être étalé."
           ],
           "caption": "Dans un autre bol, fouettez le mascarpone et le Nutella jusqu’à obtenir une crème assez épaisse pour être étalée."
+        },
+        "es": {
+          "title": "Monta la cobertura de mascarpone",
+          "timing": "Aproximadamente 1 min",
+          "instructions": [
+            "Bate el mascarpone o el queso crema frío con la Nutella en otro bol durante 1 minuto aproximadamente, hasta que espese lo suficiente para untarlo."
+          ],
+          "caption": "En otro bol, monta el mascarpone con la Nutella hasta obtener una crema espesa que se pueda untar."
         }
       }
     },
@@ -720,6 +898,13 @@
             "Coupez la génoise refroidie à l’horizontale en trois disques de même épaisseur."
           ],
           "caption": "Coupez la génoise refroidie à l’horizontale en trois disques de même épaisseur."
+        },
+        "es": {
+          "title": "Corta el bizcocho en tres capas",
+          "instructions": [
+            "Corta el bizcocho frío en horizontal en tres capas del mismo grosor."
+          ],
+          "caption": "Corta el bizcocho frío en horizontal en tres capas del mismo grosor."
         }
       }
     },
@@ -757,6 +942,15 @@
             "Superposez les disques."
           ],
           "caption": "Imbibez chaque disque de sirop au pinceau, puis garnissez les couches de ganache montée."
+        },
+        "es": {
+          "title": "Rellena y monta la tarta",
+          "instructions": [
+            "Pincela cada capa de bizcocho con el almíbar frío.",
+            "Extiende la ganache montada sobre la capa inferior y la central.",
+            "Coloca las capas una encima de otra."
+          ],
+          "caption": "Pincela cada capa con almíbar y extiende la ganache montada entre los discos de bizcocho."
         }
       }
     },
@@ -795,6 +989,14 @@
             "Parsemez le gâteau d’un peu de sel marin ou de noisettes concassées si vous le souhaitez."
           ],
           "caption": "Étalez le glaçage au mascarpone sur le dessus et les côtés du gâteau monté."
+        },
+        "es": {
+          "title": "Cubre la tarta",
+          "instructions": [
+            "Extiende la cobertura de mascarpone por encima y por los lados.",
+            "Si quieres, espolvorea un poco de sal marina o avellanas picadas sobre la tarta."
+          ],
+          "caption": "Extiende la cobertura de mascarpone por encima y por los lados de la tarta ya montada."
         }
       }
     }
@@ -807,6 +1009,9 @@
         },
         "fr": {
           "text": "Conservez le gâteau terminé au réfrigérateur. Sortez-le 15 minutes avant de servir pour que la garniture s’assouplisse."
+        },
+        "es": {
+          "text": "Guarda la tarta terminada en la nevera. Sácala 15 minutos antes de servirla para que el relleno se ablande."
         }
       }
     }
@@ -842,6 +1047,22 @@
         "Lait",
         "Noisettes",
         "Vérifiez la présence de soja sur l’étiquette de la pâte à tartiner"
+      ]
+    },
+    "es": {
+      "cookingTime": "15–18 min de horneado, más el tiempo de calentar la nata y los huevos",
+      "restTime": "Enfría la ganache al menos 30 min. Deja enfriar el bizcocho y el almíbar. Saca la tarta de la nevera 15 min antes de servir.",
+      "title": "Tarta de Nutella",
+      "description": "Una pequeña tarta de tres capas de bizcocho genovés con ganache montada de chocolate y avellanas y cobertura de mascarpone.",
+      "setup": [
+        "Engrasa un molde redondo de 10 cm y fórralo con papel de horno. Precalienta el horno a 170 °C (340 °F) para el bizcocho."
+      ],
+      "allergens": [
+        "Huevo",
+        "Trigo (gluten)",
+        "Leche",
+        "Avellanas",
+        "Comprueba en la etiqueta si la crema de cacao y avellanas contiene soja"
       ]
     }
   }

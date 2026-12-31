@@ -1,6 +1,6 @@
 import { recipes } from "../recipes/index.js";
 import { foodData } from "../recipes/nutrition-data.js";
-import { catalogueHref, categoryLabel, locale, recipeForLocale, ui } from "./localization.js";
+import { bookTitle, catalogueHref, categoryLabel, languageTag, locale, recipeForLocale, ui } from "./localization.js";
 import { nutritionPer100g } from "./nutrition.js";
 import { recipeHref } from "./recipe-links.js";
 import { renderStepIllustration } from "./step-illustration.js";
@@ -9,8 +9,6 @@ import { addTimer } from "./timers.js";
 
 const recipeId = new URLSearchParams(window.location.search).get("recipe");
 const originalRecipe = recipes.find(entry => entry.id === recipeId);
-const languageTag = ui("en-GB", "fr");
-const bookTitle = ui("The Little Cookbook", "Le petit livre de cuisine");
 const iconsPath = "assets/illustrations/icons.svg";
 const svgNamespace = "http://www.w3.org/2000/svg";
 const byId = id => document.getElementById(id);
@@ -34,13 +32,17 @@ function sourceLink({ label, url }) {
 }
 
 function localizePage() {
-  document.documentElement.lang = languageTag;
-  if (locale === "fr") {
-    for (const node of document.querySelectorAll("[data-fr]")) node.textContent = node.dataset.fr;
-    for (const node of document.querySelectorAll("[data-fr-aria-label]")) {
-      node.setAttribute("aria-label", node.dataset.frAriaLabel);
+  document.documentElement.lang = languageTag();
+  if (locale !== "en") {
+    for (const node of document.querySelectorAll(`[data-${locale}]`)) node.textContent = node.dataset[locale];
+    for (const node of document.querySelectorAll(`[data-${locale}-aria-label]`)) {
+      node.setAttribute("aria-label", node.dataset[`${locale}AriaLabel`]);
     }
-    document.querySelector('meta[name="description"]').content = "Un livre de cuisine illustré avec des listes d’ingrédients à cocher et des recettes pas à pas.";
+    document.querySelector('meta[name="description"]').content = ui(
+      "An illustrated cookbook with ingredient checklists and step-by-step recipes.",
+      "Un livre de cuisine illustré avec des listes d’ingrédients à cocher et des recettes pas à pas.",
+      "Un recetario ilustrado con listas de ingredientes para marcar y recetas paso a paso.",
+    );
   }
   for (const link of document.querySelectorAll("[data-catalogue-link]")) {
     link.href = catalogueHref() + link.dataset.catalogueLink;
@@ -61,14 +63,14 @@ localizePage();
 if (originalRecipe) {
   renderRecipe(recipeForLocale(originalRecipe));
 } else {
-  document.title = `${ui("Recipe unavailable", "Recette indisponible")} | ${bookTitle}`;
+  document.title = `${ui("Recipe unavailable", "Recette indisponible", "Receta no disponible")} | ${bookTitle}`;
   byId("recipe-unavailable").hidden = false;
 }
 
 function renderRecipe(recipe) {
   const storageKey = `cookbook:${recipe.id}:v1`;
   const article = byId("recipe-content");
-  const number = new Intl.NumberFormat(languageTag, { maximumFractionDigits: 8 });
+  const number = new Intl.NumberFormat(languageTag(), { maximumFractionDigits: 8 });
   const groups = (recipe.groups ?? []).filter(group => group.ingredients?.length);
   const steps = recipe.steps ?? [];
   const batches = Number.isFinite(recipe.servings) && recipe.servings > 0 ? recipe.batches ?? [] : [];
@@ -149,12 +151,12 @@ function renderRecipe(recipe) {
       hero.classList.add("hero--text-only");
     }
     const times = recipe.times ?? [];
-    const missing = ui("Not recorded", "Non relevé");
+    const missing = ui("Not recorded", "Non relevé", "Sin especificar");
     const entries = [
-      { label: ui("Total time", "Durée totale"), value: recipe.totalTime || times.find(t => t.highlight === "total")?.value || missing },
-      { label: ui("Cooking", "Cuisson"), value: recipe.cookingTime || times.find(t => t.highlight === "cook")?.value || activityTime(["cooking"]) },
-      { label: ui("Chill & rest", "Froid et repos"), value: recipe.restTime || times.find(t => t.highlight === "rest")?.value || activityTime(["wait", "chill"]) },
-      { label: recipe.yield ? ui("Yield", "Quantité") : ui("Serves", "Portions"), value: state.servings ?? recipe.yield ?? missing, isServings: state.servings != null },
+      { label: ui("Total time", "Durée totale", "Tiempo total"), value: recipe.totalTime || times.find(t => t.highlight === "total")?.value || missing },
+      { label: ui("Cooking", "Cuisson", "Cocción"), value: recipe.cookingTime || times.find(t => t.highlight === "cook")?.value || activityTime(["cooking"]) },
+      { label: ui("Chill & rest", "Froid et repos", "Frío y reposo"), value: recipe.restTime || times.find(t => t.highlight === "rest")?.value || activityTime(["wait", "chill"]) },
+      { label: recipe.yield ? ui("Yield", "Quantité", "Cantidad") : ui("Serves", "Portions", "Raciones"), value: state.servings ?? recipe.yield ?? missing, isServings: state.servings != null },
     ];
     const facts = byId("recipe-facts");
     facts.hidden = false;
@@ -174,9 +176,9 @@ function renderRecipe(recipe) {
 
   function activityTime(activities) {
     const relevant = steps.filter(step => activities.includes(step.activity) && !step.optional);
-    if (!relevant.length) return ui("None", "Aucun");
+    if (!relevant.length) return ui("None", "Aucun", "No hace falta");
     if (relevant.some(step => !step.duration || step.durationPerBatch || step.options?.length)) {
-      return ui("See stages", "Voir les étapes");
+      return ui("See stages", "Voir les étapes", "Ver pasos");
     }
     const range = relevant.reduce(([low, high], { duration }) => [low + duration[0], high + duration[1]], [0, 0]);
     return durationText(range, relevant.some(step => step.durationMinimum));
@@ -298,8 +300,8 @@ function renderRecipe(recipe) {
       const label = element("label", "step-check");
       const checkbox = element("input", "check");
       checkbox.type = "checkbox";
-      const stepLabel = ui(`Step ${stepNumber}`, `Étape ${stepNumber}`);
-      checkbox.setAttribute("aria-label", ui(`Mark step ${stepNumber} complete`, `Marquer l’étape ${stepNumber} comme terminée`));
+      const stepLabel = ui(`Step ${stepNumber}`, `Étape ${stepNumber}`, `Paso ${stepNumber}`);
+      checkbox.setAttribute("aria-label", ui(`Mark step ${stepNumber} complete`, `Marquer l’étape ${stepNumber} comme terminée`, `Marcar el paso ${stepNumber} como completado`));
       checkbox.checked = state.steps.has(step.id);
       const done = element("span", "step-check-text");
       label.append(checkbox, done);
@@ -316,7 +318,7 @@ function renderRecipe(recipe) {
       const instructions = appendInstructions(details, step, step.title ?? stepLabel);
       if (step.options?.length) {
         const choices = element("div", "step-choice");
-        choices.append(element("strong", "choice-label", ui("Choose one", "Au choix")));
+        choices.append(element("strong", "choice-label", ui("Choose one", "Au choix", "Elige una opción")));
         const options = element("div", "step-options");
         for (const option of step.options) {
           const box = element("section", "step-option");
@@ -329,7 +331,7 @@ function renderRecipe(recipe) {
       }
       if (step.tip) {
         const tip = element("p", "step-tip");
-        tip.append(element("strong", null, ui("Tip", "Astuce")), document.createTextNode(" " + step.tip));
+        tip.append(element("strong", null, ui("Tip", "Astuce", "Consejo")), document.createTextNode(" " + step.tip));
         details.append(tip);
       }
       item.append(details);
@@ -337,7 +339,7 @@ function renderRecipe(recipe) {
       stepRows.push({ step, instructions, checkbox });
       function updateStep() {
         item.classList.toggle("is-complete", checkbox.checked);
-        done.textContent = checkbox.checked ? ui("Done", "Terminée") : ui("Mark done", "Cocher");
+        done.textContent = checkbox.checked ? ui("Done", "Terminée", "Hecho") : ui("Mark done", "Cocher", "Marcar");
       }
       updateStep();
       checkbox.addEventListener("change", () => {
@@ -348,7 +350,7 @@ function renderRecipe(recipe) {
       list.append(item);
     }
     if (steps.some(step => step.timers?.length || step.options?.some(option => option.timers?.length))) {
-      byId("method-intro").textContent = ui("Mark each step when it’s done, and use the timers if you like.", "Cochez chaque étape une fois terminée. Utilisez les minuteurs si vous le souhaitez.");
+      byId("method-intro").textContent = ui("Mark each step when it’s done, and use the timers if you like.", "Cochez chaque étape une fois terminée. Utilisez les minuteurs si vous le souhaitez.", "Marca cada paso cuando lo termines. Si quieres, usa los temporizadores.");
     }
     byId("step-progress").max = steps.length;
     updateStepProgress();
@@ -359,7 +361,7 @@ function renderRecipe(recipe) {
     const completed = stepRows.filter(({ checkbox }) => checkbox.checked).length;
     const count = number.format(completed);
     const total = number.format(steps.length);
-    byId("step-count").textContent = ui(`${count} of ${total} complete`, `${count} ${completed > 1 ? "étapes terminées" : "étape terminée"} sur ${total}`);
+    byId("step-count").textContent = ui(`${count} of ${total} complete`, `${count} ${completed > 1 ? "étapes terminées" : "étape terminée"} sur ${total}`, `${count} de ${total} pasos completados`);
     byId("step-progress").value = completed;
   }
 
@@ -412,7 +414,7 @@ function renderRecipe(recipe) {
         const count = ingredient.grams * scale / ingredient.eggGrams;
         if (Number.isInteger(count)) {
           const eggName = count === 1 ? ingredient.eggName : ingredient.eggPlural ?? ingredient.eggNamePlural ?? `${ingredient.eggName}s`;
-          detail = ui(`about ${number.format(count)} ${eggName}`, `environ ${number.format(count)} ${eggName}`);
+          detail = ui(`about ${number.format(count)} ${eggName}`, `environ ${number.format(count)} ${eggName}`, `aprox. ${number.format(count)} ${eggName}`);
         }
       }
       const ml = sourceVolumeMl(ingredient);
@@ -433,8 +435,8 @@ function renderRecipe(recipe) {
       const pan = element("p");
       const count = number.format(state.servings);
       pan.append(
-        element("strong", null, ui(`For ${count} servings`, `Pour ${count} ${state.servings === 1 ? "portion" : "portions"}`)),
-        document.createTextNode(ui(`, use ${batch.tins}.`, `, utiliser ${batch.tins}.`)),
+        element("strong", null, ui(`For ${count} servings`, `Pour ${count} ${state.servings === 1 ? "portion" : "portions"}`, `Para ${count} ${state.servings === 1 ? "ración" : "raciones"}`)),
+        document.createTextNode(ui(`, use ${batch.tins}.`, `, utiliser ${batch.tins}.`, `, usa ${batch.tins}.`)),
       );
       notes.append(pan);
     }
@@ -448,7 +450,7 @@ function renderRecipe(recipe) {
       if (note.source) paragraph.append(" ", sourceLink(note.source));
       byId("recipe-notes-copy").append(paragraph);
     }
-    if (!notes.length) byId("recipe-notes-copy").append(element("p", "empty-note", ui("No additional notes recorded.", "Aucune note complémentaire.")));
+    if (!notes.length) byId("recipe-notes-copy").append(element("p", "empty-note", ui("No additional notes recorded.", "Aucune note complémentaire.", "No hay notas adicionales.")));
     byId("recipe-notes").hidden = false;
   }
 
@@ -458,7 +460,7 @@ function renderRecipe(recipe) {
     const heading = element("div", "safety-heading");
     const symbol = element("span", "safety-icon");
     symbol.append(icon("heart"));
-    const title = element("h2", null, recipe.safety.title ?? ui("Food safety", "Sécurité alimentaire"));
+    const title = element("h2", null, recipe.safety.title ?? ui("Food safety", "Sécurité alimentaire", "Seguridad alimentaria"));
     title.id = "safety-title";
     heading.append(symbol, title);
 
@@ -500,7 +502,7 @@ function renderRecipe(recipe) {
 
   function renderSource() {
     if (!recipe.source?.label && !recipe.source?.url) {
-      byId("recipe-source-copy").textContent = ui("The author’s cookbook", "Le carnet de recettes de l’auteur");
+      byId("recipe-source-copy").textContent = ui("The author’s cookbook", "Le carnet de recettes de l’auteur", "El recetario del autor");
       byId("recipe-source").hidden = false;
       return;
     }
@@ -513,20 +515,20 @@ function renderRecipe(recipe) {
   function renderNutrition() {
     if (!recipe.nutrition) {
       byId("nutrition-card").append(element("p", "nutrition-unavailable", ui(
-        "Values per 100 g are unavailable for this recipe.", "Les valeurs pour 100 g ne sont pas disponibles pour cette recette.")));
+        "Values per 100 g are unavailable for this recipe.", "Les valeurs pour 100 g ne sont pas disponibles pour cette recette.", "No hay valores nutricionales por 100 g para esta receta.")));
       byId("nutrition").hidden = false;
       return;
     }
     const values = nutritionPer100g(recipe);
-    const formatNutrient = (value, digits) => value.toLocaleString(languageTag, {
+    const formatNutrient = (value, digits) => value.toLocaleString(languageTag(), {
       minimumFractionDigits: digits,
       maximumFractionDigits: digits,
     });
     const table = element("table", "nutrition-table");
-    const caption = element("caption", "visually-hidden", ui("Estimated nutrition per 100 g of finished food", "Valeurs nutritionnelles estimées pour 100 g de produit fini"));
+    const caption = element("caption", "visually-hidden", ui("Estimated nutrition per 100 g of finished food", "Valeurs nutritionnelles estimées pour 100 g de produit fini", "Valores nutricionales estimados por 100 g de producto terminado"));
     const header = element("thead");
     const columns = element("tr");
-    for (const name of [ui("Typical values", "Valeurs moyennes"), ui("Per 100 g", "Pour 100 g")]) {
+    for (const name of [ui("Typical values", "Valeurs moyennes", "Valores medios"), ui("Per 100 g", "Pour 100 g", "Por 100 g")]) {
       const column = element("th", null, name);
       column.scope = "col";
       columns.append(column);
@@ -534,14 +536,14 @@ function renderRecipe(recipe) {
     header.append(columns);
     const body = element("tbody");
     const rows = [
-      [ui("Energy", "Énergie"), `${formatNutrient(values.kj, 0)} kJ / ${formatNutrient(values.kcal, 0)} kcal`],
-      [ui("Fat", "Matières grasses"), `${formatNutrient(values.fat, 1)} g`],
-      [ui("Of which saturates", "Dont acides gras saturés"), `${formatNutrient(values.saturates, 1)} g`, true],
-      [ui("Carbohydrates", "Glucides"), `${formatNutrient(values.carbs, 1)} g`],
-      [ui("Of which sugars", "Dont sucres"), `${formatNutrient(values.sugars, 1)} g`, true],
-      [ui("Fibre", "Fibres alimentaires"), `${formatNutrient(values.fibre, 1)} g`],
-      [ui("Protein", "Protéines"), `${formatNutrient(values.protein, 1)} g`],
-      [ui("Salt", "Sel"), `${formatNutrient(values.salt, 2)} g`],
+      [ui("Energy", "Énergie", "Valor energético"), `${formatNutrient(values.kj, 0)} kJ / ${formatNutrient(values.kcal, 0)} kcal`],
+      [ui("Fat", "Matières grasses", "Grasas"), `${formatNutrient(values.fat, 1)} g`],
+      [ui("Of which saturates", "Dont acides gras saturés", "De las cuales saturadas"), `${formatNutrient(values.saturates, 1)} g`, true],
+      [ui("Carbohydrates", "Glucides", "Hidratos de carbono"), `${formatNutrient(values.carbs, 1)} g`],
+      [ui("Of which sugars", "Dont sucres", "De los cuales azúcares"), `${formatNutrient(values.sugars, 1)} g`, true],
+      [ui("Fibre", "Fibres alimentaires", "Fibra alimentaria"), `${formatNutrient(values.fibre, 1)} g`],
+      [ui("Protein", "Protéines", "Proteínas"), `${formatNutrient(values.protein, 1)} g`],
+      [ui("Salt", "Sel", "Sal"), `${formatNutrient(values.salt, 2)} g`],
     ];
     for (const [name, amount, secondary] of rows) {
       const row = element("tr", secondary ? "nutrition-subrow" : null);
@@ -557,24 +559,25 @@ function renderRecipe(recipe) {
     const ingredients = recipe.groups.flatMap(group => group.ingredients);
     const weight = number.format(recipe.nutrition.finishedWeightGrams);
     const startingWeight = number.format(ingredients.reduce((sum, ingredient) => sum + ingredient.grams, 0));
-    notes.append(element("p", "yield-note", ui(`The estimated finished weight for the base recipe is ${weight} g.`, `Le poids final de la recette de base est estimé à ${weight} g.`)));
+    notes.append(element("p", "yield-note", ui(`The estimated finished weight for the base recipe is ${weight} g.`, `Le poids final de la recette de base est estimé à ${weight} g.`, `El peso final estimado de la receta base es de ${weight} g.`)));
     const details = element("details", "nutrition-sources");
     details.append(
-      element("summary", null, ui("How we calculated it", "Comment les valeurs sont calculées")),
+      element("summary", null, ui("How we calculated it", "Comment les valeurs sont calculées", "Cómo lo calculamos")),
       element("p", null, ui(
         "Each ingredient’s nutrient values are weighted by the amount used. We add the contributions together, then calculate what 100 g of the finished recipe contains.",
         "Nous calculons l’apport de chaque ingrédient en fonction de la quantité utilisée, puis additionnons ces apports et les ramenons à 100 g de produit fini.",
+        "Calculamos el aporte de cada ingrediente según la cantidad utilizada. Sumamos los aportes y calculamos los valores por 100 g de producto terminado.",
       )),
-      element("p", null, [ui(`The base recipe starts with ${startingWeight} g of ingredients.`, `Les ingrédients de la recette de base pèsent ${startingWeight} g avant préparation.`), recipe.nutrition.yieldAssumptions].filter(Boolean).join(" ")),
+      element("p", null, [ui(`The base recipe starts with ${startingWeight} g of ingredients.`, `Les ingrédients de la recette de base pèsent ${startingWeight} g avant préparation.`, `Los ingredientes de la receta base pesan ${startingWeight} g antes de la preparación.`), recipe.nutrition.yieldAssumptions].filter(Boolean).join(" ")),
     );
     if (recipe.nutrition.dataAssumptions) details.append(element("p", null, recipe.nutrition.dataAssumptions));
     const sources = element("ul");
     const foods = new Set(ingredients.map(ingredient => ingredient.food));
     for (const key of foods) {
-      const { source, sourceFr, url } = foodData[key];
+      const { source, sourceFr, sourceEs, url } = foodData[key];
       if (!url) continue;
       const item = element("li");
-      item.append(sourceLink({ label: ui(source, sourceFr ?? source), url }));
+      item.append(sourceLink({ label: ui(source, sourceFr ?? source, sourceEs ?? source), url }));
       sources.append(item);
     }
     details.append(sources);
@@ -591,11 +594,11 @@ function renderRecipe(recipe) {
   renderSafety();
   renderRelated();
   renderNutrition();
-  const allergens = recipe.allergens?.length ? recipe.allergens : [ui("None identified in the listed ingredients.", "Aucun identifié dans les ingrédients indiqués.")];
+  const allergens = recipe.allergens?.length ? recipe.allergens : [ui("None identified in the listed ingredients.", "Aucun identifié dans les ingrédients indiqués.", "No se ha identificado ninguno en los ingredientes indicados.")];
   for (const allergen of allergens) byId("allergen-list").append(element("li", null, allergen));
-  for (const [key, label] of [["counter", ui("Counter", "À température ambiante")], ["fridge", ui("Fridge", "Réfrigérateur")], ["freezer", ui("Freezer", "Congélateur")]]) {
+  for (const [key, label] of [["counter", ui("Counter", "À température ambiante", "A temperatura ambiente")], ["fridge", ui("Fridge", "Réfrigérateur", "Nevera")], ["freezer", ui("Freezer", "Congélateur", "Congelador")]]) {
     const row = element("div");
-    row.append(element("dt", null, label), element("dd", null, recipe.storage?.[key] ?? ui("Not tested", "Durée non testée")));
+    row.append(element("dt", null, label), element("dd", null, recipe.storage?.[key] ?? ui("Not tested", "Durée non testée", "Sin comprobar")));
     byId("storage-list").append(row);
   }
   renderSource();
@@ -603,10 +606,10 @@ function renderRecipe(recipe) {
   article.hidden = false;
 
   const jumpTargets = [
-    ["ingredients", ui("Jump to recipe", "Voir la recette")],
-    ["method", ui("Jump to method", "Voir la préparation")],
-    ["recipe-notes", ui("View recipe notes", "Voir les notes")],
-    ["recipe-source", ui("View source", "Voir la source")],
+    ["ingredients", ui("Jump to recipe", "Voir la recette", "Ir a la receta")],
+    ["method", ui("Jump to method", "Voir la préparation", "Ir a la preparación")],
+    ["recipe-notes", ui("View recipe notes", "Voir les notes", "Ver las notas")],
+    ["recipe-source", ui("View source", "Voir la source", "Ver la fuente")],
   ];
   const destination = jumpTargets.find(([id]) => !byId(id).hidden);
   if (destination) {

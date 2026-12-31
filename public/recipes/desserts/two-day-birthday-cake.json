@@ -15,6 +15,10 @@
         "fr": {
           "label": "À commencer",
           "value": "La veille du service"
+        },
+        "es": {
+          "label": "Cuándo empezar",
+          "value": "El día antes de servir"
         }
       }
     },
@@ -28,6 +32,10 @@
         "fr": {
           "label": "Diamètre du moule",
           "value": "20 ou 23 cm"
+        },
+        "es": {
+          "label": "Diámetro del molde",
+          "value": "20 o 23 cm"
         }
       }
     },
@@ -41,6 +49,10 @@
         "fr": {
           "label": "Jour 2 au frais",
           "value": "Au moins 3 h 30, hors préparation"
+        },
+        "es": {
+          "label": "Tiempo en la nevera el día 2",
+          "value": "Al menos 3½ h, más la preparación"
         }
       }
     }
@@ -56,6 +68,10 @@
         "fr": {
           "title": "Jour 1 · Cuire la génoise",
           "detail": "Laissez refroidir complètement la génoise avant de l’emballer pour la nuit."
+        },
+        "es": {
+          "title": "Día 1 · Hornea el bizcocho",
+          "detail": "Deja enfriar el bizcocho por completo antes de envolverlo para que repose toda la noche."
         }
       }
     },
@@ -69,6 +85,10 @@
         "fr": {
           "title": "Jour 2 · Commencer par la garniture aux fruits",
           "detail": "Réfrigérez la garniture 1 à 2 h, jusqu’à ce qu’elle puisse être étalée sans couler. Pendant ce temps, découpez la génoise refroidie."
+        },
+        "es": {
+          "title": "Día 2 · Empieza por el relleno de fruta",
+          "detail": "Deja el relleno en la nevera 1–2 h, hasta que mantenga la forma al extenderlo. Mientras tanto, corta el bizcocho frío."
         }
       }
     },
@@ -82,6 +102,10 @@
         "fr": {
           "title": "Jour 2 · Garnir, recouvrir et réfrigérer",
           "detail": "Réfrigérez la première couche de crème 30 à 60 min. Ajoutez la dernière couche, puis réfrigérez au moins 2 h avant de servir."
+        },
+        "es": {
+          "title": "Día 2 · Rellena, cubre y enfría la tarta",
+          "detail": "Enfría la primera capa de crema en la nevera durante 30–60 min. Aplica la capa final y deja la tarta en la nevera al menos 2 h antes de servir."
         }
       }
     }
@@ -115,6 +139,10 @@
             "fr": {
               "name": "gros œufs",
               "note": "pesés sans coquille"
+            },
+            "es": {
+              "name": "huevos grandes",
+              "note": "pesados sin cáscara"
             }
           }
         },
@@ -132,6 +160,9 @@
             },
             "fr": {
               "name": "sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar granulado"
             }
           }
         },
@@ -149,6 +180,9 @@
             },
             "fr": {
               "name": "farine à gâteau ou farine T45"
+            },
+            "es": {
+              "name": "harina de repostería o harina T45"
             }
           }
         },
@@ -166,6 +200,9 @@
             },
             "fr": {
               "name": "beurre fondu ou huile"
+            },
+            "es": {
+              "name": "mantequilla derretida o aceite"
             }
           }
         }
@@ -176,6 +213,9 @@
         },
         "fr": {
           "title": "Génoise"
+        },
+        "es": {
+          "title": "Bizcocho genovés"
         }
       }
     },
@@ -199,6 +239,10 @@
             "fr": {
               "name": "fraises",
               "note": "coupées en dés"
+            },
+            "es": {
+              "name": "fresas",
+              "note": "cortadas en dados"
             }
           }
         },
@@ -218,6 +262,10 @@
             "fr": {
               "name": "framboises",
               "note": "laissées entières"
+            },
+            "es": {
+              "name": "frambuesas",
+              "note": "enteras"
             }
           }
         },
@@ -237,6 +285,10 @@
             "fr": {
               "name": "gélatine (200 Bloom)",
               "note": "environ 2 ou 2½ feuilles selon la marque"
+            },
+            "es": {
+              "name": "gelatina (200 Bloom)",
+              "note": "unas 2 / 2½ hojas, según la marca"
             }
           }
         },
@@ -254,6 +306,9 @@
             },
             "fr": {
               "name": "sucre"
+            },
+            "es": {
+              "name": "azúcar"
             }
           }
         },
@@ -272,6 +327,10 @@
             "fr": {
               "name": "jus de citron",
               "note": "quantités suggérées, la recette d’origine n’en précise pas"
+            },
+            "es": {
+              "name": "zumo de limón",
+              "note": "cantidades iniciales orientativas, ya que la receta original no indica cuánto usar"
             }
           }
         }
@@ -282,6 +341,9 @@
         },
         "fr": {
           "title": "Garniture aux fruits"
+        },
+        "es": {
+          "title": "Relleno de fruta"
         }
       }
     },
@@ -305,6 +367,10 @@
             "fr": {
               "name": "mascarpone",
               "note": "bien froid"
+            },
+            "es": {
+              "name": "queso mascarpone",
+              "note": "frío"
             }
           }
         },
@@ -324,6 +390,10 @@
             "fr": {
               "name": "crème liquide (au moins 30 % de matière grasse)",
               "note": "bien froide"
+            },
+            "es": {
+              "name": "nata (mínimo 30 % de materia grasa)",
+              "note": "fría"
             }
           }
         },
@@ -341,6 +411,9 @@
             },
             "fr": {
               "name": "sucre glace"
+            },
+            "es": {
+              "name": "azúcar glas"
             }
           }
         },
@@ -359,6 +432,10 @@
             "fr": {
               "name": "extrait de vanille",
               "note": "quantités suggérées, la recette d’origine n’en précise pas"
+            },
+            "es": {
+              "name": "extracto de vainilla",
+              "note": "cantidades iniciales orientativas, ya que la receta original no indica cuánto usar"
             }
           }
         }
@@ -369,6 +446,9 @@
         },
         "fr": {
           "title": "Crème au mascarpone"
+        },
+        "es": {
+          "title": "Cobertura de mascarpone"
         }
       }
     }
@@ -380,6 +460,9 @@
       },
       "fr": {
         "label": "Le carnet de recettes de l’auteur"
+      },
+      "es": {
+        "label": "El recetario del autor"
       }
     }
   },
@@ -419,6 +502,17 @@
             "Fouettez les œufs avec le sucre pendant 8 à 10 minutes, jusqu’à ce que le mélange retombe du fouet en ruban."
           ],
           "caption": "Soulevez le fouet pour vérifier que les œufs et le sucre retombent en ruban épais."
+        },
+        "es": {
+          "title": "Día 1 · Bate los huevos",
+          "timing": "8–10 min de batido",
+          "instructions": [
+            "Precalienta el horno a 165 °C.",
+            "Pon las bandas para hornear en remojo en agua.",
+            "Rodea el molde ya preparado con las bandas.",
+            "Bate los huevos con el azúcar durante 8–10 minutos, hasta que la mezcla caiga de las varillas formando una cinta."
+          ],
+          "caption": "Levanta las varillas para comprobar que la mezcla de huevos y azúcar cae formando una cinta gruesa."
         }
       }
     },
@@ -453,6 +547,16 @@
             "Incorporez le beurre fondu ou l’huile."
           ],
           "caption": "Tamisez la farine en plusieurs fois et incorporez-la délicatement à chaque ajout."
+        },
+        "es": {
+          "title": "Incorpora la harina",
+          "instructions": [
+            "Tamiza un tercio de la harina sobre los huevos.",
+            "Incorpórala con suavidad con una espátula y movimientos envolventes.",
+            "Repite la operación con cada uno de los dos tercios restantes de la harina.",
+            "Incorpora la mantequilla derretida o el aceite con movimientos envolventes."
+          ],
+          "caption": "Tamiza la harina en tandas e incorpórala con movimientos envolventes después de cada adición."
         }
       }
     },
@@ -480,6 +584,9 @@
             },
             "fr": {
               "label": "Vérifier la génoise de 20 cm"
+            },
+            "es": {
+              "label": "Comprueba el bizcocho de 20 cm"
             }
           }
         },
@@ -492,6 +599,9 @@
             },
             "fr": {
               "label": "Vérifier la génoise de 23 cm"
+            },
+            "es": {
+              "label": "Comprueba el bizcocho de 23 cm"
             }
           }
         }
@@ -517,6 +627,16 @@
             "Faites cuire à 165 °C environ 25 à 30 minutes pour un moule de 20 cm, ou 35 à 40 minutes pour un moule de 23 cm."
           ],
           "caption": "Faites cuire la génoise dans le moule entouré de sa bande humide."
+        },
+        "es": {
+          "title": "Hornea el bizcocho genovés",
+          "heat": "Horno a 165 °C",
+          "timing": "25–30 min para 20 cm · 35–40 min para 23 cm",
+          "instructions": [
+            "Vierte la masa en el molde preparado.",
+            "Hornea a 165 °C unos 25–30 minutos si el molde es de 20 cm o 35–40 minutos si es de 23 cm."
+          ],
+          "caption": "Hornea el bizcocho genovés con la banda húmeda alrededor del molde."
         }
       }
     },
@@ -557,6 +677,19 @@
             "Laissez-la reposer une nuit à température ambiante, ou au réfrigérateur s’il fait très chaud dans la cuisine."
           ],
           "caption": "Laissez la génoise refroidir complètement sur une grille avant de l’emballer pour la nuit."
+        },
+        "es": {
+          "title": "Deja reposar el bizcocho toda la noche",
+          "wait": "10 min en el molde, enfriamiento completo y reposo durante la noche",
+          "tip": "El reposo durante la noche ayuda a que la miga no se deshaga al cortar el bizcocho.",
+          "instructions": [
+            "Deja el bizcocho en el molde 10 minutos después de sacarlo del horno.",
+            "Desmolda el bizcocho sobre una rejilla.",
+            "Deja que se enfríe por completo.",
+            "Envuelve bien el bizcocho frío.",
+            "Déjalo reposar toda la noche a temperatura ambiente o en la nevera si hace mucho calor en la cocina."
+          ],
+          "caption": "Deja que el bizcocho se enfríe por completo sobre la rejilla antes de envolverlo para el reposo nocturno."
         }
       }
     },
@@ -588,6 +721,14 @@
             "Faites tremper les feuilles de gélatine dans de l’eau glacée pendant 5 minutes."
           ],
           "caption": "Recouvrez les feuilles de gélatine d’eau glacée."
+        },
+        "es": {
+          "title": "Día 2 · Hidrata la gelatina",
+          "wait": "5 min en agua con hielo",
+          "instructions": [
+            "Sumerge las hojas de gelatina en agua con hielo durante 5 minutos."
+          ],
+          "caption": "Cubre las hojas de gelatina con agua con hielo."
         }
       }
     },
@@ -621,6 +762,14 @@
             "Faites mijoter les dés de fraise avec le sucre et le jus de citron pendant 3 à 4 minutes."
           ],
           "caption": "Faites mijoter les dés de fraise dans leur jus."
+        },
+        "es": {
+          "title": "Cuece las fresas a fuego lento",
+          "heat": "Hervor suave",
+          "instructions": [
+            "Cuece las fresas en dados con el azúcar y el zumo de limón a fuego lento durante 3–4 minutos."
+          ],
+          "caption": "Cuece los dados de fresa a fuego lento en su propio jugo."
         }
       }
     },
@@ -655,6 +804,16 @@
             "Incorporez la gélatine aux fraises chaudes jusqu’à dissolution."
           ],
           "caption": "Essorez la gélatine ramollie avant de l’incorporer aux fraises chaudes hors du feu."
+        },
+        "es": {
+          "title": "Disuelve la gelatina",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Retira el cazo del fuego.",
+            "Exprime las hojas de gelatina hidratadas para eliminar el exceso de agua.",
+            "Mezcla la gelatina con las fresas aún calientes hasta que se disuelva."
+          ],
+          "caption": "Exprime la gelatina hidratada antes de mezclarla con las fresas calientes, ya fuera del fuego."
         }
       }
     },
@@ -684,6 +843,13 @@
             "Incorporez délicatement les framboises entières aux fraises."
           ],
           "caption": "Incorporez délicatement les framboises entières pour qu’elles gardent leur forme."
+        },
+        "es": {
+          "title": "Incorpora las frambuesas",
+          "instructions": [
+            "Incorpora las frambuesas enteras a las fresas con movimientos envolventes."
+          ],
+          "caption": "Incorpora las frambuesas enteras con suavidad para que conserven su forma."
         }
       }
     },
@@ -712,6 +878,9 @@
             },
             "fr": {
               "label": "Vérifier la garniture aux fruits"
+            },
+            "es": {
+              "label": "Comprueba el relleno de fruta"
             }
           }
         }
@@ -735,6 +904,15 @@
             "Réfrigérez la garniture pendant 1 à 2 heures, jusqu’à ce qu’elle puisse être étalée sans couler."
           ],
           "caption": "Réfrigérez la garniture aux fruits jusqu’à ce qu’elle se tienne."
+        },
+        "es": {
+          "title": "Deja cuajar el relleno de frutos rojos",
+          "wait": "1–2 h en la nevera",
+          "tip": "Corta el bizcocho frío mientras se enfría el relleno.",
+          "instructions": [
+            "Deja el relleno en la nevera 1–2 horas, hasta que puedas extenderlo sin que se escurra."
+          ],
+          "caption": "Enfría el relleno de fruta hasta que mantenga la forma."
         }
       }
     },
@@ -766,6 +944,14 @@
             "Coupez-la horizontalement en deux disques de même épaisseur avec un couteau-scie."
           ],
           "caption": "Tenez le couteau dentelé à l’horizontale pour couper la génoise en deux disques de même épaisseur."
+        },
+        "es": {
+          "title": "Corta el bizcocho",
+          "instructions": [
+            "Desenvuelve el bizcocho frío.",
+            "Córtalo horizontalmente en dos capas iguales con un cuchillo de sierra."
+          ],
+          "caption": "Mantén el cuchillo de sierra horizontal para cortar el bizcocho en dos capas iguales."
         }
       }
     },
@@ -796,6 +982,14 @@
             "Fouettez le mascarpone et la crème bien froids avec le sucre glace et la vanille jusqu’à obtenir des pics fermes."
           ],
           "caption": "Fouettez la crème au mascarpone jusqu’à ce qu’elle forme des pics fermes."
+        },
+        "es": {
+          "title": "Monta la crema de mascarpone",
+          "tip": "Enfría el bol y las varillas en el congelador durante 10 minutos antes de montar la crema.",
+          "instructions": [
+            "Bate el mascarpone y la nata, ambos fríos, con el azúcar glas y la vainilla hasta que la crema forme picos firmes."
+          ],
+          "caption": "Monta la crema de mascarpone hasta que los picos se mantengan erguidos."
         }
       }
     },
@@ -837,6 +1031,15 @@
             "Posez le second disque de génoise par-dessus."
           ],
           "caption": "Pochez un cordon épais de crème autour du bord pour retenir la garniture aux fruits au centre."
+        },
+        "es": {
+          "title": "Rellena la tarta",
+          "instructions": [
+            "Con una manga pastelera, forma un cordón alto de crema alrededor del borde de la capa inferior.",
+            "Extiende el relleno de frutos rojos ya cuajado dentro del círculo de crema.",
+            "Coloca encima la segunda capa de bizcocho."
+          ],
+          "caption": "Traza con la manga un cordón alto de crema alrededor del borde para mantener el relleno de fruta en el centro."
         }
       }
     },
@@ -874,6 +1077,13 @@
             "Étalez une fine couche de crème sur le dessus et les côtés pour fixer les miettes."
           ],
           "caption": "Une fois le deuxième disque posé, étalez une fine couche de crème sur le dessus et les côtés pour fixer les miettes."
+        },
+        "es": {
+          "title": "Aplica la primera capa de crema",
+          "instructions": [
+            "Extiende una capa fina de crema por encima y por los lados para fijar las migas."
+          ],
+          "caption": "Tras colocar la segunda capa de bizcocho, extiende una capa fina de crema por encima y por los lados para fijar las migas."
         }
       }
     },
@@ -910,6 +1120,9 @@
             },
             "fr": {
               "label": "Vérifier la première couche de crème"
+            },
+            "es": {
+              "label": "Comprueba la primera capa de crema"
             }
           }
         }
@@ -931,6 +1144,14 @@
             "Réfrigérez le gâteau recouvert de sa fine couche de crème pendant 30 à 60 minutes avant la finition."
           ],
           "caption": "Réfrigérez la fine première couche de crème avant la finition."
+        },
+        "es": {
+          "title": "Deja que se endurezca la primera capa de crema",
+          "wait": "30–60 min en la nevera",
+          "instructions": [
+            "Deja la tarta con la primera capa de crema en la nevera 30–60 minutos antes de aplicar más crema."
+          ],
+          "caption": "Enfría la primera capa fina de crema antes de añadir más."
         }
       }
     },
@@ -968,6 +1189,13 @@
             "Recouvrez le dessus et les côtés avec le reste de la crème au mascarpone."
           ],
           "caption": "Recouvrez la première couche froide du reste de crème, puis lissez le dessus et les côtés."
+        },
+        "es": {
+          "title": "Cubre la tarta",
+          "instructions": [
+            "Cubre la parte superior y los lados con el resto de la crema de mascarpone."
+          ],
+          "caption": "Extiende el resto de la crema sobre la primera capa ya fría y alisa la parte superior y los lados."
         }
       }
     },
@@ -1005,6 +1233,9 @@
             },
             "fr": {
               "label": "Repos final minimum"
+            },
+            "es": {
+              "label": "Tiempo mínimo de enfriamiento final"
             }
           }
         }
@@ -1028,6 +1259,15 @@
             "Gardez le gâteau au réfrigérateur pendant au moins 2 heures et jusqu’au moment de servir."
           ],
           "caption": "Réfrigérez le gâteau terminé avant de le découper."
+        },
+        "es": {
+          "title": "Enfría la tarta antes de servir",
+          "wait": "Al menos 2 h en la nevera",
+          "tip": "Sumerge el cuchillo en agua caliente y sécalo entre corte y corte.",
+          "instructions": [
+            "Guarda la tarta terminada en la nevera durante al menos 2 horas y hasta el momento de servir."
+          ],
+          "caption": "Enfría la tarta terminada antes de cortarla en porciones."
         }
       }
     }
@@ -1063,6 +1303,22 @@
         "Œufs",
         "Blé (gluten)",
         "Lait"
+      ]
+    },
+    "es": {
+      "totalTime": "En dos días",
+      "cookingTime": "28–34 min para el molde de 20 cm · 38–44 min para el de 23 cm, incluida la cocción de la fruta",
+      "restTime": "Enfriamiento del bizcocho y reposo nocturno, más al menos 3½ h de nevera el día 2",
+      "title": "Tarta de cumpleaños en dos días",
+      "description": "Dos capas de bizcocho genovés con un relleno de fresas y frambuesas y una cobertura de crema montada de mascarpone.",
+      "ingredientTip": "Cuando aparezcan dos cantidades, usa la primera para una tarta de 20 cm y la segunda para una de 23 cm.",
+      "setup": [
+        "Usa el primer peso para el molde de 20 cm y el segundo para el de 23 cm. Rodea el molde con las bandas de hornear húmedas y precalienta el horno a 165 °C."
+      ],
+      "allergens": [
+        "Huevos",
+        "Trigo (gluten)",
+        "Leche"
       ]
     }
   }

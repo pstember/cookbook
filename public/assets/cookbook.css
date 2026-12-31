@@ -165,7 +165,14 @@ button:disabled { cursor: default; }
   .site-bar .language-switch a { padding-inline: .48rem; }
 }
 
+@media (max-width: 520px) {
+  .site-bar:has(.language-switch) .brand { flex-basis: calc(100% - 4rem); }
+  .catalogue-site-bar .brand { justify-content: center; }
+  .site-bar .language-switch { order: 1; margin-inline: auto; }
+}
+
 @media (max-width: 375px) {
+  .site-bar:has(.language-switch) #recipe-nav { gap: .15rem .65rem; }
   .site-bar:has(.language-switch) .brand { font-size: 1.02rem; gap: .26rem; }
   .site-bar:has(.language-switch) .brand-icon { width: 28px; height: 28px; }
   .site-bar .language-switch a { padding-inline: .4rem; font-size: .78rem; }

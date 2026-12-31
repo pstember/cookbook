@@ -12,6 +12,9 @@
       },
       "fr": {
         "alt": "Un pain de mie légèrement malté avec quelques tranches, dont une grillée."
+      },
+      "es": {
+        "alt": "Pan de molde con un toque de malta, unas rebanadas para sándwiches y una tostada."
       }
     }
   },
@@ -27,6 +30,10 @@
         "fr": {
           "label": "Du mélange à la découpe",
           "value": "Environ 4 h 30 à 6 h"
+        },
+        "es": {
+          "label": "Desde la mezcla hasta el corte",
+          "value": "Unas 4½–6 horas"
         }
       }
     },
@@ -41,6 +48,10 @@
         "fr": {
           "label": "Cuisson",
           "value": "30 à 35 min au moule ou environ 35 à 40 min en cocotte"
+        },
+        "es": {
+          "label": "Horneado",
+          "value": "30–35 min en molde o unos 35–40 min en cocotte"
         }
       }
     }
@@ -58,6 +69,9 @@
             },
             "fr": {
               "name": "Farine de campagne aux céréales maltées"
+            },
+            "es": {
+              "name": "Harina para pan rústico con malta"
             }
           }
         },
@@ -70,6 +84,9 @@
             },
             "fr": {
               "name": "Farine blanche de force pour pain"
+            },
+            "es": {
+              "name": "Harina blanca de fuerza"
             }
           }
         },
@@ -88,6 +105,10 @@
             "fr": {
               "name": "Eau tiède",
               "note": "245 à 255 ml. Commencez avec 245 ml et gardez le reste pour le pétrissage."
+            },
+            "es": {
+              "name": "Agua templada",
+              "note": "245–255 ml. Empieza con 245 ml y reserva el resto para el amasado."
             }
           }
         },
@@ -100,6 +121,9 @@
             },
             "fr": {
               "name": "Beurre ramolli, doux, demi-sel ou salé"
+            },
+            "es": {
+              "name": "Mantequilla ablandada, con o sin sal"
             }
           }
         },
@@ -113,6 +137,10 @@
             "fr": {
               "name": "Sel fin",
               "note": "Avec du beurre doux, comptez 7 g. Avec du beurre demi-sel, comptez 6,8 g si l’étiquette indique 1,5 g de sel pour 100 g, ou 6,7 g si elle en indique 2 g."
+            },
+            "es": {
+              "name": "Sal fina",
+              "note": "Si usas mantequilla sin sal, añade 7 g. Si lleva sal, añade 6,8 g si la etiqueta indica 1,5 g de sal por cada 100 g, o 6,7 g si indica 2 g."
             }
           },
           "gramRange": [
@@ -130,6 +158,9 @@
             },
             "fr": {
               "name": "Levure boulangère sèche instantanée"
+            },
+            "es": {
+              "name": "Levadura seca instantánea de panadería"
             }
           }
         }
@@ -140,6 +171,9 @@
         },
         "fr": {
           "title": "Pâte à pain"
+        },
+        "es": {
+          "title": "Masa de pan"
         }
       }
     }
@@ -176,6 +210,15 @@
             "Ajoutez le beurre ramolli et 245 ml d’eau tiède."
           ],
           "caption": "Le crochet rassemble la farine en une pâte encore grossière."
+        },
+        "es": {
+          "title": "Mezcla los ingredientes",
+          "instructions": [
+            "Pesa la sal fina indicada en la lista de ingredientes según la mantequilla que uses. Si tu báscula solo indica gramos enteros, todas las cantidades de la lista se redondean a 7 g.",
+            "Pon las dos harinas, la levadura y la sal que has pesado en el bol de la amasadora o en un bol grande.",
+            "Añade la mantequilla ablandada y 245 ml de agua templada."
+          ],
+          "caption": "El gancho de amasar va integrando la harina hasta formar una masa aún irregular."
         }
       },
       "options": [
@@ -192,6 +235,12 @@
               "instructions": [
                 "Mélangez au crochet à vitesse lente jusqu’à ce qu’il ne reste plus de farine sèche."
               ]
+            },
+            "es": {
+              "title": "Con amasadora",
+              "instructions": [
+                "Mezcla con el gancho de amasar a velocidad baja hasta que no quede harina seca."
+              ]
             }
           }
         },
@@ -207,6 +256,12 @@
               "title": "À la main",
               "instructions": [
                 "Mélangez avec une cuillère solide jusqu’à ce qu’il ne reste plus de farine sèche."
+              ]
+            },
+            "es": {
+              "title": "A mano",
+              "instructions": [
+                "Remueve con una cuchara resistente hasta que no quede harina seca."
               ]
             }
           }
@@ -246,6 +301,16 @@
           ],
           "caption": "Un linge couvre le saladier pendant que les flocons de blé ramollissent.",
           "wait": "10 minutes"
+        },
+        "es": {
+          "title": "Deja reposar la masa",
+          "instructions": [
+            "Apaga la amasadora si la usas.",
+            "Tapa el bol.",
+            "Deja reposar la masa 10 minutos antes de amasarla."
+          ],
+          "caption": "Un paño cubre el bol mientras se ablandan los copos de trigo.",
+          "wait": "10 minutos"
         }
       },
       "duration": [
@@ -262,6 +327,9 @@
             },
             "fr": {
               "label": "Commencer le pétrissage"
+            },
+            "es": {
+              "label": "Empieza a amasar"
             }
           }
         }
@@ -296,6 +364,14 @@
           ],
           "caption": "Étirez un petit morceau jusqu’à voir la lumière à travers le centre de la pâte.",
           "timing": "6 à 8 min au robot ou 8 à 10 min à la main"
+        },
+        "es": {
+          "title": "Amasa hasta que la masa esté elástica",
+          "instructions": [
+            "Comprueba la textura de la masa tras el reposo. Debe estar blanda y algo pegajosa."
+          ],
+          "caption": "Estira un trocito de masa hasta que el centro quede tan fino que deje pasar la luz.",
+          "timing": "6–8 min con amasadora u 8–10 min a mano"
         }
       },
       "duration": [
@@ -328,6 +404,18 @@
                 "Pétrissez encore 1 à 2 minutes si la pâte se déchire tout de suite, alors qu’elle est encore épaisse.",
                 "Refaites le test après ce pétrissage supplémentaire."
               ]
+            },
+            "es": {
+              "title": "Con amasadora",
+              "instructions": [
+                "Amasa con el gancho a velocidad baja durante 6–8 minutos.",
+                "Si la masa está dura, añade en un hilo 5 ml del agua reservada sin parar la amasadora.",
+                "Espera a que se incorpore el agua antes de añadir los últimos 5 ml si hacen falta.",
+                "Apaga la amasadora.",
+                "Estira despacio un trozo del tamaño de una nuez entre los dedos ligeramente humedecidos. La masa está lista si el centro se estira hasta dejar pasar la luz antes de romperse. Los copos de trigo pueden dejar pequeños agujeros en los bordes.",
+                "Amasa 1–2 minutos más si la masa se rompe enseguida, cuando aún está gruesa.",
+                "Repite la prueba tras el amasado adicional."
+              ]
             }
           },
           "timers": [
@@ -340,6 +428,9 @@
                 },
                 "fr": {
                   "label": "Vérifier la pâte dans le robot"
+                },
+                "es": {
+                  "label": "Comprueba la masa en la amasadora"
                 }
               }
             }
@@ -370,6 +461,18 @@
                 "Pétrissez encore 1 à 2 minutes si la pâte se déchire tout de suite, alors qu’elle est encore épaisse.",
                 "Refaites le test après ce pétrissage supplémentaire."
               ]
+            },
+            "es": {
+              "title": "A mano",
+              "instructions": [
+                "Amasa sobre una encimera limpia durante 8–10 minutos.",
+                "Incorpora 5 ml del agua reservada si la masa está dura.",
+                "Espera a que se incorpore el agua antes de añadir los últimos 5 ml si hacen falta.",
+                "Coge un trocito de masa para comprobar su elasticidad.",
+                "Estira despacio un trozo del tamaño de una nuez entre los dedos ligeramente humedecidos. La masa está lista si el centro se estira hasta dejar pasar la luz antes de romperse. Los copos de trigo pueden dejar pequeños agujeros en los bordes.",
+                "Amasa 1–2 minutos más si la masa se rompe enseguida, cuando aún está gruesa.",
+                "Repite la prueba tras el amasado adicional."
+              ]
             }
           },
           "timers": [
@@ -382,6 +485,9 @@
                 },
                 "fr": {
                   "label": "Vérifier la pâte pétrie à la main"
+                },
+                "es": {
+                  "label": "Comprueba la masa a mano"
                 }
               }
             }
@@ -422,6 +528,16 @@
           ],
           "caption": "La pâte gonflée forme un dôme dans le saladier.",
           "wait": "Jusqu’au double du volume"
+        },
+        "es": {
+          "title": "Deja levar la masa en el bol",
+          "instructions": [
+            "Deja la masa en el bol de la amasadora o devuélvela al bol donde la mezclaste si has amasado a mano.",
+            "Tapa el bol.",
+            "Deja que leve durante 60–90 minutos, hasta que duplique aproximadamente su volumen. Si hace frío en la cocina, dale más tiempo."
+          ],
+          "caption": "La masa se abomba en el bol.",
+          "wait": "Hasta que duplique su volumen"
         }
       },
       "duration": [
@@ -438,6 +554,9 @@
             },
             "fr": {
               "label": "Vérifier la première levée"
+            },
+            "es": {
+              "label": "Comprueba el primer levado"
             }
           }
         }
@@ -472,6 +591,14 @@
             "Choisissez la méthode au moule ou en cocotte ci-dessous."
           ],
           "caption": "Façonnez un pâton allongé pour le moule ou une boule pour la cocotte."
+        },
+        "es": {
+          "title": "Da forma al pan",
+          "instructions": [
+            "Saca la masa con cuidado y colócala sobre la encimera.",
+            "Elige una de las dos opciones que siguen, en molde o en cocotte."
+          ],
+          "caption": "Forma un rollo corto para el molde o una hogaza redonda para la cocotte."
         }
       },
       "options": [
@@ -496,6 +623,16 @@
                 "Pincez la soudure.",
                 "Posez le pâton dans le moule, soudure en dessous."
               ]
+            },
+            "es": {
+              "title": "Molde de pan",
+              "instructions": [
+                "Forra un molde de pan de 2 lb (unos 21 × 11 cm) con papel de horno.",
+                "Presiona suavemente la masa hasta formar un rectángulo grueso cuyo ancho coincida con el largo del molde. Así eliminas las burbujas de aire más grandes y consigues rebanadas más uniformes.",
+                "Enrolla la masa hasta formar un rollo corto y compacto.",
+                "Pellizca la unión para sellarla.",
+                "Coloca el rollo en el molde con la unión hacia abajo."
+              ]
             }
           }
         },
@@ -517,6 +654,15 @@
                 "Retournez la boule, soudure en dessous.",
                 "Ramenez la boule vers vous par petits mouvements en la faisant pivoter légèrement à chaque fois. Arrêtez quand la surface est tendue et la pâte encore gonflée.",
                 "Posez la boule, soudure en dessous, sur du papier cuisson adapté à 210 °C."
+              ]
+            },
+            "es": {
+              "title": "Cocotte",
+              "instructions": [
+                "Pliega suavemente los bordes hacia el centro para formar una hogaza redonda.",
+                "Dale la vuelta para que la unión quede hacia abajo.",
+                "Rodea la masa con las manos ahuecadas y arrástrala hacia ti con movimientos cortos, girándola un poco cada vez. Para cuando notes que la superficie está tensa. Procura que la masa no pierda volumen.",
+                "Coloca la hogaza con la unión hacia abajo sobre papel de horno apto para 210 °C."
               ]
             }
           }
@@ -552,6 +698,14 @@
           ],
           "caption": "Le pâton lève dans le moule ou sur le papier cuisson avant d’être enfourné.",
           "wait": "Jusqu’à ce que la pâte soit gonflée"
+        },
+        "es": {
+          "title": "Deja levar por segunda y última vez",
+          "instructions": [
+            "Cubre la masa ya formada sin apretarla."
+          ],
+          "caption": "La masa ya formada leva en el molde o sobre el papel de horno antes del horneado.",
+          "wait": "Hasta que se hinche"
         }
       },
       "duration": [
@@ -574,6 +728,13 @@
                 "Laissez lever 35 à 60 minutes, jusqu’à ce que le centre du pâton arrive à peu près au ras du moule.",
                 "Préchauffez le four à 190 °C en chaleur tournante pendant cette levée."
               ]
+            },
+            "es": {
+              "title": "Molde de pan",
+              "instructions": [
+                "Deja que leve durante 35–60 minutos, hasta que el centro de la masa llegue aproximadamente al borde del molde.",
+                "Precalienta el horno a 190 °C con ventilador durante este levado."
+              ]
             }
           },
           "timers": [
@@ -586,6 +747,9 @@
                 },
                 "fr": {
                   "label": "Vérifier la hauteur dans le moule"
+                },
+                "es": {
+                  "label": "Comprueba la altura en el molde"
                 }
               }
             }
@@ -608,6 +772,14 @@
                 "Préchauffez le four à 210 °C en chaleur tournante pendant cette levée.",
                 "Préchauffez la cocotte et son couvercle à mi-hauteur uniquement si le fabricant autorise le préchauffage à vide. Sinon, gardez la cocotte à température ambiante."
               ]
+            },
+            "es": {
+              "title": "Cocotte",
+              "instructions": [
+                "Deja que leve unos 35–60 minutos, hasta que se hinche. Al presionar suavemente con un dedo enharinado, la marca debe desaparecer poco a poco.",
+                "Precalienta el horno a 210 °C con ventilador durante este levado.",
+                "Precalienta la cocotte y la tapa a media altura solo si el fabricante permite precalentarla en vacío. De lo contrario, deja la cocotte a temperatura ambiente."
+              ]
             }
           },
           "timers": [
@@ -620,6 +792,9 @@
                 },
                 "fr": {
                   "label": "Vérifier la levée de la boule"
+                },
+                "es": {
+                  "label": "Comprueba la hogaza"
                 }
               }
             }
@@ -662,6 +837,17 @@
           ],
           "caption": "Le pain présente une croûte dorée et légèrement bombée.",
           "heat": "190 °C, chaleur tournante"
+        },
+        "es": {
+          "title": "Hornea el pan en el molde",
+          "instructions": [
+            "Sigue este paso si usas el molde y pasa directamente al enfriado.",
+            "Destapa el molde.",
+            "Hornea a media altura a 190 °C con ventilador durante 30–35 minutos, hasta que la corteza esté dorada.",
+            "Comprueba la temperatura del centro si usas un termómetro de sonda. Debe estar entre 93 y 96 °C."
+          ],
+          "caption": "El pan tiene una corteza dorada y ligeramente abombada.",
+          "heat": "190 °C con ventilador"
         }
       },
       "duration": [
@@ -678,6 +864,9 @@
             },
             "fr": {
               "label": "Vérifier la cuisson"
+            },
+            "es": {
+              "label": "Comprueba la corteza"
             }
           }
         }
@@ -712,6 +901,9 @@
             },
             "fr": {
               "label": "Vérifier le pain à couvert"
+            },
+            "es": {
+              "label": "Comprueba el pan tapado"
             }
           }
         }
@@ -740,6 +932,18 @@
           ],
           "caption": "Le couvercle retient la vapeur pendant que la boule gonfle dans le four.",
           "heat": "210 °C, chaleur tournante"
+        },
+        "es": {
+          "title": "Hornea en la cocotte tapada",
+          "instructions": [
+            "Sigue este paso si usas la cocotte.",
+            "Haz un corte transversal poco profundo en la parte superior de la hogaza con un cuchillo afilado o una cuchilla de panadero.",
+            "Introduce la masa en la cocotte sujetándola por el papel de horno y usa manoplas si la cocotte está caliente.",
+            "Pon la tapa para retener el vapor que desprende la masa. La propia masa genera todo el vapor necesario.",
+            "Hornea a media altura durante 20 minutos con la tapa puesta. Si la cocotte estaba a temperatura ambiente al empezar y el pan aún no ha subido ni ha adquirido firmeza, déjalo tapado un poco más."
+          ],
+          "caption": "La tapa retiene el vapor mientras la hogaza empieza a subir en el horno.",
+          "heat": "210 °C con ventilador"
         }
       }
     },
@@ -771,6 +975,9 @@
             },
             "fr": {
               "label": "Vérifier la croûte"
+            },
+            "es": {
+              "label": "Comprueba la corteza"
             }
           }
         }
@@ -797,6 +1004,17 @@
           ],
           "caption": "La boule entaillée dore dans la cocotte sans couvercle.",
           "heat": "190 °C, chaleur tournante"
+        },
+        "es": {
+          "title": "Termina el horneado sin tapa",
+          "instructions": [
+            "Levanta la tapa caliente con manoplas y aléjala de la cara para dejar salir el vapor.",
+            "Baja la temperatura del horno a 190 °C con ventilador.",
+            "Hornea sin tapa 15–20 minutos más, hasta que la corteza esté bien dorada.",
+            "Comprueba la temperatura del centro si usas un termómetro de sonda. Debe estar entre 93 y 96 °C."
+          ],
+          "caption": "La hogaza con el corte en la superficie se dora en la cocotte destapada.",
+          "heat": "190 °C con ventilador"
         }
       }
     },
@@ -837,6 +1055,18 @@
           "caption": "Le pain démoulé refroidit entier sur une grille.",
           "timing": "Environ 2 heures",
           "wait": "Jusqu’à refroidissement complet"
+        },
+        "es": {
+          "title": "Deja enfriar antes de cortar",
+          "instructions": [
+            "Pasa el pan recién horneado del molde o de la cocotte a una rejilla de inmediato.",
+            "Despega el papel de horno.",
+            "Deja enfriar unas 2 horas, hasta que el pan esté frío también por dentro.",
+            "Corta rebanadas de unos 12 mm de grosor para hacer tostadas."
+          ],
+          "caption": "El pan entero se enfría fuera del molde sobre una rejilla.",
+          "timing": "Unas 2 horas",
+          "wait": "Hasta que se enfríe por completo"
         }
       },
       "duration": [
@@ -853,6 +1083,9 @@
             },
             "fr": {
               "label": "Vérifier avant de trancher"
+            },
+            "es": {
+              "label": "Comprueba el pan antes de cortarlo"
             }
           }
         }
@@ -867,6 +1100,9 @@
         },
         "fr": {
           "text": "La farine de campagne utilisée ici contient des flocons de blé malté, des farines de blé et d’orge maltés et de la farine de seigle. Les flocons donnent un peu de croquant aux tranches grillées."
+        },
+        "es": {
+          "text": "La harina para pan rústico de esta receta contiene copos de trigo malteado, harinas de trigo y cebada malteados y centeno. Los copos dan un toque crujiente a la miga clara cuando tuestas el pan."
         }
       }
     },
@@ -877,6 +1113,9 @@
         },
         "fr": {
           "text": "Pour 390 g de farine, 250 ml d’eau donnent environ 64 % d’hydratation. Avec 245 ml, la pâte est plus ferme et la mie un peu plus serrée. Avec 255 ml, la pâte est plus collante et la mie peut être un peu plus alvéolée."
+        },
+        "es": {
+          "text": "Con 390 g de harina y 250 ml de agua, la hidratación es de aproximadamente el 64 %. Con 245 ml, la masa queda más firme y la miga algo más compacta. Con 255 ml, la masa resulta más pegajosa y la miga puede quedar algo más abierta."
         }
       }
     },
@@ -887,6 +1126,9 @@
         },
         "fr": {
           "text": "Pour une autre teneur en sel, multipliez par 0,15 la quantité de sel indiquée pour 100 g de beurre. Retranchez le résultat de 7 g pour obtenir la quantité de sel fin à ajouter. Par exemple, 15 g de beurre à 2 % de sel apportent 0,3 g de sel."
+        },
+        "es": {
+          "text": "Si la mantequilla tiene otro contenido de sal, multiplica la cantidad de sal por cada 100 g que indica la etiqueta por 0,15. Resta el resultado de 7 g para saber cuánta sal fina debes añadir. Por ejemplo, 15 g de mantequilla con un 2 % de sal aportan 0,3 g de sal."
         }
       }
     },
@@ -905,6 +1147,13 @@
             "label": "le guide de King Arthur Baking sur la vapeur (en anglais)",
             "url": "https://www.kingarthurbaking.com/blog/2024/04/26/baking-bread-with-steam-at-home"
           }
+        },
+        "es": {
+          "text": "Los tiempos de horneado en cocotte son orientativos para esta masa. Guíate por el color de la corteza y, si puedes medirla, por la temperatura del centro para saber cuándo está listo el pan. Para el método de horneado primero con tapa y luego sin ella, consulta la",
+          "source": {
+            "label": "guía de King Arthur Baking sobre el vapor",
+            "url": "https://www.kingarthurbaking.com/blog/2024/04/26/baking-bread-with-steam-at-home"
+          }
         }
       }
     }
@@ -916,6 +1165,9 @@
       },
       "fr": {
         "label": "Le petit livre de cuisine · recette originale"
+      },
+      "es": {
+        "label": "El pequeño recetario · receta original"
       }
     }
   },
@@ -950,6 +1202,22 @@
       ],
       "storage": {
         "freezer": "Congelez les tranches refroidies dans un sac de congélation fermé. Passez-les directement au grille-pain."
+      }
+    },
+    "es": {
+      "title": "Pan rústico con malta",
+      "description": "Un pan de miga tierna y sabor suave a malta. Hornéalo en un molde para obtener rebanadas uniformes para sándwiches o en una cocotte para conseguir una hogaza redonda de corteza más crujiente.",
+      "yield": "1 pan de unos 600 g una vez horneado",
+      "allergens": [
+        "Trigo, cebada y centeno (gluten)",
+        "Leche (mantequilla)"
+      ],
+      "setup": [
+        "Usa un molde de pan de 2 lb (unos 21 × 11 cm) o una cocotte con tapa apta para el horno. Ten a mano papel de horno y una rejilla.",
+        "Si usas amasadora, coloca el gancho de amasar y deja la masa en el bol de la máquina durante los 10 minutos de reposo y el primer levado."
+      ],
+      "storage": {
+        "freezer": "Congela las rebanadas frías en una bolsa de congelación bien cerrada. Tuéstalas sin descongelar."
       }
     }
   }

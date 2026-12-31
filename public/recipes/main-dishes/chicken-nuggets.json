@@ -18,6 +18,9 @@
             },
             "fr": {
               "name": "hauts de cuisse de poulet désossés, sans peau"
+            },
+            "es": {
+              "name": "contramuslo de pollo deshuesado y sin piel"
             }
           }
         },
@@ -34,6 +37,10 @@
             "fr": {
               "name": "gros œuf",
               "note": "pesé sans la coquille"
+            },
+            "es": {
+              "name": "huevo grande",
+              "note": "pesado sin cáscara"
             }
           }
         },
@@ -48,6 +55,10 @@
             "fr": {
               "name": "lait ou crème",
               "note": "environ 25 ml"
+            },
+            "es": {
+              "name": "leche o nata",
+              "note": "unos 25 ml"
             }
           }
         },
@@ -60,6 +71,9 @@
             },
             "fr": {
               "name": "chapelure"
+            },
+            "es": {
+              "name": "pan rallado"
             }
           }
         },
@@ -72,6 +86,9 @@
             },
             "fr": {
               "name": "farine de blé ordinaire"
+            },
+            "es": {
+              "name": "harina de trigo común"
             }
           }
         },
@@ -86,6 +103,10 @@
             "fr": {
               "name": "carotte",
               "note": "râpée très finement"
+            },
+            "es": {
+              "name": "zanahoria",
+              "note": "rallada muy fina"
             }
           }
         },
@@ -100,6 +121,10 @@
             "fr": {
               "name": "oignon",
               "note": "râpé très finement"
+            },
+            "es": {
+              "name": "cebolla",
+              "note": "rallada muy fina"
             }
           }
         },
@@ -116,6 +141,10 @@
             "fr": {
               "name": "sel",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "sal",
+              "unit": "cdta."
             }
           }
         },
@@ -132,6 +161,10 @@
             "fr": {
               "name": "paprika doux",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "pimentón dulce",
+              "unit": "cdta."
             }
           }
         },
@@ -148,6 +181,10 @@
             "fr": {
               "name": "thym séché",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "tomillo seco",
+              "unit": "cdta."
             }
           }
         },
@@ -162,6 +199,10 @@
             "fr": {
               "name": "huile neutre",
               "note": "tournesol ou colza"
+            },
+            "es": {
+              "name": "aceite de sabor neutro",
+              "note": "de girasol o de colza"
             }
           }
         }
@@ -172,6 +213,9 @@
         },
         "fr": {
           "title": "Nuggets de poulet"
+        },
+        "es": {
+          "title": "Nuggets de pollo"
         }
       }
     },
@@ -189,6 +233,10 @@
             "fr": {
               "name": "pommes de terre",
               "note": "épluchées"
+            },
+            "es": {
+              "name": "patatas",
+              "note": "peladas"
             }
           }
         },
@@ -201,6 +249,9 @@
             },
             "fr": {
               "name": "beurre"
+            },
+            "es": {
+              "name": "mantequilla"
             }
           }
         },
@@ -213,6 +264,9 @@
             },
             "fr": {
               "name": "huile d’olive ou de colza"
+            },
+            "es": {
+              "name": "aceite de oliva o de colza"
             }
           }
         },
@@ -229,6 +283,10 @@
             "fr": {
               "name": "sel",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "sal",
+              "unit": "cdta."
             }
           }
         },
@@ -250,6 +308,11 @@
               "name": "persil frais",
               "unit": "c. à soupe",
               "note": "finement haché"
+            },
+            "es": {
+              "name": "perejil fresco",
+              "unit": "cda.",
+              "note": "picado fino"
             }
           }
         }
@@ -260,6 +323,9 @@
         },
         "fr": {
           "title": "Pommes de terre persillées"
+        },
+        "es": {
+          "title": "Patatas con perejil"
         }
       }
     },
@@ -280,6 +346,10 @@
             "fr": {
               "name": "pommes de taille moyenne",
               "note": "pesées avant épluchage"
+            },
+            "es": {
+              "name": "manzanas medianas",
+              "note": "pesadas antes de pelarlas"
             }
           }
         },
@@ -295,6 +365,9 @@
             },
             "fr": {
               "name": "eau"
+            },
+            "es": {
+              "name": "agua"
             }
           }
         },
@@ -315,6 +388,11 @@
               "name": "cannelle",
               "quantity": "Une toute petite pincée",
               "note": "facultative, une toute petite pincée si utilisée"
+            },
+            "es": {
+              "name": "canela",
+              "quantity": "Una pizca muy pequeña",
+              "note": "opcional, solo una pizquita"
             }
           }
         }
@@ -325,6 +403,9 @@
         },
         "fr": {
           "title": "Compote de pommes"
+        },
+        "es": {
+          "title": "Compota de manzana"
         }
       }
     }
@@ -340,6 +421,11 @@
         "counter": "Réfrigérez dans les 2 heures suivant la cuisson.",
         "fridge": "48 heures entre 0 et 5 °C.",
         "freezer": "1 à 3 mois pour les nuggets cuits à −18 °C ou moins, pour une qualité optimale."
+      },
+      "es": {
+        "counter": "Refrigera antes de que pasen 2 horas desde la cocción.",
+        "fridge": "48 horas a 0–5 °C.",
+        "freezer": "Para conservar la calidad de los nuggets cocinados, consúmelos en 1–3 meses si los congelas a −18 °C o menos."
       }
     }
   },
@@ -350,6 +436,9 @@
       },
       "fr": {
         "label": "Carnet de recettes de l’auteur"
+      },
+      "es": {
+        "label": "Notas del recetario del autor"
       }
     }
   },
@@ -377,6 +466,9 @@
             },
             "fr": {
               "label": "Faire mijoter la compote"
+            },
+            "es": {
+              "label": "Cuece la compota a hervor suave"
             }
           }
         }
@@ -408,6 +500,19 @@
             "Faites cuire à feu moyen de 12 à 15 minutes, jusqu’à ce que les pommes s’écrasent à la fourchette."
           ],
           "caption": "Faites cuire les petits morceaux de pomme à couvert avec l’eau jusqu’à ce qu’ils soient tendres."
+        },
+        "es": {
+          "title": "Cuece las manzanas a hervor suave",
+          "heat": "Fuego medio",
+          "instructions": [
+            "Pela las manzanas.",
+            "Retírales el corazón.",
+            "Córtalas en trozos de 1–2 cm.",
+            "Pon las manzanas, el agua y, si quieres, la canela en un cazo.",
+            "Tapa el cazo.",
+            "Cuece a fuego medio durante 12–15 minutos, hasta que puedas aplastar las manzanas con un tenedor."
+          ],
+          "caption": "Cuece los trocitos de manzana con el agua y el cazo tapado hasta que estén tiernos."
         }
       }
     },
@@ -443,6 +548,17 @@
             "Laissez refroidir la compote pendant la préparation des pommes de terre."
           ],
           "caption": "Écrasez les pommes fondantes à la fourchette en gardant quelques morceaux."
+        },
+        "es": {
+          "title": "Aplasta las manzanas para la compota",
+          "heat": "Fuera del fuego",
+          "wait": "Hasta que se enfríe",
+          "instructions": [
+            "Retira el cazo del fuego.",
+            "Aplasta las manzanas con un tenedor, dejando algunos trozos enteros.",
+            "Deja enfriar la compota mientras preparas las patatas."
+          ],
+          "caption": "Aplasta las manzanas tiernas con un tenedor y deja algunos trozos para dar textura a la compota."
         }
       }
     },
@@ -469,6 +585,9 @@
             },
             "fr": {
               "label": "Précuire les pommes de terre"
+            },
+            "es": {
+              "label": "Cuece las patatas"
             }
           }
         }
@@ -498,6 +617,18 @@
             "Faites cuire à petite ébullition de 10 à 12 minutes avant d’égoutter."
           ],
           "caption": "Faites cuire les dés de pommes de terre à petite ébullition avant de les rôtir."
+        },
+        "es": {
+          "title": "Da una primera cocción a las patatas",
+          "heat": "Hervor suave",
+          "timing": "10–12 min desde que empiece a hervir",
+          "instructions": [
+            "Corta las patatas peladas en dados de 1,5 cm.",
+            "Pon los dados en agua fría con sal.",
+            "Lleva el agua a ebullición suave.",
+            "Mantén un hervor suave durante 10–12 minutos antes de escurrir las patatas."
+          ],
+          "caption": "Cuece los dados de patata a hervor suave antes de asarlos."
         }
       }
     },
@@ -536,6 +667,17 @@
             "Préchauffez le four à 200 °C (180 °C en chaleur tournante)."
           ],
           "caption": "Égouttez les dés de pommes de terre et laissez la vapeur s’échapper pour en sécher la surface."
+        },
+        "es": {
+          "title": "Deja que se sequen las patatas",
+          "heat": "Fuera del fuego",
+          "wait": "2 min después de escurrirlas",
+          "instructions": [
+            "Escurre las patatas.",
+            "Deja que se sequen con el calor residual durante 2 minutos.",
+            "Calienta el horno a 200 °C (180 °C con ventilador)."
+          ],
+          "caption": "Escurre los dados de patata cocidos y deja que se seque la superficie a medida que salga el vapor."
         }
       }
     },
@@ -564,6 +706,9 @@
             },
             "fr": {
               "label": "Rôtir les pommes de terre"
+            },
+            "es": {
+              "label": "Asa las patatas"
             }
           }
         }
@@ -593,6 +738,18 @@
             "Mélangez-les délicatement avec le persil haché."
           ],
           "caption": "Retournez les pommes de terre à mi-cuisson. Ajoutez le persil à la sortie du four."
+        },
+        "es": {
+          "title": "Asa las patatas",
+          "heat": "Horno a 200 °C / 180 °C con ventilador",
+          "instructions": [
+            "Mezcla los dados de patata con la mantequilla y el aceite.",
+            "Ásalos durante 15–20 minutos.",
+            "Dales la vuelta a mitad del horneado.",
+            "Saca las patatas del horno.",
+            "Mézclalas suavemente con el perejil picado."
+          ],
+          "caption": "Da la vuelta a las patatas a mitad del horneado. Añade el perejil al sacarlas del horno."
         }
       }
     },
@@ -632,6 +789,16 @@
             "Incorporez les légumes râpés au poulet."
           ],
           "caption": "Mixez le poulet par impulsions jusqu’à obtenir une pâte épaisse, puis incorporez la carotte et l’oignon râpés."
+        },
+        "es": {
+          "title": "Tritura la mezcla para los nuggets",
+          "instructions": [
+            "Pon el pollo, el huevo, la leche o la nata, la sal, el pimentón y el tomillo en una batidora de vaso o un robot de cocina.",
+            "Tritura con 5–7 pulsaciones cortas hasta obtener una pasta espesa.",
+            "Exprime bien la zanahoria y la cebolla ralladas para eliminar el líquido.",
+            "Mezcla las verduras ralladas con el pollo."
+          ],
+          "caption": "Tritura el pollo con pulsaciones cortas hasta obtener una pasta espesa e incorpora la zanahoria y la cebolla ralladas."
         }
       }
     },
@@ -667,6 +834,13 @@
                 "Farinez légèrement chaque nugget.",
                 "Roulez-le dans la chapelure."
               ]
+            },
+            "es": {
+              "title": "Harina y pan rallado",
+              "instructions": [
+                "Enharina ligeramente cada nugget.",
+                "Rebózalo en pan rallado."
+              ]
             }
           }
         },
@@ -682,6 +856,12 @@
               "title": "Croûte plus tendre",
               "instructions": [
                 "Roulez chaque nugget directement dans la chapelure."
+              ]
+            },
+            "es": {
+              "title": "Empanado más tierno",
+              "instructions": [
+                "Pasa cada nugget directamente por pan rallado."
               ]
             }
           }
@@ -702,6 +882,13 @@
             "Façonnez de petits nuggets avec les mains humides."
           ],
           "caption": "Façonnez de petits nuggets avec les mains humides, puis passez-les dans la farine et la chapelure."
+        },
+        "es": {
+          "title": "Forma y empana los nuggets",
+          "instructions": [
+            "Forma nuggets pequeños con las manos húmedas."
+          ],
+          "caption": "Forma nuggets pequeños con las manos húmedas y pásalos primero por harina y después por pan rallado."
         }
       }
     },
@@ -737,6 +924,9 @@
             },
             "fr": {
               "label": "Vérifier la cuisson des nuggets frais"
+            },
+            "es": {
+              "label": "Comprueba los nuggets frescos"
             }
           }
         }
@@ -768,6 +958,19 @@
             "Retournez-les à mi-cuisson."
           ],
           "caption": "Faites cuire les nuggets en une seule couche dans la friteuse à air et retournez-les à mi-cuisson."
+        },
+        "es": {
+          "title": "Cocina los nuggets en una sola capa",
+          "heat": "Freidora de aire a 180 °C",
+          "timing": "10–12 min por tanda de nuggets frescos, tras el precalentamiento",
+          "instructions": [
+            "Precalienta la freidora de aire a 180 °C durante 3–5 minutos.",
+            "Pincela los nuggets con una capa fina de aceite.",
+            "Colócalos en una sola capa en la cesta, por tandas si es necesario.",
+            "Cocina los nuggets frescos en la freidora de aire durante 10–12 minutos.",
+            "Dales la vuelta a mitad de la cocción."
+          ],
+          "caption": "Cocina los nuggets en una sola capa en la freidora de aire y dales la vuelta a mitad de la cocción."
         }
       }
     },
@@ -811,6 +1014,17 @@
             "Servez avec les pommes de terre persillées et la compote refroidie."
           ],
           "caption": "Insérez la sonde au cœur d’un nugget épais et vérifiez qu’il atteint 74 °C (165 °F)."
+        },
+        "es": {
+          "title": "Comprueba la temperatura interior",
+          "heat": "Freidora de aire a 180 °C si hace falta",
+          "instructions": [
+            "Introduce un termómetro de cocina en el nugget más grueso de cada tanda.",
+            "Comprueba que el centro alcance los 74 °C (165 °F).",
+            "Prolonga la cocción si el centro está por debajo de esa temperatura.",
+            "Sirve con las patatas con perejil y la compota ya fría."
+          ],
+          "caption": "Introduce la sonda en el centro de un nugget grueso y comprueba que alcance los 74 °C (165 °F)."
         }
       }
     }
@@ -823,6 +1037,9 @@
         },
         "fr": {
           "text": "Vous pouvez préparer les nuggets pendant que les pommes de terre rôtissent."
+        },
+        "es": {
+          "text": "Puedes preparar los nuggets mientras se asan las patatas."
         }
       }
     },
@@ -833,6 +1050,9 @@
         },
         "fr": {
           "text": "Assaisonnez les portions adultes de poivre noir ou de paprika fumé après cuisson."
+        },
+        "es": {
+          "text": "Sazona las raciones de los adultos con pimienta negra o pimentón ahumado después de la cocción."
         }
       }
     },
@@ -843,6 +1063,9 @@
         },
         "fr": {
           "text": "Pour une croûte plus tendre, panez les nuggets avec de la chapelure seule."
+        },
+        "es": {
+          "text": "Para que el empanado quede más tierno, pasa los nuggets solo por pan rallado."
         }
       }
     },
@@ -853,6 +1076,9 @@
         },
         "fr": {
           "text": "Remplacez la carotte par le même poids de courgette ou de céleri-rave et pressez bien le légume râpé. De la semoule de couscous au beurre ou de petites pâtes en coquille peuvent remplacer les pommes de terre."
+        },
+        "es": {
+          "text": "Puedes sustituir la zanahoria por el mismo peso de calabacín o de apionabo. Exprímelo igual de bien. En lugar de patatas puedes servir cuscús con mantequilla o pasta en forma de conchitas."
         }
       }
     },
@@ -863,6 +1089,9 @@
         },
         "fr": {
           "text": "Pour cuire les nuggets surgelés crus, commencez à vérifier la cuisson environ 3 à 4 minutes plus tard, à la même température. Poursuivez jusqu’à ce que chaque fournée atteigne la même température à cœur."
+        },
+        "es": {
+          "text": "Si congelaste los nuggets en crudo y los cocinas sin descongelar, mantén la misma temperatura y haz la primera comprobación unos 3–4 minutos más tarde. Sigue cocinando hasta que cada tanda alcance la misma temperatura interior."
         }
       }
     },
@@ -875,6 +1104,9 @@
           },
           "fr": {
             "label": "Food Standards Agency · Conservation des restes"
+          },
+          "es": {
+            "label": "Food Standards Agency · Refrigeración de las sobras"
           }
         }
       },
@@ -884,6 +1116,9 @@
         },
         "fr": {
           "text": "Répartissez les restes en petites portions pour les refroidir. Réfrigérez-les dans les 2 heures suivant la cuisson."
+        },
+        "es": {
+          "text": "Enfría las sobras en porciones pequeñas. Refrigéralas antes de que pasen 2 horas desde la cocción."
         }
       }
     },
@@ -896,6 +1131,9 @@
           },
           "fr": {
             "label": "FoodSafety.gov · Conservation au froid"
+          },
+          "es": {
+            "label": "FoodSafety.gov · Tabla de conservación de alimentos en frío"
           }
         }
       },
@@ -905,6 +1143,9 @@
         },
         "fr": {
           "text": "La durée au congélateur correspond à la qualité du plat cuit."
+        },
+        "es": {
+          "text": "El tiempo de congelación es orientativo y se refiere a la calidad del plato cocinado."
         }
       }
     }
@@ -918,6 +1159,9 @@
           },
           "fr": {
             "text": "Plantez un thermomètre de cuisine dans la partie la plus épaisse d’un gros nugget pour vérifier qu’il atteint 74 °C (165 °F), y compris si vous le cuisez surgelé."
+          },
+          "es": {
+            "text": "Usa un termómetro de cocina en la parte más gruesa de un nugget grande para confirmar que alcanza los 74 °C (165 °F), también si lo cocinas sin descongelar."
           }
         }
       }
@@ -931,6 +1175,9 @@
           },
           "fr": {
             "label": "FoodSafety.gov · Températures de cuisson"
+          },
+          "es": {
+            "label": "FoodSafety.gov · Temperaturas de cocción"
           }
         }
       }
@@ -941,6 +1188,9 @@
       },
       "fr": {
         "title": "Vérifier la cuisson des nuggets"
+      },
+      "es": {
+        "title": "Comprueba los nuggets"
       }
     }
   },
@@ -975,6 +1225,22 @@
         "Lait",
         "Blé",
         "Céleri si vous remplacez la carotte par du céleri-rave"
+      ]
+    },
+    "es": {
+      "title": "Nuggets de pollo en freidora de aire",
+      "cookingTime": "Compota 12–15 min, patatas 25–32 min, nuggets frescos 10–12 min por tanda",
+      "restTime": "Deja que las patatas se sequen con el calor residual durante 2 min. Deja enfriar la compota.",
+      "description": "Nuggets de pollo con zanahoria y cebolla, acompañados de patatas con perejil y compota de manzana con tropezones.",
+      "setup": [
+        "Asa las patatas a 200 °C (180 °C con ventilador).",
+        "Cocina los nuggets en una sola capa en la freidora de aire a 180 °C."
+      ],
+      "allergens": [
+        "Huevo",
+        "Leche",
+        "Trigo",
+        "Apio si usas apionabo en lugar de zanahoria"
       ]
     }
   }

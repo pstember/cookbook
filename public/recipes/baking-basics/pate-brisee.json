@@ -18,6 +18,9 @@
             },
             "fr": {
               "name": "farine"
+            },
+            "es": {
+              "name": "harina"
             }
           }
         },
@@ -32,6 +35,10 @@
             "fr": {
               "name": "beurre",
               "note": "souple et coupé en morceaux"
+            },
+            "es": {
+              "name": "mantequilla",
+              "note": "ablandada y cortada en trozos"
             }
           }
         },
@@ -48,6 +55,10 @@
             "fr": {
               "name": "sel fin",
               "unit": "pincées"
+            },
+            "es": {
+              "name": "sal fina",
+              "unit": "pizcas"
             }
           }
         },
@@ -62,6 +73,9 @@
             },
             "fr": {
               "name": "jaune d’œuf"
+            },
+            "es": {
+              "name": "yema de huevo"
             }
           }
         },
@@ -79,6 +93,10 @@
             "fr": {
               "name": "eau",
               "note": "à ajuster selon la consistance"
+            },
+            "es": {
+              "name": "agua",
+              "note": "ajusta la cantidad hasta conseguir la consistencia adecuada"
             }
           }
         }
@@ -89,6 +107,9 @@
         },
         "fr": {
           "title": "Pâte"
+        },
+        "es": {
+          "title": "Masa"
         }
       }
     }
@@ -117,6 +138,12 @@
               "instructions": [
                 "Sablez le mélange du bout des doigts jusqu’à obtenir une texture de sable grossier."
               ]
+            },
+            "es": {
+              "title": "A mano",
+              "instructions": [
+                "Frota la mezcla con las yemas de los dedos hasta que tenga la textura de arena gruesa."
+              ]
             }
           }
         },
@@ -132,6 +159,12 @@
               "title": "Au robot",
               "instructions": [
                 "Travaillez le mélange à la feuille jusqu’à obtenir une texture de sable grossier."
+              ]
+            },
+            "es": {
+              "title": "Con amasadora",
+              "instructions": [
+                "Trabaja la mezcla con el accesorio de pala hasta que parezca arena gruesa."
               ]
             }
           }
@@ -152,6 +185,13 @@
             "Réunissez la farine, le sel et les morceaux de beurre dans un bol."
           ],
           "caption": "Sablez le beurre et la farine du bout des doigts jusqu’à obtenir un sable grossier."
+        },
+        "es": {
+          "title": "Integra la mantequilla en la harina",
+          "instructions": [
+            "Pon la harina, la sal y la mantequilla troceada en un bol."
+          ],
+          "caption": "Frota la mantequilla y la harina con las yemas de los dedos hasta obtener la textura de arena gruesa."
         }
       }
     },
@@ -183,6 +223,14 @@
             "Ajoutez l’eau peu à peu, juste assez pour que la pâte se tienne sans s’effriter."
           ],
           "caption": "Ajoutez le jaune et versez l’eau petit à petit. Arrêtez dès que la pâte se rassemble."
+        },
+        "es": {
+          "title": "Liga la masa",
+          "instructions": [
+            "Incorpora la yema.",
+            "Añade el agua poco a poco, solo hasta que la masa se mantenga unida sin desmigarse."
+          ],
+          "caption": "Añade la yema y ve incorporando el agua poco a poco. Para en cuanto la masa se mantenga unida."
         }
       }
     },
@@ -216,6 +264,15 @@
             "Rassemblez la pâte avec une corne ou une spatule."
           ],
           "caption": "Aplatissez brièvement la pâte du talon de la main, puis rassemblez-la avec une corne."
+        },
+        "es": {
+          "title": "Aplasta los trozos de mantequilla",
+          "instructions": [
+            "Vuelca la masa sobre la superficie de trabajo.",
+            "Presiona brevemente la masa hacia delante con la base de la palma de la mano para aplanar los trozos de mantequilla que aún se vean.",
+            "Recoge la masa con una rasqueta o espátula."
+          ],
+          "caption": "Presiona brevemente con la base de la palma de la mano y recoge la masa con una rasqueta."
         }
       }
     },
@@ -251,6 +308,16 @@
           ],
           "tip": "Vous pouvez préparer la pâte plusieurs heures à l’avance ou la veille.",
           "caption": "Enveloppez bien la pâte avant de la laisser reposer au frais."
+        },
+        "es": {
+          "title": "Enfría la masa",
+          "wait": "Hasta el momento de usarla",
+          "instructions": [
+            "Envuelve la masa.",
+            "Guárdala en la nevera hasta el momento de usarla."
+          ],
+          "tip": "Puedes preparar la masa con varias horas de antelación o el día anterior.",
+          "caption": "Envuelve bien la masa antes de enfriarla."
         }
       }
     }
@@ -263,6 +330,9 @@
         },
         "fr": {
           "text": "Arrêtez de mélanger dès que la pâte se tient. Versez l’eau peu à peu pour pouvoir ajuster la quantité."
+        },
+        "es": {
+          "text": "Deja de mezclar en cuanto la masa se mantenga unida. Añade el agua poco a poco para ver cuándo tiene suficiente."
         }
       }
     }
@@ -274,6 +344,9 @@
       },
       "fr": {
         "fridge": "Gardez la pâte enveloppée plusieurs heures ou une nuit avant de l’utiliser."
+      },
+      "es": {
+        "fridge": "Guárdala bien envuelta durante varias horas o toda la noche antes de usarla."
       }
     }
   },
@@ -287,6 +360,10 @@
       "fr": {
         "credit": "Technique d’après",
         "label": "Meilleur du Chef · Pâte brisée"
+      },
+      "es": {
+        "credit": "Técnica de",
+        "label": "Meilleur du Chef – Masa quebrada"
       }
     }
   },
@@ -309,6 +386,16 @@
         "Blé (gluten)",
         "Œuf",
         "Lait"
+      ]
+    },
+    "es": {
+      "title": "Masa quebrada",
+      "restTime": "Guárdala en la nevera hasta que la necesites. Puedes prepararla el día anterior.",
+      "description": "Una masa de mantequilla y yema de huevo para tartas dulces o saladas.",
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevo",
+        "Leche"
       ]
     }
   }

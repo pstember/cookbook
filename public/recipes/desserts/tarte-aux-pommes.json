@@ -15,6 +15,10 @@
         "fr": {
           "label": "Cuisson à blanc",
           "value": "15 min"
+        },
+        "es": {
+          "label": "Horneado en blanco",
+          "value": "15 min"
         }
       }
     },
@@ -28,6 +32,10 @@
         "fr": {
           "label": "Cuisson finale",
           "value": "Environ 30 min"
+        },
+        "es": {
+          "label": "Horneado final",
+          "value": "Unos 30 min"
         }
       }
     }
@@ -46,6 +54,9 @@
             },
             "fr": {
               "name": "farine"
+            },
+            "es": {
+              "name": "harina"
             }
           }
         },
@@ -58,6 +69,9 @@
             },
             "fr": {
               "name": "beurre ramolli"
+            },
+            "es": {
+              "name": "mantequilla ablandada"
             }
           }
         },
@@ -72,6 +86,9 @@
             },
             "fr": {
               "name": "jaune d’œuf"
+            },
+            "es": {
+              "name": "yema de huevo"
             }
           }
         },
@@ -89,6 +106,10 @@
             "fr": {
               "name": "eau",
               "note": "ajuster au besoin"
+            },
+            "es": {
+              "name": "agua",
+              "note": "ajusta la cantidad según sea necesario"
             }
           }
         },
@@ -105,6 +126,10 @@
             "fr": {
               "name": "sel",
               "unit": "pincées"
+            },
+            "es": {
+              "name": "sal",
+              "unit": "pizcas"
             }
           }
         }
@@ -115,6 +140,9 @@
         },
         "fr": {
           "title": "Pâte brisée"
+        },
+        "es": {
+          "title": "Masa quebrada"
         }
       }
     },
@@ -135,6 +163,10 @@
             "fr": {
               "name": "pommes à cuire Bramley",
               "note": "à peser après avoir retiré le trognon, puis à couper en morceaux. On peut utiliser le même poids de pommes à croquer (environ 6)"
+            },
+            "es": {
+              "name": "manzanas Bramley para cocinar",
+              "note": "pésalas sin el corazón y luego trocéalas. Si las sustituyes por manzanas de mesa, usa el mismo peso (unas 6 manzanas)"
             }
           }
         },
@@ -152,6 +184,10 @@
             "fr": {
               "name": "eau",
               "note": "100 g (100 ml) pour une compote avec des morceaux, ou 300 g (300 ml) pour une purée lisse"
+            },
+            "es": {
+              "name": "agua",
+              "note": "usa 100 g (100 ml) para una compota con trozos o 300 g (300 ml) para un puré fino"
             }
           }
         },
@@ -170,6 +206,11 @@
               "name": "bâton de cannelle",
               "unit": "pouces",
               "note": "ou environ 1,3 g (½ c. à café) de cannelle moulue"
+            },
+            "es": {
+              "name": "canela en rama",
+              "unit": "pulgadas",
+              "note": "o unos 1,3 g (½ cdta.) de canela molida"
             }
           }
         },
@@ -188,6 +229,11 @@
               "name": "jus de citron",
               "unit": "c. à soupe",
               "note": "ajouter 14 g (1 c. à soupe) de plus selon le goût"
+            },
+            "es": {
+              "name": "zumo de limón",
+              "unit": "cda.",
+              "note": "añade otros 14 g (1 cda.) si quieres"
             }
           }
         },
@@ -202,6 +248,10 @@
             "fr": {
               "name": "sucre cristallisé",
               "note": "facultatif, à doser selon le goût"
+            },
+            "es": {
+              "name": "azúcar granulado",
+              "note": "opcional, al gusto"
             }
           }
         }
@@ -212,6 +262,9 @@
         },
         "fr": {
           "title": "Compote de pommes"
+        },
+        "es": {
+          "title": "Compota de manzana"
         }
       }
     },
@@ -232,6 +285,10 @@
             "fr": {
               "name": "pommes Golden",
               "note": "à peser après avoir retiré le trognon"
+            },
+            "es": {
+              "name": "manzanas Golden",
+              "note": "pesadas sin el corazón"
             }
           }
         },
@@ -246,6 +303,9 @@
             },
             "fr": {
               "name": "jaune d’œuf"
+            },
+            "es": {
+              "name": "yema de huevo"
             }
           }
         },
@@ -262,6 +322,10 @@
             "fr": {
               "name": "eau",
               "unit": "c. à soupe"
+            },
+            "es": {
+              "name": "agua",
+              "unit": "cda."
             }
           }
         }
@@ -272,6 +336,9 @@
         },
         "fr": {
           "title": "Garniture"
+        },
+        "es": {
+          "title": "Cobertura"
         }
       }
     }
@@ -307,6 +374,15 @@
             "Ajoutez l’eau peu à peu jusqu’à ce que la pâte se rassemble."
           ],
           "caption": "Sablez le beurre, la farine et le sel du bout des doigts."
+        },
+        "es": {
+          "title": "Prepara la masa quebrada",
+          "instructions": [
+            "Frota la mantequilla con la harina y la sal entre los dedos hasta obtener una textura arenosa.",
+            "Incorpora la yema.",
+            "Añade el agua poco a poco hasta que la masa se mantenga unida."
+          ],
+          "caption": "Frota la mantequilla con la harina y la sal con las yemas de los dedos hasta obtener una textura arenosa."
         }
       }
     },
@@ -340,6 +416,15 @@
             "Réfrigérez-la avant de l’étaler."
           ],
           "caption": "Enveloppez la pâte brisée avant de la faire reposer au frais."
+        },
+        "es": {
+          "title": "Deja reposar la masa",
+          "wait": "Enfría la masa antes de estirarla",
+          "instructions": [
+            "Envuelve la masa.",
+            "Métela en la nevera antes de estirarla."
+          ],
+          "caption": "Envuelve la masa quebrada antes de dejarla reposar en la nevera."
         }
       }
     },
@@ -369,6 +454,13 @@
             "Étalez la pâte reposée en un disque mince sur le plan de travail légèrement fariné."
           ],
           "caption": "Étalez la pâte refroidie en un disque mince sur un plan de travail légèrement fariné."
+        },
+        "es": {
+          "title": "Estira la masa",
+          "instructions": [
+            "Estira la masa reposada con un rodillo sobre una superficie ligeramente enharinada hasta formar un disco fino."
+          ],
+          "caption": "Estira la masa fría con un rodillo sobre una superficie ligeramente enharinada hasta formar un disco fino."
         }
       }
     },
@@ -398,6 +490,13 @@
             "Foncez le fond et les bords du moule à tarte avec la pâte."
           ],
           "caption": "Foncez le fond et les bords du moule avec la pâte étalée."
+        },
+        "es": {
+          "title": "Forra el molde",
+          "instructions": [
+            "Ajusta la masa con cuidado al fondo y a las paredes del molde para tartas."
+          ],
+          "caption": "Ajusta la masa estirada al fondo y a las paredes del molde con cuidado."
         }
       }
     },
@@ -431,6 +530,15 @@
             "Remplissez le fond de tarte de billes de cuisson."
           ],
           "caption": "Chemisez la pâte crue de papier cuisson avant d’ajouter les billes de cuisson."
+        },
+        "es": {
+          "title": "Pon peso sobre la masa",
+          "instructions": [
+            "Precalienta el horno a 180 °C.",
+            "Cubre la masa con papel de horno.",
+            "Rellena la base cubierta de papel con legumbres secas para hornear."
+          ],
+          "caption": "Cubre la masa cruda con papel de horno antes de añadir las legumbres."
         }
       }
     },
@@ -459,6 +567,9 @@
             },
             "fr": {
               "label": "Cuire le fond de tarte à blanc"
+            },
+            "es": {
+              "label": "Hornea la base de la tarta en blanco"
             }
           }
         }
@@ -482,6 +593,15 @@
             "Retirez ensemble le papier et les billes."
           ],
           "caption": "Après la cuisson à blanc, retirez ensemble le papier et les billes pour dégager le fond de tarte."
+        },
+        "es": {
+          "title": "Hornea la base en blanco",
+          "heat": "180 °C",
+          "instructions": [
+            "Hornea la base con el peso a 180 °C durante 15 minutos.",
+            "Retira el papel junto con las legumbres."
+          ],
+          "caption": "Tras el horneado en blanco, levanta el papel con las legumbres para dejar la base al descubierto."
         }
       }
     },
@@ -514,6 +634,15 @@
             "Faites cuire jusqu’à ce que les pommes soient tendres."
           ],
           "caption": "Une fois les morceaux de pomme tendres, retirez le bâton de cannelle si vous en avez utilisé un."
+        },
+        "es": {
+          "title": "Cuece las manzanas",
+          "heat": "Al fuego",
+          "instructions": [
+            "Pon las manzanas de cocinar troceadas, el agua, la canela y el zumo de limón en un cazo.",
+            "Cuece hasta que los trozos de manzana estén tiernos."
+          ],
+          "caption": "Cuando la manzana esté tierna, retira la rama de canela si la has usado."
         }
       }
     },
@@ -541,6 +670,12 @@
               "instructions": [
                 "Écrasez les pommes en gardant quelques morceaux."
               ]
+            },
+            "es": {
+              "title": "Con trozos",
+              "instructions": [
+                "Aplasta las manzanas cocidas sin deshacer todos los trozos."
+              ]
             }
           }
         },
@@ -556,6 +691,12 @@
               "title": "Lisse",
               "instructions": [
                 "Mixez les pommes en purée lisse."
+              ]
+            },
+            "es": {
+              "title": "Puré fino",
+              "instructions": [
+                "Tritura las manzanas hasta obtener un puré fino."
               ]
             }
           }
@@ -578,6 +719,14 @@
             "Retirez le bâton de cannelle si vous en avez utilisé un."
           ],
           "caption": "Écrasez les pommes pour garder des morceaux, ou mixez-les pour une purée plus lisse."
+        },
+        "es": {
+          "title": "Termina la compota",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Retira la rama de canela si la has usado."
+          ],
+          "caption": "Aplasta la manzana para una compota con trozos o tritúrala para un puré más fino."
         }
       }
     },
@@ -611,6 +760,15 @@
             "Laissez refroidir la compote avant de garnir le fond de tarte."
           ],
           "caption": "Laissez refroidir la compote avant de l’étaler sur la pâte."
+        },
+        "es": {
+          "title": "Deja enfriar la compota",
+          "wait": "Hasta que esté fría",
+          "instructions": [
+            "Endulza al gusto si hace falta.",
+            "Deja enfriar la compota antes de rellenar la base."
+          ],
+          "caption": "Deja enfriar la compota antes de extenderla sobre la masa."
         }
       }
     },
@@ -645,6 +803,13 @@
             "Étalez la compote refroidie en couche régulière sur le fond de tarte."
           ],
           "caption": "Étalez la compote refroidie en couche régulière sur le fond de tarte."
+        },
+        "es": {
+          "title": "Rellena la base",
+          "instructions": [
+            "Extiende la compota fría de manera uniforme sobre la base de masa quebrada."
+          ],
+          "caption": "Reparte la compota fría en una capa uniforme sobre el fondo de la tarta."
         }
       }
     },
@@ -672,6 +837,14 @@
             "Disposez les lamelles sur la compote en les faisant se chevaucher."
           ],
           "caption": "Disposez les fines lamelles de pomme en les faisant se chevaucher."
+        },
+        "es": {
+          "title": "Coloca las láminas de manzana",
+          "instructions": [
+            "Corta las manzanas Golden en láminas finas.",
+            "Coloca las láminas ligeramente superpuestas sobre la compota."
+          ],
+          "caption": "Coloca las láminas finas de manzana de manera que se solapen."
         }
       }
     },
@@ -701,6 +874,14 @@
             "Badigeonnez légèrement les lamelles de pomme de dorure."
           ],
           "caption": "Badigeonnez légèrement les lamelles de pomme avec la dorure au jaune d’œuf."
+        },
+        "es": {
+          "title": "Pinta las manzanas",
+          "instructions": [
+            "Mezcla la yema restante con 15 g (1 cda.) de agua.",
+            "Pinta ligeramente las láminas de manzana con la mezcla."
+          ],
+          "caption": "Pinta ligeramente la parte visible de las manzanas con la mezcla de yema y agua."
         }
       }
     },
@@ -746,6 +927,15 @@
             "Enfournez à 180 °C pour environ 30 minutes, jusqu’à ce que la pâte soit dorée et les pommes tendres."
           ],
           "caption": "Faites cuire la tarte dorée à l’œuf jusqu’à ce que la pâte soit dorée."
+        },
+        "es": {
+          "title": "Hornea la tarta",
+          "timing": "Unos 30 min",
+          "heat": "180 °C",
+          "instructions": [
+            "Hornea a 180 °C unos 30 minutos, hasta que la masa esté dorada y las manzanas tiernas."
+          ],
+          "caption": "Hornea la tarta de manzana pintada con yema hasta que la masa esté dorada."
         }
       }
     },
@@ -787,6 +977,15 @@
             "Démoulez la tarte refroidie."
           ],
           "caption": "Laissez refroidir la tarte dans son moule quand la pâte est dorée et les pommes tendres."
+        },
+        "es": {
+          "title": "Deja enfriar antes de desmoldar",
+          "wait": "Hasta que esté fría",
+          "instructions": [
+            "Deja enfriar la tarta en el molde.",
+            "Desmolda la tarta fría."
+          ],
+          "caption": "Cuando la masa esté dorada y las manzanas tiernas, deja enfriar la tarta en el molde."
         }
       }
     }
@@ -799,6 +998,9 @@
         },
         "fr": {
           "text": "La cuisson finale suit la recette de tarte aux pommes et à la compote de Meilleur du Chef. Les notes d’origine précisent le temps de cuisson à blanc et s’arrêtent à l’étape de la dorure."
+        },
+        "es": {
+          "text": "El horneado final sigue la receta de tarta de manzana con compota de Meilleur du Chef. Las notas originales indican el tiempo de horneado en blanco y terminan en el paso de pintar las manzanas."
         }
       }
     }
@@ -821,6 +1023,9 @@
       },
       "fr": {
         "label": "Meilleur du Chef – Temps de cuisson finale"
+      },
+      "es": {
+        "label": "Meilleur du Chef · Tiempo de horneado final"
       }
     }
   },
@@ -851,6 +1056,20 @@
       ],
       "setup": [
         "Utilisez un moule à tarte. Préchauffez le four à 180 °C avant la cuisson à blanc."
+      ]
+    },
+    "es": {
+      "title": "Tarta de manzana",
+      "cookingTime": "Unos 45 min de horno, más la cocción de la compota",
+      "restTime": "Enfría la masa en la nevera. Deja enfriar la compota y la tarta horneada.",
+      "description": "Tarta de masa quebrada con compota de manzana a la canela y una capa de finas láminas de manzana Golden.",
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevo",
+        "Leche"
+      ],
+      "setup": [
+        "Usa un molde para tartas. Precalienta el horno a 180 °C antes de hornear en blanco."
       ]
     }
   }

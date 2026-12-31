@@ -11,6 +11,9 @@
       },
       "fr": {
         "alt": "Des crêpes dorées pliées en quatre sur une assiette, à côté de quartiers de citron."
+      },
+      "es": {
+        "alt": "Crepes doradas dobladas en cuatro en un plato con gajos de limón."
       }
     }
   },
@@ -28,6 +31,9 @@
             },
             "fr": {
               "name": "de farine de blé"
+            },
+            "es": {
+              "name": "harina de trigo común"
             }
           }
         },
@@ -44,6 +50,10 @@
             "fr": {
               "name": "d’œufs",
               "note": "pesés sans coquille"
+            },
+            "es": {
+              "name": "huevos",
+              "note": "pesados sin cáscara"
             }
           }
         },
@@ -61,6 +71,10 @@
             "fr": {
               "name": "de lait",
               "note": "quantité de départ, à ajuster selon la consistance"
+            },
+            "es": {
+              "name": "leche",
+              "note": "cantidad inicial, añade más si hace falta"
             }
           }
         },
@@ -75,6 +89,10 @@
             "fr": {
               "name": "de beurre fondu",
               "note": "tiède"
+            },
+            "es": {
+              "name": "mantequilla derretida",
+              "note": "templada"
             }
           }
         }
@@ -85,6 +103,9 @@
         },
         "fr": {
           "title": "Pâte à crêpes"
+        },
+        "es": {
+          "title": "Masa de crepes"
         }
       }
     }
@@ -112,6 +133,13 @@
             "Tamisez les 400 g de farine dans un grand saladier."
           ],
           "caption": "Tamisez la farine dans un grand saladier."
+        },
+        "es": {
+          "title": "Tamiza la harina",
+          "instructions": [
+            "Tamiza los 400 g de harina en un bol grande."
+          ],
+          "caption": "Tamiza la harina en un bol grande."
         }
       }
     },
@@ -142,6 +170,15 @@
             "Fouettez en partant du centre pour incorporer la farine peu à peu."
           ],
           "caption": "Fouettez les œufs au centre du puits."
+        },
+        "es": {
+          "title": "Incorpora los huevos",
+          "instructions": [
+            "Haz un hueco en el centro de la harina.",
+            "Casca los seis huevos en el hueco.",
+            "Bate desde el centro para incorporar la harina poco a poco."
+          ],
+          "caption": "Bate los huevos desde el centro del hueco."
         }
       }
     },
@@ -171,6 +208,14 @@
             "Ajoutez un peu de lait à la fois en fouettant, jusqu’à ce que la pâte coule en un filet fin et continu et laisse une fine pellicule au dos d’une cuillère."
           ],
           "caption": "Ajoutez le lait peu à peu jusqu’à ce que la pâte coule facilement."
+        },
+        "es": {
+          "title": "Aligera la masa con leche",
+          "instructions": [
+            "Incorpora poco a poco 500 ml de leche sin dejar de batir hasta que la masa quede lisa.",
+            "Añade más leche a chorritos sin dejar de batir hasta que la masa caiga en un hilo fino y continuo y deje una película ligera en el dorso de una cuchara."
+          ],
+          "caption": "Añade la leche poco a poco hasta que la masa fluya con facilidad."
         }
       }
     },
@@ -199,6 +244,13 @@
             "Incorporez le beurre fondu tiède au fouet jusqu’à ce que la pâte soit homogène."
           ],
           "caption": "Versez le beurre fondu tiède dans la pâte."
+        },
+        "es": {
+          "title": "Añade la mantequilla derretida",
+          "instructions": [
+            "Incorpora la mantequilla derretida y templada con las varillas hasta que se integre por completo."
+          ],
+          "caption": "Vierte la mantequilla derretida y templada en la masa."
         }
       }
     },
@@ -227,6 +279,9 @@
             },
             "fr": {
               "label": "Vérifier la pâte après le repos"
+            },
+            "es": {
+              "label": "Comprueba la masa tras el reposo"
             }
           }
         }
@@ -250,6 +305,15 @@
           ],
           "wait": "Au moins 20 min au réfrigérateur",
           "caption": "Laissez reposer la pâte couverte au réfrigérateur."
+        },
+        "es": {
+          "title": "Deja reposar la masa",
+          "instructions": [
+            "Tapa el bol.",
+            "Deja reposar la masa en la nevera al menos 20 minutos, preferiblemente toda la noche y, si puedes, 24 horas, antes de volver a comprobar su consistencia."
+          ],
+          "wait": "Al menos 20 min en la nevera",
+          "caption": "Deja reposar la masa tapada en la nevera."
         }
       }
     },
@@ -284,6 +348,16 @@
             "Inclinez aussitôt la crêpière pour étaler la pâte en une couche fine et régulière."
           ],
           "caption": "Inclinez la crêpière pour étaler une fine couche de pâte."
+        },
+        "es": {
+          "title": "Reparte la masa girando la sartén",
+          "heat": "Fuego medio",
+          "instructions": [
+            "Calienta la sartén para crepes en seco a fuego medio.",
+            "Vierte un cucharón pequeño de masa en el centro.",
+            "Inclina la sartén de inmediato para extender la masa en una capa fina y uniforme."
+          ],
+          "caption": "Inclina la sartén para repartir la masa en una capa fina."
         }
       }
     },
@@ -322,6 +396,18 @@
             "Recommencez avec le reste de la pâte."
           ],
           "caption": "Retournez la crêpe quand le bord se décolle facilement."
+        },
+        "es": {
+          "title": "Cocina cada crepe por ambos lados",
+          "heat": "Fuego medio",
+          "instructions": [
+            "Cocina la primera cara hasta que la superficie se vea cuajada y los bordes se levanten con facilidad.",
+            "Dale la vuelta a la crepe con una espátula fina.",
+            "Cocina la segunda cara hasta que aparezcan manchas ligeramente doradas.",
+            "Pasa la crepe a un plato.",
+            "Repite con el resto de la masa."
+          ],
+          "caption": "Dale la vuelta a la crepe cuando el borde se levante con facilidad."
         }
       }
     }
@@ -335,6 +421,10 @@
       "fr": {
         "counter": "Réfrigérez dans les 2 heures suivant la cuisson, ou dans l’heure s’il fait plus de 32 °C.",
         "fridge": "Conservez dans un récipient couvert jusqu’à 72 heures à 4 °C ou moins."
+      },
+      "es": {
+        "counter": "Guárdalas en la nevera antes de que pasen 2 horas desde la cocción, o 1 hora si la temperatura supera los 32 °C.",
+        "fridge": "Consérvalas tapadas durante un máximo de 72 horas a 4 °C o menos."
       }
     }
   },
@@ -346,6 +436,9 @@
         },
         "fr": {
           "text": "Remuez doucement la pâte reposée avant la cuisson. Si elle a épaissi ou si elle ne couvre pas la crêpière d’un mouvement rapide, incorporez un trait de lait au fouet et réessayez."
+        },
+        "es": {
+          "text": "Remueve con suavidad la masa reposada antes de cocinarla. Si ha espesado o si al hacer la primera crepe no basta con inclinar la sartén un instante para cubrirla, incorpora un chorrito de leche con las varillas y vuelve a probar."
         }
       }
     },
@@ -356,6 +449,9 @@
         },
         "fr": {
           "text": "Empilez les crêpes cuites sur une assiette sous un torchon propre pour les garder moelleuses pendant la cuisson des suivantes."
+        },
+        "es": {
+          "text": "Apila las crepes hechas en un plato bajo un paño de cocina limpio para que se mantengan tiernas mientras terminas la tanda."
         }
       }
     },
@@ -366,6 +462,9 @@
         },
         "fr": {
           "text": "Pour une crêpe sucrée, garnissez-la de confiture ou de Nutella. Pour une version salée, ajoutez du jambon et du fromage râpé sur une crêpe cuite dans la poêle et repliez-la quand le fromage a fondu."
+        },
+        "es": {
+          "text": "Para una crepe dulce, rellénala de mermelada o Nutella. Para una versión salada, pon jamón y queso rallado sobre una crepe ya hecha en la sartén y dóblala cuando se funda el queso."
         }
       }
     },
@@ -373,13 +472,27 @@
       "source": {
         "url": "https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety",
         "copy": {
-          "en": { "label": "FoodSafety.gov · Refrigeration guidance" },
-          "fr": { "label": "FoodSafety.gov · Conseils de réfrigération" }
+          "en": {
+            "label": "FoodSafety.gov · Refrigeration guidance"
+          },
+          "fr": {
+            "label": "FoodSafety.gov · Conseils de réfrigération"
+          },
+          "es": {
+            "label": "FoodSafety.gov · Recomendaciones de refrigeración"
+          }
         }
       },
       "copy": {
-        "en": { "text": "The storage times are for plain cooked crêpes." },
-        "fr": { "text": "Les durées de conservation concernent les crêpes cuites nature." }
+        "en": {
+          "text": "The storage times are for plain cooked crêpes."
+        },
+        "fr": {
+          "text": "Les durées de conservation concernent les crêpes cuites nature."
+        },
+        "es": {
+          "text": "Los tiempos de conservación corresponden a crepes ya cocinadas y sin relleno."
+        }
       }
     }
   ],
@@ -410,6 +523,20 @@
         "Blé (gluten)",
         "Œufs",
         "Lait"
+      ]
+    },
+    "es": {
+      "title": "Crepes",
+      "qualifier": "Favorita de la familia",
+      "description": "Crepes finas y tiernas de masa reposada, hechas en una sartén para crepes sin engrasar.",
+      "restTime": "Al menos 20 min, idealmente 24 h",
+      "setup": [
+        "Usa una sartén para crepes antiadherente o bien curada. Mantenla seca."
+      ],
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevos",
+        "Leche"
       ]
     }
   }

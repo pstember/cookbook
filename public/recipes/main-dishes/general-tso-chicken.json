@@ -17,6 +17,10 @@
         "fr": {
           "label": "Total",
           "value": "30 min"
+        },
+        "es": {
+          "label": "Total",
+          "value": "30 min"
         }
       }
     },
@@ -29,6 +33,10 @@
         },
         "fr": {
           "label": "Préparation",
+          "value": "15 min"
+        },
+        "es": {
+          "label": "Preparación",
           "value": "15 min"
         }
       }
@@ -43,6 +51,10 @@
         },
         "fr": {
           "label": "Cuisson",
+          "value": "15 min"
+        },
+        "es": {
+          "label": "Cocción",
           "value": "15 min"
         }
       }
@@ -66,6 +78,10 @@
             "fr": {
               "name": "hauts de cuisse de poulet désossés",
               "note": "parés"
+            },
+            "es": {
+              "name": "contramuslos de pollo deshuesados",
+              "note": "sin exceso de grasa"
             }
           }
         },
@@ -84,6 +100,11 @@
               "name": "fécule de maïs",
               "unit": "tasse",
               "note": "amidon de maïs"
+            },
+            "es": {
+              "name": "fécula de maíz",
+              "unit": "taza",
+              "note": "almidón de maíz"
             }
           }
         },
@@ -103,6 +124,11 @@
               "name": "huile d’olive au goût très doux",
               "unit": "tasse",
               "note": "plus si nécessaire"
+            },
+            "es": {
+              "name": "aceite de oliva de sabor muy suave",
+              "unit": "taza",
+              "note": "y algo más si hace falta"
             }
           }
         },
@@ -121,6 +147,11 @@
               "name": "gingembre frais",
               "unit": "c. à soupe",
               "note": "finement haché, prélevé sur un morceau d’environ 5 cm"
+            },
+            "es": {
+              "name": "jengibre fresco",
+              "unit": "cda.",
+              "note": "muy picado, de un trozo de unos 5 cm"
             }
           }
         },
@@ -137,6 +168,10 @@
             "fr": {
               "name": "gousses d’ail",
               "note": "râpées ou finement hachées, environ 1 c. à soupe"
+            },
+            "es": {
+              "name": "dientes de ajo",
+              "note": "rallados finos o muy picados, aproximadamente 1 cucharada"
             }
           }
         },
@@ -155,6 +190,11 @@
               "name": "flocons de piment",
               "unit": "c. à café",
               "note": "à ajuster au goût"
+            },
+            "es": {
+              "name": "guindilla en copos",
+              "unit": "cdta.",
+              "note": "ajusta al gusto"
             }
           }
         },
@@ -173,6 +213,11 @@
               "name": "graines de sésame",
               "unit": "c. à café",
               "note": "à omettre si vous ne décorez pas le plat"
+            },
+            "es": {
+              "name": "semillas de sésamo",
+              "unit": "cdta.",
+              "note": "puedes omitirlas si no las usas para decorar"
             }
           }
         }
@@ -183,6 +228,9 @@
         },
         "fr": {
           "title": "Poulet"
+        },
+        "es": {
+          "title": "Pollo"
         }
       }
     },
@@ -204,6 +252,10 @@
             "fr": {
               "name": "eau froide",
               "unit": "tasse"
+            },
+            "es": {
+              "name": "agua fría",
+              "unit": "taza"
             }
           }
         },
@@ -221,6 +273,10 @@
             "fr": {
               "name": "sauce soja réduite en sel",
               "unit": "c. à soupe"
+            },
+            "es": {
+              "name": "salsa de soja reducida en sal",
+              "unit": "cda."
             }
           }
         },
@@ -240,6 +296,11 @@
               "name": "vinaigre de riz",
               "unit": "c. à soupe",
               "note": "plus au goût"
+            },
+            "es": {
+              "name": "vinagre de arroz",
+              "unit": "cda.",
+              "note": "y algo más al gusto"
             }
           }
         },
@@ -256,6 +317,10 @@
             "fr": {
               "name": "sauce hoisin",
               "unit": "c. à soupe"
+            },
+            "es": {
+              "name": "salsa hoisin",
+              "unit": "cda."
             }
           }
         },
@@ -272,6 +337,10 @@
             "fr": {
               "name": "sucre en poudre",
               "unit": "c. à soupe"
+            },
+            "es": {
+              "name": "azúcar granulado",
+              "unit": "cda."
             }
           }
         },
@@ -290,6 +359,11 @@
               "name": "fécule de maïs",
               "unit": "c. à soupe",
               "note": "amidon de maïs"
+            },
+            "es": {
+              "name": "fécula de maíz",
+              "unit": "cda.",
+              "note": "almidón de maíz"
             }
           }
         }
@@ -300,6 +374,9 @@
         },
         "fr": {
           "title": "Sauce"
+        },
+        "es": {
+          "title": "Salsa"
         }
       }
     }
@@ -315,6 +392,11 @@
         "counter": "Réfrigérez dans les 2 heures suivant la cuisson.",
         "fridge": "48 heures entre 0 et 5 °C.",
         "freezer": "2 à 6 mois pour le poulet cuit à −18 °C ou moins, pour une qualité optimale."
+      },
+      "es": {
+        "counter": "Refrigera antes de que pasen 2 horas desde la cocción.",
+        "fridge": "48 horas a 0–5 °C.",
+        "freezer": "Para conservar la calidad del pollo cocinado, consúmelo en 2–6 meses si lo congelas a −18 °C o menos."
       }
     }
   },
@@ -346,6 +428,15 @@
             "Secouez les morceaux pour retirer l’excédent de fécule."
           ],
           "caption": "Coupez les hauts de cuisse en bouchées puis enrobez-les légèrement de fécule de maïs."
+        },
+        "es": {
+          "title": "Reboza el pollo",
+          "instructions": [
+            "Corta los contramuslos en trozos de 2,5 cm.",
+            "Pasa los trozos por la fécula de maíz del rebozado para cubrirlos con una capa fina.",
+            "Sacude el exceso de fécula."
+          ],
+          "caption": "Corta los contramuslos en trozos de bocado y cúbrelos con una capa fina de fécula de maíz."
         }
       }
     },
@@ -378,6 +469,14 @@
             "Fouettez jusqu’à obtenir un mélange lisse."
           ],
           "caption": "Fouettez la sauce dans un bol à part jusqu’à ce que la fécule soit bien incorporée."
+        },
+        "es": {
+          "title": "Bate la salsa",
+          "instructions": [
+            "Pon en un bol el agua fría, la salsa de soja, el vinagre, la salsa hoisin, el azúcar y la fécula de maíz de la salsa.",
+            "Bate con unas varillas hasta obtener una mezcla homogénea."
+          ],
+          "caption": "Bate la salsa en un bol aparte hasta que no queden vetas de fécula de maíz."
         }
       }
     },
@@ -419,6 +518,20 @@
             "Gardez environ 13 g d’huile dans la poêle."
           ],
           "caption": "Dorez le poulet en plusieurs fournées et vérifiez qu’un morceau épais atteint 74 °C (165 °F) à cœur."
+        },
+        "es": {
+          "title": "Fríe el pollo por tandas",
+          "heat": "Fritura en sartén",
+          "instructions": [
+            "Calienta parte del aceite en la sartén.",
+            "Fríe el pollo en dos o tres tandas.",
+            "Da la vuelta a los trozos para dorarlos por ambos lados.",
+            "Añade aceite cuando haga falta.",
+            "Comprueba con un termómetro de cocina que el centro del trozo más grueso de cada tanda alcance los 74 °C (165 °F).",
+            "Pasa cada tanda de pollo cocinado a un bol limpio.",
+            "Deja unos 13 g de aceite en la sartén."
+          ],
+          "caption": "Dora el pollo por tandas y comprueba que el centro de un trozo grueso alcance los 74 °C (165 °F)."
         }
       }
     },
@@ -455,6 +568,15 @@
             "Faites revenir l’ail, le gingembre et le piment environ 30 secondes dans l’huile restante, jusqu’à ce qu’ils dégagent leur parfum."
           ],
           "caption": "Faites revenir l’ail, le gingembre et le piment dans l’huile restée dans la poêle."
+        },
+        "es": {
+          "title": "Sofríe el ajo, el jengibre y la guindilla",
+          "heat": "Fritura en sartén",
+          "timing": "Unos 30 s",
+          "instructions": [
+            "Sofríe el ajo, el jengibre y los copos de guindilla en el aceite restante durante unos 30 segundos, hasta que desprendan su aroma."
+          ],
+          "caption": "Sofríe el ajo, el jengibre y los copos de guindilla en el aceite que queda en la sartén."
         }
       }
     },
@@ -514,6 +636,22 @@
             "Parsemez de graines de sésame si vous en utilisez."
           ],
           "caption": "Mélangez le poulet doré dans la sauce réduite jusqu’à ce qu’elle nappe chaque morceau."
+        },
+        "es": {
+          "title": "Glasea el pollo",
+          "heat": "Fuego lento",
+          "timing": "Alrededor de 1 min a fuego lento",
+          "instructions": [
+            "Vuelve a remover la mezcla de la salsa.",
+            "Viértela en la sartén con el ajo, el jengibre y la guindilla.",
+            "Remueve hasta que la salsa empiece a hervir suavemente.",
+            "Deja que burbujee durante aproximadamente 1 minuto.",
+            "Ajusta la sazón al gusto con salsa de soja o vinagre de arroz.",
+            "Vuelve a poner el pollo en la sartén.",
+            "Mezcla hasta que la salsa cubra todos los trozos.",
+            "Espolvorea las semillas de sésamo si las usas."
+          ],
+          "caption": "Mezcla el pollo dorado con la salsa cocida a fuego lento hasta que cada trozo quede bien cubierto."
         }
       }
     }
@@ -526,6 +664,9 @@
         },
         "fr": {
           "text": "Servez aussitôt pour conserver le croustillant. Du riz ou du brocoli vapeur accompagne bien ce plat."
+        },
+        "es": {
+          "text": "Sirve enseguida para que el rebozado siga crujiente. El arroz o el brócoli al vapor son buenos acompañamientos."
         }
       }
     },
@@ -538,6 +679,9 @@
           },
           "fr": {
             "label": "Food Standards Agency · Conservation des restes"
+          },
+          "es": {
+            "label": "Food Standards Agency · Refrigeración de las sobras"
           }
         }
       },
@@ -547,6 +691,9 @@
         },
         "fr": {
           "text": "Répartissez les restes en petites portions pour les refroidir. Réfrigérez-les dans les 2 heures suivant la cuisson."
+        },
+        "es": {
+          "text": "Enfría las sobras en porciones pequeñas. Refrigéralas antes de que pasen 2 horas desde la cocción."
         }
       }
     },
@@ -559,6 +706,9 @@
           },
           "fr": {
             "label": "FoodSafety.gov · Conservation au froid"
+          },
+          "es": {
+            "label": "FoodSafety.gov · Tabla de conservación de alimentos en frío"
           }
         }
       },
@@ -568,6 +718,9 @@
         },
         "fr": {
           "text": "La durée au congélateur correspond à la qualité du plat cuit."
+        },
+        "es": {
+          "text": "El tiempo de congelación es orientativo y se refiere a la calidad del plato cocinado."
         }
       }
     }
@@ -581,6 +734,9 @@
           },
           "fr": {
             "text": "À l’aide d’un thermomètre de cuisine, vérifiez qu’un gros morceau de chaque fournée atteint 74 °C (165 °F) à cœur."
+          },
+          "es": {
+            "text": "Comprueba con un termómetro de cocina que el centro de un trozo grande de cada tanda alcance los 74 °C (165 °F)."
           }
         }
       }
@@ -594,6 +750,9 @@
           },
           "fr": {
             "label": "FoodSafety.gov · Températures de cuisson"
+          },
+          "es": {
+            "label": "FoodSafety.gov · Temperaturas de cocción"
           }
         }
       }
@@ -604,6 +763,9 @@
       },
       "fr": {
         "title": "Vérifier la cuisson du poulet"
+      },
+      "es": {
+        "title": "Comprueba el pollo"
       }
     }
   },
@@ -617,6 +779,10 @@
       "fr": {
         "credit": "Adapté de",
         "label": "la recette du poulet du général Tso de Natalya Drozhzhin sur Natasha’s Kitchen"
+      },
+      "es": {
+        "credit": "Adaptación de",
+        "label": "Pollo del general Tso, de Natalya Drozhzhin en Natasha’s Kitchen"
       }
     }
   },
@@ -643,6 +809,18 @@
         "Soja",
         "Les sauces soja et hoisin peuvent contenir du blé et du sésame. Vérifiez leurs étiquettes.",
         "Sésame si vous ajoutez la garniture"
+      ]
+    },
+    "es": {
+      "title": "Pollo del general Tso",
+      "description": "Contramuslos de pollo fritos en sartén y bañados en una salsa agridulce y brillante con jengibre, ajo y guindilla.",
+      "setup": [
+        "Usa una sartén antiadherente grande."
+      ],
+      "allergens": [
+        "Soja",
+        "Las salsas de soja y hoisin pueden contener trigo y sésamo. Consulta las etiquetas.",
+        "Sésamo si lo usas para decorar"
       ]
     }
   }

@@ -16,6 +16,10 @@
         "fr": {
           "label": "Repos",
           "value": "1 h"
+        },
+        "es": {
+          "label": "Reposo",
+          "value": "1 h"
         }
       }
     },
@@ -30,6 +34,10 @@
         "fr": {
           "label": "Cuisson",
           "value": "3–5 min par gaufre"
+        },
+        "es": {
+          "label": "Cocción",
+          "value": "3–5 min por unidad"
         }
       }
     }
@@ -49,6 +57,10 @@
             "fr": {
               "name": "de farine de blé",
               "note": "T45 à T55 si possible"
+            },
+            "es": {
+              "name": "harina de trigo común",
+              "note": "francesa de tipo T45–T55 si la encuentras"
             }
           }
         },
@@ -61,6 +73,9 @@
             },
             "fr": {
               "name": "de levure chimique"
+            },
+            "es": {
+              "name": "levadura química"
             }
           }
         },
@@ -73,6 +88,9 @@
             },
             "fr": {
               "name": "de sucre vanillé"
+            },
+            "es": {
+              "name": "azúcar avainillado"
             }
           }
         },
@@ -85,6 +103,9 @@
             },
             "fr": {
               "name": "de sel"
+            },
+            "es": {
+              "name": "sal"
             }
           }
         },
@@ -101,6 +122,10 @@
             "fr": {
               "name": "d’œufs",
               "note": "pesés sans coquille"
+            },
+            "es": {
+              "name": "huevos",
+              "note": "pesados sin cáscara"
             }
           }
         },
@@ -116,6 +141,9 @@
             },
             "fr": {
               "name": "de lait entier"
+            },
+            "es": {
+              "name": "leche entera"
             }
           }
         },
@@ -130,6 +158,10 @@
             "fr": {
               "name": "de beurre fondu",
               "note": "tiède"
+            },
+            "es": {
+              "name": "mantequilla derretida",
+              "note": "templada"
             }
           }
         }
@@ -140,6 +172,9 @@
         },
         "fr": {
           "title": "Pâte à gaufres"
+        },
+        "es": {
+          "title": "Masa de gofres"
         }
       }
     }
@@ -170,6 +205,13 @@
             "Mélangez au fouet la farine, la levure chimique, le sucre vanillé et le sel."
           ],
           "caption": "Mélangez les ingrédients secs au fouet avant d’ajouter les œufs et le lait."
+        },
+        "es": {
+          "title": "Mezcla los ingredientes secos",
+          "instructions": [
+            "Mezcla con las varillas la harina, la levadura química, el azúcar avainillado y la sal."
+          ],
+          "caption": "Mezcla los ingredientes secos con las varillas antes de añadir los huevos y la leche."
         }
       }
     },
@@ -206,6 +248,15 @@
                 "Incorporez progressivement le lait au fouet jusqu’à obtenir une pâte lisse.",
                 "Incorporez le beurre fondu tiède."
               ]
+            },
+            "es": {
+              "title": "Huevos enteros",
+              "instructions": [
+                "Bate ligeramente los huevos.",
+                "Incorpora los huevos a los ingredientes secos con las varillas.",
+                "Añade poco a poco la leche sin dejar de batir hasta que la masa quede lisa.",
+                "Incorpora la mantequilla derretida y templada."
+              ]
             }
           }
         },
@@ -232,6 +283,17 @@
                 "Montez les blancs réservés en neige ferme.",
                 "Incorporez délicatement les blancs à la pâte."
               ]
+            },
+            "es": {
+              "title": "Claras montadas para unos gofres más ligeros",
+              "instructions": [
+                "Separa las claras de las yemas.",
+                "Incorpora las yemas a los ingredientes secos con las varillas.",
+                "Añade poco a poco la leche sin dejar de batir hasta que la masa quede lisa.",
+                "Incorpora la mantequilla derretida y templada.",
+                "Monta las claras reservadas a punto de nieve firme.",
+                "Incorpora las claras a la masa con movimientos suaves y envolventes."
+              ]
             }
           }
         }
@@ -247,6 +309,11 @@
           "title": "Préparer la pâte",
           "instructions": [],
           "caption": "Versez le lait progressivement en fouettant pour éliminer les grumeaux."
+        },
+        "es": {
+          "title": "Bate la masa",
+          "instructions": [],
+          "caption": "Vierte la leche poco a poco mientras bates para deshacer los grumos."
         }
       }
     },
@@ -277,6 +344,9 @@
             },
             "fr": {
               "label": "Vérifier la pâte reposée"
+            },
+            "es": {
+              "label": "Comprueba la masa tras el reposo"
             }
           }
         }
@@ -300,6 +370,15 @@
           ],
           "wait": "1 h au réfrigérateur",
           "caption": "Couvrez le bol et laissez reposer la pâte au réfrigérateur."
+        },
+        "es": {
+          "title": "Deja reposar la masa",
+          "instructions": [
+            "Tapa el bol.",
+            "Deja reposar la masa en la nevera durante 1 hora, hasta que espese un poco."
+          ],
+          "wait": "1 h en la nevera",
+          "caption": "Tapa el bol y deja reposar la masa en la nevera."
         }
       }
     },
@@ -331,6 +410,9 @@
             },
             "fr": {
               "label": "Vérifier la gaufre"
+            },
+            "es": {
+              "label": "Comprueba el gofre"
             }
           }
         }
@@ -362,6 +444,19 @@
           "timing": "3 à 5 min par gaufre",
           "heat": "Gaufrier à puissance moyenne à forte",
           "caption": "Soulevez le bord de la gaufre quand elle est bien dorée."
+        },
+        "es": {
+          "title": "Haz los gofres por tandas",
+          "instructions": [
+            "Calienta la gofrera a potencia media-alta.",
+            "Llena la gofrera con la cantidad de masa recomendada para tu modelo.",
+            "Cocina durante 3–5 minutos, hasta que el gofre esté dorado.",
+            "Saca el gofre de la gofrera.",
+            "Repite con el resto de la masa."
+          ],
+          "timing": "3–5 min por gofre",
+          "heat": "Gofrera a potencia media-alta",
+          "caption": "Levanta el borde del gofre cuando esté dorado."
         }
       }
     }
@@ -374,6 +469,9 @@
         },
         "fr": {
           "text": "Pour des gaufres moins sucrées, réduisez le sucre vanillé à 30 g. Pour des gaufres salées, supprimez-le et ajoutez du fromage, des herbes ou des épices."
+        },
+        "es": {
+          "text": "Para unos gofres menos dulces, reduce el azúcar avainillado a 30 g. Para hacerlos salados, omítelo y añade queso, hierbas o especias."
         }
       }
     },
@@ -384,6 +482,9 @@
         },
         "fr": {
           "text": "Essayez d’ajouter de l’extrait de vanille, de la cannelle ou du zeste d’agrume. Les notes d’origine suggèrent aussi de remplacer la moitié du beurre par de l’huile neutre ou de la crème légère pour varier la texture."
+        },
+        "es": {
+          "text": "Prueba a añadir extracto de vainilla, canela o ralladura de cítricos. Las notas originales también sugieren sustituir la mitad de la mantequilla por aceite de sabor neutro o nata ligera para conseguir otra textura."
         }
       }
     }
@@ -411,6 +512,18 @@
         "Blé (gluten)",
         "Œufs",
         "Lait"
+      ]
+    },
+    "es": {
+      "title": "Gofres de vainilla",
+      "description": "Gofres dorados de masa reposada con azúcar avainillado.",
+      "setup": [
+        "Usa una gofrera. Consulta sus instrucciones para saber cuánta masa necesitas por gofre."
+      ],
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevos",
+        "Leche"
       ]
     }
   }

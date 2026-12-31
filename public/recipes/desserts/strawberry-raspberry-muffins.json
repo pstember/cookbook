@@ -15,6 +15,10 @@
         "fr": {
           "label": "Cuisson de la garniture",
           "value": "10 à 12 min"
+        },
+        "es": {
+          "label": "Cocción del relleno",
+          "value": "10–12 min"
         }
       }
     },
@@ -28,6 +32,10 @@
         "fr": {
           "label": "Cuisson au four",
           "value": "19 à 21 min"
+        },
+        "es": {
+          "label": "Horneado",
+          "value": "19–21 min"
         }
       }
     }
@@ -48,6 +56,10 @@
             "fr": {
               "name": "fraises",
               "note": "équeutées et coupées en dés de 5 à 8 mm"
+            },
+            "es": {
+              "name": "fresas",
+              "note": "sin el rabito y cortadas en dados de 5–8 mm"
             }
           }
         },
@@ -62,6 +74,10 @@
             "fr": {
               "name": "framboises",
               "note": "laissées entières"
+            },
+            "es": {
+              "name": "frambuesas",
+              "note": "enteras"
             }
           }
         },
@@ -74,6 +90,9 @@
             },
             "fr": {
               "name": "sucre en poudre fin"
+            },
+            "es": {
+              "name": "azúcar extrafino"
             }
           }
         },
@@ -86,6 +105,9 @@
             },
             "fr": {
               "name": "jus de citron"
+            },
+            "es": {
+              "name": "zumo de limón"
             }
           }
         },
@@ -98,6 +120,9 @@
             },
             "fr": {
               "name": "sirop de glucose"
+            },
+            "es": {
+              "name": "jarabe de glucosa"
             }
           }
         },
@@ -119,6 +144,11 @@
               "name": "fécule de maïs",
               "unit": "c. à café",
               "note": "facultative, si la garniture doit être épaissie"
+            },
+            "es": {
+              "name": "maicena",
+              "unit": "cdta.",
+              "note": "opcional, por si hay que espesar el relleno"
             }
           }
         },
@@ -134,6 +164,10 @@
             "fr": {
               "name": "eau froide",
               "note": "quantité suggérée pour délayer la fécule facultative"
+            },
+            "es": {
+              "name": "agua fría",
+              "note": "cantidad orientativa para diluir la maicena si decides usarla"
             }
           }
         }
@@ -144,6 +178,9 @@
         },
         "fr": {
           "title": "Garniture aux fraises et aux framboises"
+        },
+        "es": {
+          "title": "Relleno de fresa y frambuesa"
         }
       }
     },
@@ -160,6 +197,9 @@
             },
             "fr": {
               "name": "farine de blé"
+            },
+            "es": {
+              "name": "harina de trigo común"
             }
           }
         },
@@ -172,6 +212,9 @@
             },
             "fr": {
               "name": "levure chimique"
+            },
+            "es": {
+              "name": "levadura química"
             }
           }
         },
@@ -184,6 +227,9 @@
             },
             "fr": {
               "name": "sucre en poudre fin"
+            },
+            "es": {
+              "name": "azúcar extrafino"
             }
           }
         },
@@ -200,6 +246,10 @@
             "fr": {
               "name": "gros œuf",
               "note": "pesé sans coquille"
+            },
+            "es": {
+              "name": "huevo grande",
+              "note": "pesado sin cáscara"
             }
           }
         },
@@ -214,6 +264,10 @@
             "fr": {
               "name": "beurre salé",
               "note": "fondu"
+            },
+            "es": {
+              "name": "mantequilla con sal",
+              "note": "derretida"
             }
           }
         },
@@ -226,6 +280,9 @@
             },
             "fr": {
               "name": "lait"
+            },
+            "es": {
+              "name": "leche"
             }
           }
         },
@@ -238,6 +295,9 @@
             },
             "fr": {
               "name": "yaourt grec"
+            },
+            "es": {
+              "name": "yogur griego"
             }
           }
         },
@@ -256,6 +316,11 @@
               "name": "extrait de vanille",
               "unit": "c. à café",
               "note": "facultatif"
+            },
+            "es": {
+              "name": "extracto de vainilla",
+              "unit": "cdta.",
+              "note": "opcional"
             }
           }
         },
@@ -270,6 +335,10 @@
             "fr": {
               "name": "fraises",
               "note": "coupées en dés d’environ 5 mm"
+            },
+            "es": {
+              "name": "fresas",
+              "note": "cortadas en dados de unos 5 mm"
             }
           }
         },
@@ -282,6 +351,9 @@
             },
             "fr": {
               "name": "framboises"
+            },
+            "es": {
+              "name": "frambuesas"
             }
           }
         }
@@ -292,6 +364,9 @@
         },
         "fr": {
           "title": "Pâte à muffins"
+        },
+        "es": {
+          "title": "Masa de los muffins"
         }
       }
     },
@@ -316,6 +391,11 @@
               "name": "morceaux de fraises et de framboises",
               "quantity": "Quelques",
               "note": "quantité estimée pour le dessus et éventuellement le cœur des muffins"
+            },
+            "es": {
+              "name": "trocitos extra de fresa y frambuesa",
+              "quantity": "Unos cuantos",
+              "note": "cantidad estimada para decorar y, si quieres, para el relleno"
             }
           }
         },
@@ -335,6 +415,10 @@
             "fr": {
               "name": "sucre en poudre fin ou sucre à gros grains",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "azúcar extrafino o de grano grueso",
+              "unit": "cdta."
             }
           }
         }
@@ -345,6 +429,9 @@
         },
         "fr": {
           "title": "Garniture du dessus"
+        },
+        "es": {
+          "title": "Cobertura de fruta y azúcar"
         }
       }
     }
@@ -356,6 +443,9 @@
       },
       "fr": {
         "counter": "À déguster de préférence dans les 2 à 3 jours. Laissez refroidir complètement avant de ranger dans une boîte hermétique."
+      },
+      "es": {
+        "counter": "Consúmelos preferiblemente en 2–3 días. Deja que se enfríen por completo antes de guardarlos en un recipiente hermético."
       }
     }
   },
@@ -366,6 +456,9 @@
       },
       "fr": {
         "label": "Le carnet de recettes de l’auteur"
+      },
+      "es": {
+        "label": "El recetario del autor"
       }
     }
   },
@@ -397,6 +490,9 @@
             },
             "fr": {
               "label": "Vérifier la garniture"
+            },
+            "es": {
+              "label": "Comprueba el relleno"
             }
           }
         }
@@ -432,6 +528,21 @@
             "Prolongez la cuisson d’une minute si vous avez ajouté la fécule."
           ],
           "caption": "Passez une cuillère dans la garniture épaisse et brillante. Quelques morceaux de fruits doivent rester visibles."
+        },
+        "es": {
+          "title": "Cuece el relleno de frutos rojos",
+          "timing": "10–12 min, más 1 min si lo espesas",
+          "heat": "Fuego medio",
+          "instructions": [
+            "Pon las fresas en dados, las frambuesas enteras, el azúcar del relleno, el zumo de limón y el jarabe de glucosa en un cazo pequeño.",
+            "Cuece a fuego medio durante 10–12 minutos hasta que el relleno esté espeso y brillante.",
+            "Remueve con frecuencia durante la cocción.",
+            "Aplasta ligeramente algunas fresas sin deshacer todos los trozos de fruta.",
+            "Si el relleno sigue líquido, mezcla unos 1,2–2,3 g de maicena con unos 5 g de agua fría.",
+            "Incorpora la maicena diluida al relleno líquido sin dejar de remover.",
+            "Si has añadido maicena, cuece un minuto más."
+          ],
+          "caption": "Pasa una cuchara por el relleno espeso y brillante. Aún deben verse algunos trozos de fruta."
         }
       }
     },
@@ -469,6 +580,16 @@
             "Réservez la garniture refroidie au réfrigérateur pendant la préparation de la pâte."
           ],
           "caption": "Laissez la garniture aux fruits refroidir complètement avant de la répartir dans les muffins."
+        },
+        "es": {
+          "title": "Deja enfriar el relleno",
+          "wait": "Hasta que esté completamente frío",
+          "instructions": [
+            "Retira el relleno del fuego.",
+            "Deja que se enfríe por completo.",
+            "Guarda el relleno frío en la nevera mientras preparas la masa."
+          ],
+          "caption": "Deja enfriar por completo el relleno espeso de frutos rojos antes de intercalarlo entre las capas de masa."
         }
       }
     },
@@ -518,6 +639,20 @@
             "Incorporez les dés de fraises et les framboises."
           ],
           "caption": "Incorporez délicatement les fruits et arrêtez quand la pâte est encore un peu irrégulière."
+        },
+        "es": {
+          "title": "Prepara la masa",
+          "tip": "Deja de mezclar cuando la masa aún esté algo irregular. Así la miga quedará tierna y se verán menos vetas de zumo de fruta.",
+          "instructions": [
+            "Precalienta el horno a 210 °C sin ventilador o a 190 °C con ventilador.",
+            "Coloca cápsulas grandes de papel para muffins en un molde de seis cavidades.",
+            "Mezcla la harina, la levadura química y el azúcar de la masa en un bol.",
+            "Bate el huevo, la mantequilla con sal derretida, la leche, el yogur griego y la vainilla opcional en otro bol.",
+            "Vierte la mezcla líquida sobre los ingredientes secos.",
+            "Mezcla con movimientos envolventes hasta que los ingredientes estén casi integrados.",
+            "Incorpora las fresas en dados y las frambuesas con movimientos envolventes."
+          ],
+          "caption": "Incorpora la fruta con suavidad y deja de mezclar cuando la masa aún esté algo irregular."
         }
       }
     },
@@ -564,6 +699,15 @@
             "Ajoutez de petits morceaux de fraise et une framboise sur la garniture si vous le souhaitez."
           ],
           "caption": "Déposez la garniture froide au centre de chaque caissette, sur la première couche de pâte."
+        },
+        "es": {
+          "title": "Añade el relleno en el centro",
+          "instructions": [
+            "Reparte unos 40–45 g de masa en cada cápsula con una cuchara.",
+            "Pon unos 20 g de relleno frío en el centro de cada porción.",
+            "Si quieres, añade al relleno unos trocitos de fresa y una frambuesa."
+          ],
+          "caption": "Con una cuchara, pon el relleno frío de frutos rojos en el centro de cada cápsula, sobre la primera capa de masa."
         }
       }
     },
@@ -606,6 +750,13 @@
             "Recouvrez entièrement chaque cœur de fruits avec environ 35 à 40 g de pâte, de façon à remplir les caissettes à environ 90 %."
           ],
           "caption": "Recouvrez entièrement le cœur aux fruits de pâte. Remplissez chaque caissette à environ 90 %."
+        },
+        "es": {
+          "title": "Cubre el relleno",
+          "instructions": [
+            "Cubre por completo la fruta con otros 35–40 g de masa por cápsula, hasta llenar cada una al 90 % aproximadamente."
+          ],
+          "caption": "Cubre todo el relleno de fruta con masa. Deja cada cápsula llena al 90 % aproximadamente."
         }
       }
     },
@@ -634,6 +785,14 @@
             "Saupoudrez chaque muffin d’environ 1 g de sucre."
           ],
           "caption": "Déposez deux petits morceaux de fruits et environ 1 g de sucre sur chaque muffin."
+        },
+        "es": {
+          "title": "Decora los muffins",
+          "instructions": [
+            "Coloca un par de trocitos de fruta sobre cada muffin.",
+            "Espolvorea cada muffin con 1 g de azúcar aproximadamente."
+          ],
+          "caption": "Decora cada muffin con un par de trocitos de fruta y 1 g de azúcar aproximadamente."
         }
       }
     },
@@ -676,6 +835,9 @@
             },
             "fr": {
               "label": "Baisser la température du four"
+            },
+            "es": {
+              "label": "Baja la temperatura del horno"
             }
           }
         }
@@ -697,6 +859,14 @@
             "Enfournez les muffins pour 5 minutes à 210 °C en chaleur statique ou à 190 °C en chaleur tournante avant de baisser la température."
           ],
           "caption": "Au bout des 5 premières minutes, baissez la température sans ouvrir la porte du four."
+        },
+        "es": {
+          "title": "Empieza con el horno bien caliente",
+          "heat": "210 °C sin ventilador / 190 °C con ventilador",
+          "instructions": [
+            "Hornea los muffins 5 minutos a 210 °C sin ventilador o a 190 °C con ventilador antes de bajar la temperatura."
+          ],
+          "caption": "Tras los primeros 5 minutos, baja la temperatura del horno sin abrir la puerta."
         }
       }
     },
@@ -739,6 +909,9 @@
             },
             "fr": {
               "label": "Vérifier les muffins"
+            },
+            "es": {
+              "label": "Comprueba los muffins"
             }
           }
         }
@@ -768,6 +941,18 @@
             "Sortez les muffins lorsque la pique ressort sans pâte crue."
           ],
           "caption": "Le dessus doit être doré et reprendre sa forme quand vous l’effleurez."
+        },
+        "es": {
+          "title": "Termina de hornear a menor temperatura",
+          "heat": "180 °C sin ventilador / 160 °C con ventilador",
+          "instructions": [
+            "Baja la temperatura del horno a 180 °C sin ventilador o a 160 °C con ventilador sin abrir la puerta.",
+            "Hornea 14–16 minutos a partir del cambio de temperatura.",
+            "A los 14 minutos, comprueba si la superficie está dorada y recupera la forma al presionarla con suavidad.",
+            "Introduce una brocheta en la miga, junto al relleno de fruta.",
+            "Saca los muffins cuando la brocheta salga sin restos de masa cruda."
+          ],
+          "caption": "La parte superior debe estar abombada y dorada y recuperar la forma al tocarla suavemente."
         }
       }
     }
@@ -780,6 +965,9 @@
         },
         "fr": {
           "text": "Le beurre salé assaisonne la pâte. La fécule de maïs permet d’épaissir la garniture au besoin."
+        },
+        "es": {
+          "text": "La mantequilla con sal aporta el toque de sal a la masa. Puedes usar maicena para espesar el relleno si hace falta."
         }
       }
     },
@@ -790,6 +978,9 @@
         },
         "fr": {
           "text": "Les quantités sont prévues pour six gros muffins. La quantité de pâte ou de garniture restante dépend de la taille des caissettes."
+        },
+        "es": {
+          "text": "Las cantidades originales son para seis muffins grandes. La cantidad de masa o de relleno que sobre dependerá del tamaño de las cápsulas."
         }
       }
     },
@@ -800,6 +991,9 @@
         },
         "fr": {
           "text": "Laissez refroidir complètement avant de conserver dans une boîte hermétique à température ambiante. Les muffins sont meilleurs dans les 2 à 3 jours. Pour en assouplir un juste avant de le manger, passez-le environ 10 à 15 secondes au micro-ondes."
+        },
+        "es": {
+          "text": "Deja que se enfríen por completo antes de guardarlos en un recipiente hermético a temperatura ambiente. Consúmelos preferiblemente en 2–3 días. Para ablandar un muffin justo antes de comerlo, caliéntalo unos 10–15 segundos en el microondas."
         }
       }
     }
@@ -835,6 +1029,22 @@
         "Blé",
         "Œuf",
         "Lait"
+      ]
+    },
+    "es": {
+      "cookingTime": "29–33 min, más 1 min si espesas el relleno",
+      "restTime": "Hasta que el relleno de frutos rojos esté completamente frío",
+      "title": "Muffins de fresa y frambuesa de pastelería",
+      "description": "Muffins grandes de mantequilla con frutos rojos frescos, relleno casero de fruta y una capa crujiente de azúcar.",
+      "yield": "6 muffins grandes",
+      "setup": [
+        "Coloca cápsulas grandes de papel para muffins en un molde de seis cavidades.",
+        "Precalienta el horno a 210 °C sin ventilador o a 190 °C con ventilador."
+      ],
+      "allergens": [
+        "Trigo",
+        "Huevo",
+        "Leche"
       ]
     }
   }

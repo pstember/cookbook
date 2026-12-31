@@ -2,9 +2,9 @@
 
 ## Store the recipe
 
-Use one JSON file for both languages. Keep the recipe ID, ingredient IDs, weights, numeric servings, step IDs, durations, timer positions and asset paths on their shared records. Add English and French wording under `copy.en` and `copy.fr` on the record it describes. The recipe itself has this pair for its title, description, setup and allergens. Steps have their own pair for titles, instructions, heat and wait labels, and captions. Apply the same pattern to ingredient names, timer labels, kitchen notes and other text.
+Use one JSON file for all three languages. Keep the recipe ID, ingredient IDs, weights, numeric servings, step IDs, durations, timer positions and asset paths on their shared records. Add English, French and Spanish wording under `copy.en`, `copy.fr` and `copy.es` on the record it describes. The recipe uses these fields for its title, description, setup and allergens. Steps have their own translations for titles, instructions, heat and wait labels, and captions. Apply the same pattern to ingredient names, timer labels, kitchen notes and other text.
 
-Start with the [crêpes example](../public/recipes/breakfast-brunch/crepes.json) and set `schemaVersion` to `1` and `$schema` to `../recipe.schema.json`. The [schema](../public/recipes/recipe.schema.json) checks the core data shape and both language keys. Register the file in [the catalogue index](../public/recipes/index.js).
+Start with the [crêpes example](../public/recipes/breakfast-brunch/crepes.json) and set `schemaVersion` to `1` and `$schema` to `../recipe.schema.json`. The [schema](../public/recipes/recipe.schema.json) checks the core data shape and all three language keys. Register the file in [the catalogue index](../public/recipes/index.js).
 
 ## Write the recipe
 
@@ -29,7 +29,7 @@ A cook reads the method mid-task, with busy hands. Each step is a short, ordered
 - **Name the activity.** Set `activity` to `prep`, `cooking`, `wait` or `chill`. Mark a sourced minimum with `durationMinimum: true`, a per-batch duration with `durationPerBatch: true`, and an optional stage with `optional: true`.
 - **Keep colour meaningful.** Give every step the `tone` of the ingredient group it belongs to. Use a separate tone for a final stage that belongs to no single component.
 - **Write a choice as options.** When the cook can pick between methods, such as an oven grill or a blowtorch, give the step an `options` array. Give each option its own `title` and `instructions`, plus `heat` and `wait` where applicable.
-- **Illustrate the action.** Give each step one 640 × 480 WebP and short English and French captions. Follow the [design system](design-system.md#step-illustrations).
+- **Illustrate the action.** Give each step one 640 × 480 WebP and short English, French and Spanish captions. Follow the [design system](design-system.md#step-illustrations).
 
 The [recipe template spec](product/specs/recipe-template.md) shows how the page and the print sheet present these. Each recipe page also ends with tips, nutrition per 100 g, allergens, storage times for the counter, fridge and freezer, and the source. Derive allergens from the ingredient list. Record supported storage guidance in `storage.counter`, `storage.fridge` and `storage.freezer`. Omit an unsupported entry and the page displays “Not tested” in the selected language.
 
@@ -38,8 +38,8 @@ The [recipe template spec](product/specs/recipe-template.md) shows how the page 
 - Put recipe-level planning facts in `times`. Use `highlight` with `total`, `cook` or `rest` for a sourced whole-recipe time. Preserve any equipment and batch qualifiers in its translated value.
 - Set each timer’s `afterInstruction` to the one-based number of the instruction that starts it. Write the duration, starting event and next action in the method so the print version is usable. For a range, put the countdown at the first check and describe what to look for. For a fixed handoff, name the action the cook takes when time is up. Offer separate timers for equipment variants only when their timings differ.
 - Set each step’s `uses` to the IDs of the ingredients involved. For a mixed component, include the ingredients already combined as well as any additions. Groups provide the ingredient rows and tones. Independent components can share a chart column until a step brings them together.
-- For an ingredient added in portions, shared across pans or removed later, you can give it a separate row of short action links. Set `chartActions` in both languages of the ingredient’s `copy`, keyed by step ID. Include its ID in `uses` only when the cook handles it directly. The keys must match those steps in both languages. See the stock and herbs in [Bolognese](../public/recipes/main-dishes/bolognese.json).
-- Translate the setup, timing, instructions, heat and wait pills, choices, kitchen notes, allergens, storage and source credit in each record’s `copy`. Keep the instructions in the same order in both languages so each timer points to the right action.
+- For an ingredient added in portions, shared across pans or removed later, you can give it a separate row of short action links. Set `chartActions` in all three languages of the ingredient’s `copy`, keyed by step ID. Include its ID in `uses` only when the cook handles it directly. The keys must match those steps in all three languages. See the stock and herbs in [Bolognese](../public/recipes/main-dishes/bolognese.json).
+- Translate the setup, timing, instructions, heat and wait pills, choices, kitchen notes, allergens, storage and source credit in each record’s `copy`. Keep the instructions in the same order in all three languages so each timer points to the right action.
 - Preserve recipe, ingredient and step IDs when they still describe the same item or action. The page uses IDs for saved progress, step links and artwork. Use each step ID for its illustration filename and reference it in the step’s `illustration` field.
 
 ## Examples
@@ -54,6 +54,6 @@ The compact ingredient layout was informed by [Michael Chu’s Cooking For Engin
 
 ## Review before publication
 
-1. Read the method in both languages from setup to serving. Check that the chart places each ingredient in the right stage and that the timeline preserves long and open-ended waits. Walk through each timed handoff and confirm the cook can tell when to start, what to do when time is up, and when the next stage can begin.
+1. Read the method in all three languages from setup to serving. Check that the chart places each ingredient in the right stage and that the timeline preserves long and open-ended waits. Walk through each timed handoff and confirm the cook can tell when to start, what to do when time is up, and when the next stage can begin.
 2. Check `npm run check` and preview the affected recipes at phone and desktop widths and in print. Try step links, timer starts and cancels, checklists, and serving changes where available. Check that chart weights match the checklist in print.
 3. Record the timings, cues or equipment variants that still need a kitchen test in the review.

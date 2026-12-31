@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { recipes } from "../public/recipes/index.js";
-import { recipeForLocale } from "../public/src/localization.js";
+import { languages, recipeForLocale } from "../public/src/localization.js";
 
 const isPositiveWeight = value => Number.isFinite(value) && value > 0;
 
@@ -30,9 +30,9 @@ function checkWeight(ingredient, label) {
   if (weightEstimate !== undefined) assert.equal(typeof weightEstimate, "boolean", label);
 }
 
-test("every ingredient has a gram weight in both languages", () => {
+test("every ingredient has a gram weight in all languages", () => {
   for (const recipe of recipes) {
-    for (const language of ["en", "fr"]) {
+    for (const language of languages) {
       const localized = recipeForLocale(recipe, language);
       for (const group of localized.groups ?? []) {
         for (const ingredient of group.ingredients) {

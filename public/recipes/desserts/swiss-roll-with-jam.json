@@ -16,6 +16,10 @@
         "fr": {
           "label": "Cuisson de la génoise",
           "value": "10 à 12 min"
+        },
+        "es": {
+          "label": "Horneado del bizcocho",
+          "value": "10–12 min"
         }
       }
     },
@@ -29,6 +33,10 @@
         "fr": {
           "label": "Repos au frais",
           "value": "20 à 30 min"
+        },
+        "es": {
+          "label": "Reposo en frío para que coja consistencia",
+          "value": "20–30 min"
         }
       }
     },
@@ -43,6 +51,10 @@
         "fr": {
           "label": "Durée totale",
           "value": "Environ 1 h 50 min"
+        },
+        "es": {
+          "label": "Total",
+          "value": "1 h 50 min aprox."
         }
       }
     }
@@ -65,6 +77,10 @@
             "fr": {
               "name": "gros œufs",
               "note": "à température ambiante, pesés sans coquille"
+            },
+            "es": {
+              "name": "huevos grandes",
+              "note": "a temperatura ambiente, pesados sin cáscara"
             }
           }
         },
@@ -77,6 +93,9 @@
             },
             "fr": {
               "name": "sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar granulado"
             }
           }
         },
@@ -91,6 +110,10 @@
             "fr": {
               "name": "farine de blé",
               "note": "tamisée deux fois"
+            },
+            "es": {
+              "name": "harina de trigo común",
+              "note": "tamizada dos veces"
             }
           }
         },
@@ -105,6 +128,10 @@
             "fr": {
               "name": "beurre salé",
               "note": "fondu et refroidi"
+            },
+            "es": {
+              "name": "mantequilla con sal",
+              "note": "derretida y ya fría"
             }
           }
         },
@@ -121,6 +148,10 @@
             "fr": {
               "name": "extrait de vanille",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "extracto de vainilla",
+              "unit": "cdta."
             }
           }
         },
@@ -136,6 +167,10 @@
             "fr": {
               "name": "sucre glace",
               "note": "quantité estimée pour saupoudrer le torchon et éventuellement le roulé terminé"
+            },
+            "es": {
+              "name": "azúcar glas",
+              "note": "cantidad estimada para espolvorear el paño y, si quieres, el brazo de gitano terminado"
             }
           }
         }
@@ -146,6 +181,9 @@
         },
         "fr": {
           "title": "Génoise"
+        },
+        "es": {
+          "title": "Bizcocho genovés"
         }
       }
     },
@@ -164,6 +202,10 @@
             "fr": {
               "name": "framboises",
               "note": "fraîches ou surgelées"
+            },
+            "es": {
+              "name": "frambuesas",
+              "note": "frescas o congeladas"
             }
           }
         },
@@ -178,6 +220,10 @@
             "fr": {
               "name": "fraises",
               "note": "fraîches ou surgelées, équeutées et coupées en morceaux"
+            },
+            "es": {
+              "name": "fresas",
+              "note": "frescas o congeladas, sin el rabito y troceadas"
             }
           }
         },
@@ -190,6 +236,9 @@
             },
             "fr": {
               "name": "sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar granulado"
             }
           }
         },
@@ -206,6 +255,10 @@
             "fr": {
               "name": "fécule de maïs",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "maicena",
+              "unit": "cdta."
             }
           }
         },
@@ -222,6 +275,10 @@
             "fr": {
               "name": "jus de citron",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "zumo de limón",
+              "unit": "cdta."
             }
           }
         },
@@ -240,6 +297,11 @@
               "name": "eau",
               "unit": "c. à café",
               "note": "5 g pour cuire les fruits et 5 g pour délayer la fécule"
+            },
+            "es": {
+              "name": "agua",
+              "unit": "cdta.",
+              "note": "5 g para la fruta y 5 g para diluir la maicena"
             }
           }
         }
@@ -250,6 +312,9 @@
         },
         "fr": {
           "title": "Garniture aux fruits rouges"
+        },
+        "es": {
+          "title": "Relleno de frutos rojos"
         }
       }
     },
@@ -268,6 +333,10 @@
             "fr": {
               "name": "blancs d’œufs",
               "note": "environ le blanc d’un gros œuf"
+            },
+            "es": {
+              "name": "claras de huevo",
+              "note": "aproximadamente una clara de huevo grande"
             }
           }
         },
@@ -280,6 +349,9 @@
             },
             "fr": {
               "name": "sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar granulado"
             }
           }
         },
@@ -294,6 +366,10 @@
             "fr": {
               "name": "beurre salé",
               "note": "ramolli et coupé en dés"
+            },
+            "es": {
+              "name": "mantequilla con sal",
+              "note": "ablandada y cortada en dados"
             }
           }
         },
@@ -310,6 +386,10 @@
             "fr": {
               "name": "extrait de vanille",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "extracto de vainilla",
+              "unit": "cdta."
             }
           }
         }
@@ -320,6 +400,9 @@
         },
         "fr": {
           "title": "Crème au beurre à la meringue suisse"
+        },
+        "es": {
+          "title": "Crema de mantequilla con merengue suizo"
         }
       }
     }
@@ -331,6 +414,9 @@
       },
       "fr": {
         "fridge": "Gardez le roulé au frais jusqu’au service. Durée de conservation non testée."
+      },
+      "es": {
+        "fridge": "Conserva en la nevera hasta el momento de servir. No se ha comprobado el tiempo de conservación."
       }
     }
   },
@@ -382,6 +468,21 @@
             "Incorporez le jus de citron."
           ],
           "caption": "Incorporez la fécule de maïs délayée aux fruits attendris et remuez jusqu’à épaississement."
+        },
+        "es": {
+          "title": "Cuece el relleno de frutos rojos",
+          "timing": "15 min de trabajo activo",
+          "heat": "Fuego medio",
+          "tip": "Si la fruta está muy madura, ajusta la cantidad de azúcar a tu gusto.",
+          "instructions": [
+            "Mezcla los frutos rojos, el azúcar y 5 g del agua en un cazo pequeño.",
+            "Cuece a fuego medio durante 5–7 minutos, hasta que la fruta se ablande y suelte su jugo.",
+            "Diluye la maicena en los 5 g de agua restantes.",
+            "Vierte la maicena diluida en el cazo.",
+            "Remueve hasta que espese el relleno.",
+            "Incorpora el zumo de limón sin dejar de remover."
+          ],
+          "caption": "Mezcla la maicena diluida con la fruta ya blanda y remueve hasta que espese el relleno."
         }
       }
     },
@@ -416,6 +517,15 @@
             "Réfrigérez jusqu’à refroidissement complet."
           ],
           "caption": "Laissez refroidir la garniture dans un plat peu profond avant de l’étaler."
+        },
+        "es": {
+          "title": "Enfría el relleno",
+          "wait": "Hasta que esté completamente frío",
+          "instructions": [
+            "Pasa el relleno a una fuente poco profunda.",
+            "Deja que se enfríe por completo en la nevera."
+          ],
+          "caption": "Una fuente poco profunda ayuda a enfriar el relleno de frutos rojos antes de extenderlo."
         }
       }
     },
@@ -448,6 +558,16 @@
             "Fouettez les œufs et le sucre dans un bol résistant à la chaleur au-dessus d’une eau frémissante jusqu’à ce que le mélange soit tiède au toucher."
           ],
           "caption": "Fouettez les œufs entiers avec le sucre au bain-marie."
+        },
+        "es": {
+          "title": "Templa los huevos para el bizcocho",
+          "heat": "Agua a fuego lento",
+          "instructions": [
+            "Precalienta el horno a 180 °C (350 °F).",
+            "Forra una bandeja de 25 × 18 cm con papel de horno.",
+            "Bate los huevos con el azúcar en un bol resistente al calor al baño maría, con el agua a fuego lento, hasta que la mezcla esté templada al tacto."
+          ],
+          "caption": "Bate los huevos enteros con el azúcar al baño maría con el agua a fuego lento."
         }
       }
     },
@@ -487,6 +607,18 @@
             "Incorporez délicatement le beurre fondu et la vanille."
           ],
           "caption": "Soulevez le fouet pour vérifier que les œufs battus retombent en ruban épais."
+        },
+        "es": {
+          "title": "Bate los huevos e incorpora el resto de los ingredientes",
+          "heat": "Fuera del fuego",
+          "timing": "5–6 min de batido",
+          "instructions": [
+            "Retira el bol del baño maría.",
+            "Bate a velocidad alta durante 5–6 minutos, hasta que la mezcla triplique su volumen y caiga de las varillas formando una cinta.",
+            "Incorpora la harina en dos tandas con movimientos envolventes.",
+            "Incorpora la mantequilla derretida y la vainilla con movimientos envolventes."
+          ],
+          "caption": "Levanta las varillas para comprobar que los huevos batidos caen formando una cinta gruesa."
         }
       }
     },
@@ -515,6 +647,9 @@
             },
             "fr": {
               "label": "Vérifier la cuisson de la génoise"
+            },
+            "es": {
+              "label": "Comprueba el bizcocho"
             }
           }
         }
@@ -538,6 +673,15 @@
             "Faites cuire à 180 °C (350 °F) pendant 10 à 12 minutes, jusqu’à ce que la génoise soit dorée et souple au toucher."
           ],
           "caption": "Faites cuire la génoise en couche fine et régulière."
+        },
+        "es": {
+          "title": "Hornea la plancha de bizcocho",
+          "heat": "Horno a 180 °C (350 °F)",
+          "instructions": [
+            "Extiende la masa de manera uniforme sobre la bandeja forrada.",
+            "Hornea a 180 °C (350 °F) durante 10–12 minutos, hasta que el bizcocho esté dorado y recupere la forma al presionarlo ligeramente."
+          ],
+          "caption": "Hornea el bizcocho genovés en una capa fina y uniforme."
         }
       }
     },
@@ -584,6 +728,19 @@
             "Laissez la génoise roulée refroidir complètement, environ 30 minutes."
           ],
           "caption": "Roulez la génoise encore chaude en partant d’un petit côté, avec le torchon propre et saupoudré de sucre glace à l’intérieur."
+        },
+        "es": {
+          "title": "Deja enfriar el bizcocho enrollado",
+          "timing": "Unos 30 min de enfriamiento",
+          "wait": "Hasta que esté completamente frío",
+          "instructions": [
+            "Espolvorea un paño de cocina limpio con azúcar glas.",
+            "Vuelca el bizcocho caliente sobre el paño.",
+            "Despega el papel de horno.",
+            "Enrolla el bizcocho con cuidado desde uno de los lados cortos, con el paño por dentro.",
+            "Deja enfriar por completo el bizcocho enrollado, unos 30 minutos."
+          ],
+          "caption": "Enrolla el bizcocho aún caliente desde uno de los lados cortos, con el paño limpio espolvoreado de azúcar por dentro."
         }
       }
     },
@@ -616,6 +773,16 @@
             "Vérifiez au thermomètre de cuisine que le mélange atteint 72 °C (162 °F) partout."
           ],
           "caption": "Vérifiez que les blancs et le sucre atteignent 72 °C (162 °F) partout au bain-marie."
+        },
+        "es": {
+          "title": "Calienta el merengue",
+          "heat": "Agua a fuego lento",
+          "instructions": [
+            "Coloca un bol limpio y resistente al calor sobre un cazo con agua que hierva a fuego lento.",
+            "Bate las claras y el azúcar al baño maría hasta que el azúcar se disuelva.",
+            "Comprueba con un termómetro de cocina que toda la mezcla alcance los 72 °C (162 °F)."
+          ],
+          "caption": "Comprueba que toda la mezcla de claras y azúcar alcance los 72 °C (162 °F) al baño maría con el agua a fuego lento."
         }
       }
     },
@@ -658,6 +825,20 @@
             "Fouettez jusqu’à obtenir une crème lisse."
           ],
           "caption": "Lorsque la meringue montée et le bol ont refroidi, ajoutez le beurre morceau par morceau en fouettant."
+        },
+        "es": {
+          "title": "Monta la crema de mantequilla",
+          "heat": "Fuera del fuego",
+          "timing": "5–7 min de batido fuera del fuego",
+          "tip": "Calcula unos 20 minutos en total para calentar el merengue y terminar la crema de mantequilla.",
+          "instructions": [
+            "Retira el bol del baño maría.",
+            "Bate a velocidad alta durante 5–7 minutos, hasta que el merengue forme picos firmes y el bol esté frío al tacto.",
+            "Incorpora la mantequilla ablandada, trozo a trozo, sin dejar de batir.",
+            "Añade la vainilla.",
+            "Bate hasta obtener una crema lisa."
+          ],
+          "caption": "Cuando el merengue montado y el bol se hayan enfriado, incorpora la mantequilla trozo a trozo sin dejar de batir."
         }
       }
     },
@@ -703,6 +884,16 @@
             "Répartissez délicatement la garniture froide sur la crème au beurre."
           ],
           "caption": "Étalez la garniture refroidie sur la crème au beurre en laissant une fine bordure libre."
+        },
+        "es": {
+          "title": "Rellena el bizcocho",
+          "tip": "Calcula 15 minutos para rellenar y enrollar el bizcocho antes de enfriarlo.",
+          "instructions": [
+            "Desenrolla el bizcocho frío.",
+            "Extiende una capa de crema de mantequilla de 2–3 mm de grosor y deja un borde de 1 cm libre.",
+            "Extiende con cuidado el relleno frío de frutos rojos sobre la crema de mantequilla."
+          ],
+          "caption": "Extiende el relleno frío sobre la crema de mantequilla sin cubrir el borde."
         }
       }
     },
@@ -744,6 +935,14 @@
             "Emballez le roulé pour qu’il garde sa forme."
           ],
           "caption": "Roulez la génoise garnie en serrant bien, en partant d’un petit côté, puis emballez-la et réfrigérez-la."
+        },
+        "es": {
+          "title": "Enrolla el bizcocho",
+          "instructions": [
+            "Enrolla el bizcocho relleno desde uno de los lados cortos procurando que quede bien ajustado.",
+            "Envuelve el brazo de gitano para que conserve la forma."
+          ],
+          "caption": "Enrolla bien el bizcocho relleno desde uno de los lados cortos antes de envolverlo y enfriarlo."
         }
       }
     },
@@ -782,6 +981,9 @@
             },
             "fr": {
               "label": "Vérifier la tenue du roulé"
+            },
+            "es": {
+              "label": "Comprueba la consistencia del brazo de gitano"
             }
           }
         }
@@ -803,6 +1005,14 @@
             "Réfrigérez le roulé emballé pendant 20 à 30 minutes pour qu’il se tienne."
           ],
           "caption": "Réfrigérez le roulé garni dans son emballage."
+        },
+        "es": {
+          "title": "Enfría el brazo de gitano envuelto",
+          "wait": "20–30 min en la nevera",
+          "instructions": [
+            "Deja el brazo de gitano envuelto en la nevera durante 20–30 minutos para que coja consistencia."
+          ],
+          "caption": "Enfría el brazo de gitano relleno sin quitarle el envoltorio."
         }
       }
     },
@@ -851,6 +1061,17 @@
             "Servez aussitôt ou gardez le roulé au frais jusqu’au service."
           ],
           "caption": "Utilisez un couteau bien aiguisé et essuyez la lame entre les coupes pour garder la spirale nette."
+        },
+        "es": {
+          "title": "Decora y sirve",
+          "timing": "Hasta 10 min",
+          "tip": "Antes de cortarlo, si quieres, cubre el brazo de gitano con el resto de la crema de mantequilla o espolvoréalo con azúcar glas.",
+          "instructions": [
+            "Córtalo en rodajas con un cuchillo afilado.",
+            "Limpia la hoja entre corte y corte.",
+            "Sirve enseguida o guarda en la nevera hasta el momento de servir."
+          ],
+          "caption": "Usa un cuchillo afilado y limpia la hoja entre corte y corte para que la espiral quede bien definida."
         }
       }
     }
@@ -863,6 +1084,9 @@
       },
       "fr": {
         "label": "Technique de la crème au beurre à la meringue suisse de King Arthur Baking"
+      },
+      "es": {
+        "label": "Técnica de King Arthur Baking para preparar crema de mantequilla con merengue suizo"
       }
     }
   },
@@ -891,6 +1115,19 @@
         "Œufs",
         "Blé (gluten)",
         "Lait"
+      ]
+    },
+    "es": {
+      "restTime": "Deja enfriar la fruta y el bizcocho. Enfría el brazo de gitano en la nevera durante 20–30 min.",
+      "title": "Brazo de gitano relleno de frambuesas y fresas",
+      "description": "Bizcocho genovés enrollado con relleno casero de frutos rojos y una suave crema de mantequilla con merengue suizo.",
+      "setup": [
+        "Forra una bandeja de 25 × 18 cm con papel de horno. Precalienta el horno a 180 °C (350 °F) para el bizcocho."
+      ],
+      "allergens": [
+        "Huevos",
+        "Trigo (gluten)",
+        "Leche"
       ]
     }
   }

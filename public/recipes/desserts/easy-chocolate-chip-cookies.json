@@ -15,6 +15,10 @@
         "fr": {
           "label": "Préparation de la pâte",
           "value": "Environ 10 min"
+        },
+        "es": {
+          "label": "Mezcla",
+          "value": "Unos 10 min"
         }
       }
     },
@@ -28,6 +32,10 @@
         "fr": {
           "label": "Repos au frais",
           "value": "1 à 24 h"
+        },
+        "es": {
+          "label": "Refrigeración",
+          "value": "1–24 h"
         }
       }
     },
@@ -41,6 +49,10 @@
         "fr": {
           "label": "Cuisson",
           "value": "15 à 20 min"
+        },
+        "es": {
+          "label": "Horneado",
+          "value": "15–20 min"
         }
       }
     }
@@ -61,6 +73,10 @@
             "fr": {
               "name": "beurre ramolli",
               "note": "½ tasse, de préférence salé"
+            },
+            "es": {
+              "name": "mantequilla ablandada",
+              "note": "½ taza, preferiblemente con sal"
             }
           }
         },
@@ -75,6 +91,10 @@
             "fr": {
               "name": "sucre",
               "note": "1 tasse"
+            },
+            "es": {
+              "name": "azúcar",
+              "note": "1 taza"
             }
           }
         },
@@ -91,6 +111,10 @@
             "fr": {
               "name": "œuf",
               "note": "battu, pesé sans coquille"
+            },
+            "es": {
+              "name": "huevo",
+              "note": "batido y pesado sin cáscara"
             }
           }
         },
@@ -107,6 +131,10 @@
             "fr": {
               "name": "extrait de vanille",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "extracto de vainilla",
+              "unit": "cdta."
             }
           }
         },
@@ -121,6 +149,10 @@
             "fr": {
               "name": "farine de blé",
               "note": "1¾ tasse, plus un peu pour le façonnage"
+            },
+            "es": {
+              "name": "harina de trigo común",
+              "note": "1¾ tazas y un poco más para dar forma a las galletas"
             }
           }
         },
@@ -137,6 +169,10 @@
             "fr": {
               "name": "bicarbonate de soude",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "bicarbonato sódico",
+              "unit": "cdta."
             }
           }
         },
@@ -154,6 +190,11 @@
               "name": "sel fin",
               "quantity": "1 pincée",
               "note": "utilisez environ 1,5 g (¼ de c. à café) si vous prenez du beurre doux"
+            },
+            "es": {
+              "name": "sal fina",
+              "quantity": "1 pizca",
+              "note": "si usas mantequilla sin sal, aumenta la cantidad de sal a unos 1,5 g (¼ de cdta.)"
             }
           }
         },
@@ -168,6 +209,10 @@
             "fr": {
               "name": "pépites de chocolat",
               "note": "1 tasse de pépites de chocolat au lait, noir ou blanc"
+            },
+            "es": {
+              "name": "pepitas de chocolate",
+              "note": "1 taza de pepitas de chocolate con leche, negro o blanco"
             }
           }
         }
@@ -178,6 +223,9 @@
         },
         "fr": {
           "title": "Pâte à cookies"
+        },
+        "es": {
+          "title": "Masa de galletas"
         }
       }
     }
@@ -191,6 +239,10 @@
       "fr": {
         "counter": "3 à 5 jours en boîte hermétique, avec du papier cuisson entre les couches.",
         "freezer": "Jusqu’à 3 mois dans une boîte ou un sachet de congélation."
+      },
+      "es": {
+        "counter": "De 3 a 5 días en un recipiente hermético, con papel de horno entre las capas.",
+        "freezer": "Hasta 3 meses en una bolsa o un recipiente aptos para el congelador."
       }
     }
   },
@@ -226,6 +278,16 @@
             "Battez jusqu’à obtenir un mélange homogène."
           ],
           "caption": "Battez le beurre mou avec le sucre avant d’ajouter l’œuf et la vanille."
+        },
+        "es": {
+          "title": "Bate la mantequilla",
+          "timing": "Bate la mantequilla durante 2–3 min",
+          "instructions": [
+            "Bate la mantequilla ablandada con el azúcar durante 2–3 minutos.",
+            "Añade el huevo batido y la vainilla.",
+            "Bate hasta integrar los ingredientes."
+          ],
+          "caption": "Bate la mantequilla ablandada con el azúcar antes de añadir el huevo y la vainilla."
         }
       }
     },
@@ -262,6 +324,15 @@
             "Incorporez les ingrédients secs au beurre en trois fois, à petite vitesse, juste assez pour que la pâte se rassemble."
           ],
           "caption": "Incorporez le mélange sec et les pépites en trois fois. Arrêtez dès que la pâte se tient."
+        },
+        "es": {
+          "title": "Mezcla la masa",
+          "instructions": [
+            "Mezcla la harina, el bicarbonato y la sal con unas varillas en otro bol.",
+            "Incorpora las pepitas de chocolate a los ingredientes secos.",
+            "Incorpora los ingredientes secos a la mezcla de mantequilla en tres tandas, batiendo a velocidad baja solo hasta que se forme la masa."
+          ],
+          "caption": "Incorpora los ingredientes secos y las pepitas en tres tandas. Deja de mezclar en cuanto se forme la masa."
         }
       }
     },
@@ -293,6 +364,9 @@
             },
             "fr": {
               "label": "Réfrigérer la pâte"
+            },
+            "es": {
+              "label": "Enfría la masa"
             }
           }
         }
@@ -322,6 +396,18 @@
             "Réfrigérez 1 à 24 heures avant le façonnage."
           ],
           "caption": "Rassemblez la pâte en une seule boule et filmez-la avant de la placer au réfrigérateur."
+        },
+        "es": {
+          "title": "Enfría la masa",
+          "wait": "De 1 a 24 horas en la nevera",
+          "tip": "Si dejas la masa en la nevera toda la noche, las galletas quedarán más gruesas y sabrosas.",
+          "instructions": [
+            "Vuelca la masa sobre la encimera ligeramente enharinada.",
+            "Forma una bola con cuidado.",
+            "Envuelve la bola de masa.",
+            "Déjala en la nevera entre 1 y 24 horas antes de darle forma."
+          ],
+          "caption": "Forma una sola bola con la masa y envuélvela antes de meterla en la nevera."
         }
       }
     },
@@ -364,6 +450,18 @@
             "Replacez les plaques au réfrigérateur pendant le préchauffage du four à 175–180 °C."
           ],
           "caption": "Espacez bien les boules de pâte. Aplatissez légèrement le dessus avec une fourchette farinée."
+        },
+        "es": {
+          "title": "Da forma a las galletas",
+          "wait": "En la nevera hasta que el horno esté listo",
+          "instructions": [
+            "Divide la masa fría en porciones del tamaño de una pelota de golf.",
+            "Coloca las porciones bien separadas en las bandejas forradas.",
+            "Aplástalas ligeramente con un tenedor enharinado.",
+            "Si quieres, añade más pepitas de chocolate por encima y presiónalas un poco.",
+            "Mete las bandejas en la nevera mientras el horno se precalienta a 175–180 °C."
+          ],
+          "caption": "Deja bastante espacio entre las bolas de masa. Aplástalas ligeramente con un tenedor enharinado."
         }
       }
     },
@@ -395,6 +493,9 @@
             },
             "fr": {
               "label": "Vérifier la cuisson des cookies"
+            },
+            "es": {
+              "label": "Comprueba la cocción de las galletas"
             }
           }
         }
@@ -420,6 +521,16 @@
             "Comptez jusqu’à 20 minutes pour des cookies plus gros ou plus froids."
           ],
           "caption": "Espacez les cookies sur la plaque tapissée de papier cuisson."
+        },
+        "es": {
+          "title": "Hornea las galletas",
+          "heat": "175–180 °C",
+          "instructions": [
+            "Hornea las galletas a 175–180 °C durante unos 15–20 minutos.",
+            "Comprueba la cocción a los 15 minutos.",
+            "Deja que se horneen hasta 20 minutos si son más grandes o están más frías."
+          ],
+          "caption": "Deja espacio entre las galletas en la bandeja forrada antes de hornearlas."
         }
       }
     },
@@ -453,6 +564,13 @@
                 "Laissez refroidir les cookies sur la plaque."
               ],
               "wait": "Sur la plaque"
+            },
+            "es": {
+              "title": "Más crujientes por fuera",
+              "instructions": [
+                "Deja que las galletas se enfríen en la bandeja."
+              ],
+              "wait": "En la bandeja"
             }
           }
         },
@@ -473,6 +591,14 @@
                 "Laissez-les refroidir sur la grille."
               ],
               "wait": "Sur une grille"
+            },
+            "es": {
+              "title": "Más tiernas",
+              "instructions": [
+                "Pasa las galletas a una rejilla en cuanto estén lo bastante firmes para levantarlas.",
+                "Deja que se enfríen en la rejilla."
+              ],
+              "wait": "Sobre una rejilla"
             }
           }
         }
@@ -494,6 +620,14 @@
             "Sortez la plaque du four."
           ],
           "caption": "Quand les cookies se tiennent assez pour être soulevés, transférez-les sur une grille pour qu’ils restent tendres."
+        },
+        "es": {
+          "title": "Deja enfriar las galletas",
+          "wait": "Hasta que se enfríen por completo",
+          "instructions": [
+            "Saca la bandeja del horno."
+          ],
+          "caption": "Para que queden más tiernas, pasa las galletas a una rejilla en cuanto estén lo bastante firmes para levantarlas."
         }
       }
     }
@@ -506,6 +640,9 @@
         },
         "fr": {
           "text": "Après une nuit au réfrigérateur, si la pâte est trop ferme pour être façonnée, laissez-la quelques minutes à température ambiante."
+        },
+        "es": {
+          "text": "Si después de una noche en la nevera la masa está demasiado dura para darle forma, déjala unos minutos a temperatura ambiente."
         }
       }
     }
@@ -520,6 +657,10 @@
       "fr": {
         "label": "Cookies faciles aux pépites de chocolat par Rosemary Molloy",
         "credit": "Adapté de la recette publiée par An Italian in My Kitchen."
+      },
+      "es": {
+        "label": "Galletas fáciles con pepitas de chocolate, de Rosemary Molloy",
+        "credit": "Adaptación de la receta publicada en An Italian in My Kitchen."
       }
     }
   },
@@ -556,6 +697,23 @@
         "Œuf",
         "Lait",
         "Vérifiez la présence de soja et d’autres allergènes sur l’emballage des pépites."
+      ]
+    },
+    "es": {
+      "totalTime": "A partir de 1 h 30 min aprox., más el precalentamiento y el enfriado",
+      "cookingTime": "15–20 min por bandeja",
+      "restTime": "1–24 h en la nevera, más el tiempo en frío durante el precalentamiento y el enfriado tras el horneado",
+      "title": "Galletas fáciles con pepitas de chocolate",
+      "description": "Galletas gruesas con pepitas de chocolate, bordes crujientes y centro tierno.",
+      "yield": "18 galletas",
+      "setup": [
+        "Forra las bandejas con papel de horno."
+      ],
+      "allergens": [
+        "Trigo",
+        "Huevo",
+        "Leche",
+        "Comprueba si las pepitas de chocolate contienen soja u otros alérgenos."
       ]
     }
   }

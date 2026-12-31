@@ -17,6 +17,9 @@
             },
             "fr": {
               "name": "de sucre cristallisé"
+            },
+            "es": {
+              "name": "azúcar granulado"
             }
           }
         },
@@ -29,6 +32,9 @@
             },
             "fr": {
               "name": "de sucre vanillé"
+            },
+            "es": {
+              "name": "azúcar avainillado"
             }
           }
         },
@@ -43,6 +49,9 @@
             },
             "fr": {
               "name": "de jaunes d’œufs"
+            },
+            "es": {
+              "name": "yemas de huevo"
             }
           }
         },
@@ -55,6 +64,9 @@
             },
             "fr": {
               "name": "de beurre"
+            },
+            "es": {
+              "name": "mantequilla"
             }
           }
         },
@@ -67,6 +79,9 @@
             },
             "fr": {
               "name": "de farine de blé pour pâtisserie"
+            },
+            "es": {
+              "name": "harina de trigo de repostería"
             }
           }
         }
@@ -77,6 +92,9 @@
         },
         "fr": {
           "title": "Pâte"
+        },
+        "es": {
+          "title": "Masa"
         }
       }
     },
@@ -94,6 +112,9 @@
             },
             "fr": {
               "name": "de blancs d’œufs"
+            },
+            "es": {
+              "name": "claras de huevo"
             }
           }
         },
@@ -110,6 +131,10 @@
             "fr": {
               "name": "de sel fin",
               "unit": "c. à café"
+            },
+            "es": {
+              "name": "sal fina",
+              "unit": "cdta."
             }
           }
         }
@@ -120,6 +145,9 @@
         },
         "fr": {
           "title": "Blancs en neige"
+        },
+        "es": {
+          "title": "Claras montadas"
         }
       }
     }
@@ -148,6 +176,13 @@
             "Mélangez le sucre cristallisé et le sucre vanillé dans un grand saladier."
           ],
           "caption": "Réunissez les deux sucres avant d’ajouter les jaunes."
+        },
+        "es": {
+          "title": "Mezcla los azúcares",
+          "instructions": [
+            "Mezcla el azúcar granulado y el azúcar avainillado en un bol grande."
+          ],
+          "caption": "Mezcla los dos tipos de azúcar antes de añadir las yemas."
         }
       }
     },
@@ -176,6 +211,14 @@
           ],
           "caption": "Le beurre est prêt quand le dernier morceau a fondu.",
           "heat": "Feu doux"
+        },
+        "es": {
+          "title": "Derrite la mantequilla",
+          "instructions": [
+            "Derrite la mantequilla en un cazo a fuego lento mientras mezclas los azúcares."
+          ],
+          "caption": "La mantequilla estará lista cuando se haya derretido el último trozo.",
+          "heat": "Fuego bajo"
         }
       }
     },
@@ -204,6 +247,14 @@
             "Déposez chaque jaune directement sur le sucre."
           ],
           "caption": "Réservez tous les blancs dans le même saladier pour les monter en neige."
+        },
+        "es": {
+          "title": "Separa las claras de las yemas",
+          "instructions": [
+            "Separa los huevos de uno en uno sobre un bol limpio para recoger las claras.",
+            "Deja caer cada yema directamente sobre los azúcares."
+          ],
+          "caption": "Reserva todas las claras en un bol aparte para montarlas."
         }
       }
     },
@@ -231,6 +282,13 @@
             "Battez les jaunes et les sucres au batteur électrique jusqu’à obtenir un mélange homogène."
           ],
           "caption": "Passez les fouets dans tout le saladier pour bien mélanger les jaunes au sucre."
+        },
+        "es": {
+          "title": "Bate las yemas con los azúcares",
+          "instructions": [
+            "Bate las yemas y los azúcares con unas varillas eléctricas hasta obtener una mezcla homogénea."
+          ],
+          "caption": "Pasa las varillas por todo el bol hasta que no se vean vetas de yema."
         }
       }
     },
@@ -266,6 +324,16 @@
             "Répétez ces ajouts jusqu’à épuisement du beurre et de la farine."
           ],
           "caption": "Ajoutez la farine au tamis par petites quantités, en alternant avec le beurre fondu."
+        },
+        "es": {
+          "title": "Alterna la mantequilla y la harina",
+          "instructions": [
+            "Incorpora un poco de mantequilla derretida a la mezcla de yemas.",
+            "Tamiza un poco de harina sobre el bol.",
+            "Mezcla hasta integrar la harina.",
+            "Repite el proceso hasta incorporar toda la mantequilla y la harina."
+          ],
+          "caption": "Tamiza la harina poco a poco sobre el bol, alternándola con la mantequilla derretida."
         }
       }
     },
@@ -294,6 +362,14 @@
             "Fouettez avec des fouets propres jusqu’à ce que les blancs forment une pointe quand vous les soulevez."
           ],
           "caption": "Une pointe se dessine dans les blancs au retrait des fouets."
+        },
+        "es": {
+          "title": "Monta las claras",
+          "instructions": [
+            "Añade la cucharadita de sal a las claras reservadas.",
+            "Bate con unas varillas limpias hasta que las claras formen un pico que se mantenga al levantar las varillas."
+          ],
+          "caption": "Al levantar las varillas debe quedar un pico en el bol."
         }
       }
     },
@@ -327,6 +403,14 @@
             "Arrêtez dès que la dernière trace de blanc disparaît."
           ],
           "caption": "Soulevez la pâte par-dessus les blancs pour garder leur volume."
+        },
+        "es": {
+          "title": "Incorpora las claras",
+          "instructions": [
+            "Incorpora las claras montadas con una espátula, levantando la masa desde el fondo del bol con movimientos envolventes.",
+            "Deja de mezclar en cuanto desaparezca la última veta blanca."
+          ],
+          "caption": "Levanta la masa y pliégala sobre las claras para que la mezcla no pierda aire."
         }
       }
     },
@@ -362,6 +446,15 @@
           ],
           "caption": "Gardez la pâte couverte au frais jusqu’au lendemain.",
           "wait": "Une nuit au réfrigérateur"
+        },
+        "es": {
+          "title": "Deja la masa en la nevera toda la noche",
+          "instructions": [
+            "Tapa el bol.",
+            "Deja la masa en la nevera toda la noche."
+          ],
+          "caption": "La masa se queda tapada en la nevera hasta el día siguiente.",
+          "wait": "Toda la noche en la nevera"
         }
       }
     },
@@ -403,6 +496,18 @@
           ],
           "caption": "Les cinq cœurs dorés sortent du gaufrier en une seule rosace.",
           "heat": "Gaufrier préchauffé"
+        },
+        "es": {
+          "title": "Cocina un gofre de cinco corazones",
+          "instructions": [
+            "Precalienta la gofrera de corazones siguiendo sus instrucciones.",
+            "Reparte la masa a cucharadas sobre la placa inferior y deja un pequeño margen en el borde.",
+            "Cierra la gofrera.",
+            "Cocina el gofre hasta que esté dorado.",
+            "Pásalo a una tabla con una espátula de madera o silicona."
+          ],
+          "caption": "Los cinco corazones dorados salen de la gofrera unidos en un círculo.",
+          "heat": "Gofrera precalentada"
         }
       }
     },
@@ -436,6 +541,14 @@
             "Recommencez la cuisson et le découpage avec le reste de la pâte."
           ],
           "caption": "Suivez les rainures depuis le centre pour garder les cœurs entiers."
+        },
+        "es": {
+          "title": "Separa los corazones",
+          "instructions": [
+            "Corta por las uniones para separar los cinco corazones.",
+            "Repite la cocción y el corte con el resto de la masa."
+          ],
+          "caption": "Sigue los surcos desde el centro para que los corazones queden intactos."
         }
       }
     }
@@ -448,6 +561,9 @@
         },
         "fr": {
           "text": "Le temps du repos, un petit rappel de la recette familiale. « Très important de ne pas oublier de faire la vaisselle. »"
+        },
+        "es": {
+          "text": "En el paso del reposo nocturno, la receta familiar nos recuerda que «¡no hay que olvidarse de fregar los platos!»"
         }
       }
     },
@@ -458,6 +574,9 @@
         },
         "fr": {
           "text": "Ajustez la quantité de pâte et la coloration d’après la première rosace. La recette de 2004 ne précise pas de temps de cuisson."
+        },
+        "es": {
+          "text": "Usa el primer gofre como referencia para ajustar la cantidad de masa y el dorado en tu gofrera. La receta de 2004 no indica el tiempo de cocción."
         }
       },
       "source": {
@@ -468,6 +587,9 @@
           },
           "fr": {
             "label": "Notice d’un gaufrier à cinq cœurs"
+          },
+          "es": {
+            "label": "Instrucciones de la gofrera de cinco corazones"
           }
         }
       }
@@ -480,6 +602,9 @@
       },
       "fr": {
         "label": "Recette des galettes, recette familiale, décembre 2004."
+      },
+      "es": {
+        "label": "Recette des galettes, receta familiar de diciembre de 2004."
       }
     }
   },
@@ -510,6 +635,20 @@
         "Blé (gluten)",
         "Œufs",
         "Lait (beurre)"
+      ]
+    },
+    "es": {
+      "title": "Gofres de Año Nuevo",
+      "description": "Gofres de mantequilla y vainilla de la receta familiar de diciembre de 2004. Prepara la masa en Nochevieja y cocina los gofres al día siguiente en una gofrera de cinco corazones.",
+      "restTime": "Toda la noche",
+      "setup": [
+        "Prepara unos 18 huevos en total. Las yemas se incorporan a la masa y las claras se montan aparte.",
+        "Usa un bol grande para la masa, otro para las claras, un tamiz, unas varillas eléctricas y una gofrera de cinco corazones."
+      ],
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevos",
+        "Leche (mantequilla)"
       ]
     }
   }

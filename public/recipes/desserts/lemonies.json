@@ -16,6 +16,10 @@
         "fr": {
           "label": "Préparation",
           "value": "10 min"
+        },
+        "es": {
+          "label": "Preparación",
+          "value": "10 min"
         }
       }
     },
@@ -29,6 +33,10 @@
         },
         "fr": {
           "label": "Cuisson",
+          "value": "15–20 min"
+        },
+        "es": {
+          "label": "Horneado",
           "value": "15–20 min"
         }
       }
@@ -51,6 +59,10 @@
             "fr": {
               "name": "d’œufs",
               "note": "pesés sans coquille"
+            },
+            "es": {
+              "name": "huevos",
+              "note": "pesados sin cáscara"
             }
           }
         },
@@ -63,6 +75,9 @@
             },
             "fr": {
               "name": "de farine"
+            },
+            "es": {
+              "name": "harina"
             }
           }
         },
@@ -78,6 +93,10 @@
             "fr": {
               "name": "de levure chimique",
               "quantity": "1 c. à café rase"
+            },
+            "es": {
+              "name": "levadura química",
+              "quantity": "1 cdta. rasa"
             }
           }
         },
@@ -90,6 +109,9 @@
             },
             "fr": {
               "name": "de sucre"
+            },
+            "es": {
+              "name": "azúcar"
             }
           }
         },
@@ -102,6 +124,9 @@
             },
             "fr": {
               "name": "de jus de citron"
+            },
+            "es": {
+              "name": "zumo de limón"
             }
           }
         },
@@ -117,6 +142,10 @@
             "fr": {
               "name": "de vanille liquide",
               "quantity": "1 c. à café"
+            },
+            "es": {
+              "name": "vainilla líquida",
+              "quantity": "1 cdta."
             }
           }
         },
@@ -129,6 +158,9 @@
             },
             "fr": {
               "name": "de beurre fondu"
+            },
+            "es": {
+              "name": "mantequilla derretida"
             }
           }
         },
@@ -144,6 +176,10 @@
             "fr": {
               "name": "de zeste de citron non traité",
               "quantity": "le zeste d’un citron"
+            },
+            "es": {
+              "name": "ralladura de limón sin encerar",
+              "quantity": "ralladura de 1 limón"
             }
           }
         }
@@ -154,6 +190,9 @@
         },
         "fr": {
           "title": "Pâte au citron"
+        },
+        "es": {
+          "title": "Masa de limón"
         }
       }
     },
@@ -169,6 +208,9 @@
             },
             "fr": {
               "name": "de sucre glace"
+            },
+            "es": {
+              "name": "azúcar glas"
             }
           }
         },
@@ -181,6 +223,9 @@
             },
             "fr": {
               "name": "de jus de citron"
+            },
+            "es": {
+              "name": "zumo de limón"
             }
           }
         }
@@ -191,6 +236,9 @@
         },
         "fr": {
           "title": "Glaçage"
+        },
+        "es": {
+          "title": "Glaseado"
         }
       }
     }
@@ -220,6 +268,15 @@
             "Chemisez le moule de papier cuisson en laissant dépasser deux languettes sur les côtés opposés."
           ],
           "caption": "Laissez dépasser deux languettes de papier cuisson sur les côtés opposés du moule carré."
+        },
+        "es": {
+          "title": "Prepara el molde",
+          "instructions": [
+            "Precalienta el horno con ventilador a 165 °C.",
+            "Engrasa un molde cuadrado de 18 cm de lado.",
+            "Forra el molde con papel de horno y deja que sobresalga por dos lados opuestos a modo de asas."
+          ],
+          "caption": "Deja que el papel de horno sobresalga por dos lados opuestos del molde cuadrado."
         }
       }
     },
@@ -264,6 +321,19 @@
             "Versez la pâte dans le moule préparé."
           ],
           "caption": "Fouettez jusqu’à ce que la pâte au citron soit lisse et sans traces de farine."
+        },
+        "es": {
+          "title": "Mezcla la masa de limón",
+          "instructions": [
+            "Bate la mantequilla derretida con el azúcar.",
+            "Incorpora los huevos de uno en uno sin dejar de batir.",
+            "Añade el zumo de limón.",
+            "Tamiza la harina y la levadura química sobre la mezcla.",
+            "Añade la ralladura y la vainilla.",
+            "Mezcla hasta obtener una masa homogénea.",
+            "Vierte la masa en el molde preparado."
+          ],
+          "caption": "Bate la masa de limón hasta que quede homogénea y no se vean restos de harina."
         }
       }
     },
@@ -295,6 +365,9 @@
             },
             "fr": {
               "label": "Vérifier la cuisson"
+            },
+            "es": {
+              "label": "Comprueba la cocción"
             }
           }
         }
@@ -318,6 +391,15 @@
             "Vérifiez la couleur dès 15 minutes pour garder une texture fondante."
           ],
           "caption": "Vérifiez que la surface est légèrement dorée."
+        },
+        "es": {
+          "title": "Hornea los cuadraditos de limón",
+          "heat": "165 °C con ventilador",
+          "instructions": [
+            "Hornea durante 15–20 minutos, hasta que la superficie esté ligeramente dorada.",
+            "Comprueba el color a partir de los 15 minutos para que queden tiernos."
+          ],
+          "caption": "Comprueba que la superficie esté ligeramente dorada."
         }
       }
     },
@@ -352,6 +434,14 @@
             "Laissez refroidir le gâteau dans le moule avant de le glacer."
           ],
           "caption": "Laissez refroidir le gâteau au citron dans le moule chemisé avant de le glacer."
+        },
+        "es": {
+          "title": "Deja enfriar el bizcocho",
+          "wait": "Hasta que se enfríe",
+          "instructions": [
+            "Deja enfriar el bizcocho en el molde antes de glasearlo."
+          ],
+          "caption": "Deja enfriar el bizcocho de limón en el molde forrado antes de glasearlo."
         }
       }
     },
@@ -392,6 +482,16 @@
           ],
           "tip": "Décorez de quelques zestes de citron si vous le souhaitez.",
           "caption": "Étalez le glaçage au citron sur le gâteau refroidi à l’aide d’une spatule."
+        },
+        "es": {
+          "title": "Glasea el bizcocho frío",
+          "instructions": [
+            "Mezcla el azúcar glas y el zumo de limón para preparar el glaseado.",
+            "Saca el bizcocho frío del molde levantándolo por los extremos del papel.",
+            "Extiende el glaseado por encima con una espátula."
+          ],
+          "tip": "Si quieres, decóralo con un poco de ralladura de limón.",
+          "caption": "Alisa el glaseado de limón sobre el bizcocho frío con una espátula."
         }
       }
     },
@@ -430,6 +530,15 @@
             "Découpez le gâteau glacé en neuf carrés."
           ],
           "caption": "Laissez le glaçage figer avant de découper le gâteau en carrés."
+        },
+        "es": {
+          "title": "Deja que se seque el glaseado antes de cortar",
+          "wait": "Hasta que se seque el glaseado",
+          "instructions": [
+            "Deja que se seque el glaseado.",
+            "Corta el bizcocho glaseado en nueve cuadrados."
+          ],
+          "caption": "Deja que se seque el glaseado antes de cortar el bizcocho en cuadrados."
         }
       }
     }
@@ -444,6 +553,10 @@
       "fr": {
         "label": "Mes Délicieuses Créations",
         "credit": "Recette adaptée de"
+      },
+      "es": {
+        "label": "Mes Délicieuses Créations",
+        "credit": "Receta adaptada de"
       }
     }
   },
@@ -474,6 +587,20 @@
         "Blé (gluten)",
         "Œuf",
         "Lait"
+      ]
+    },
+    "es": {
+      "title": "Cuadraditos de limón glaseados",
+      "totalTime": "25–30 min de preparación y horneado, más el enfriado y el secado del glaseado",
+      "restTime": "Deja enfriar el bizcocho y, después, deja secar el glaseado",
+      "description": "Tiernos cuadraditos de limón con un glaseado de limón ligeramente ácido.",
+      "setup": [
+        "Usa un molde cuadrado de 18 cm de lado. Precalienta el horno con ventilador a 165 °C."
+      ],
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevo",
+        "Leche"
       ]
     }
   }

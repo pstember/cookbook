@@ -15,6 +15,10 @@
         "fr": {
           "label": "Cuisson de la génoise",
           "value": "18 min"
+        },
+        "es": {
+          "label": "Horneado del bizcocho genovés",
+          "value": "18 min"
         }
       }
     },
@@ -28,6 +32,10 @@
         "fr": {
           "label": "Repos",
           "value": "Une nuit"
+        },
+        "es": {
+          "label": "Refrigeración",
+          "value": "Toda la noche"
         }
       }
     }
@@ -50,6 +58,10 @@
             "fr": {
               "name": "œuf",
               "note": "sans coquille"
+            },
+            "es": {
+              "name": "huevo",
+              "note": "sin cáscara"
             }
           }
         },
@@ -62,6 +74,9 @@
             },
             "fr": {
               "name": "farine"
+            },
+            "es": {
+              "name": "harina"
             }
           }
         },
@@ -74,6 +89,9 @@
             },
             "fr": {
               "name": "sucre"
+            },
+            "es": {
+              "name": "azúcar"
             }
           }
         },
@@ -88,6 +106,10 @@
             "fr": {
               "name": "beurre ou huile",
               "note": "pour graisser le moule"
+            },
+            "es": {
+              "name": "mantequilla o aceite",
+              "note": "para engrasar el molde"
             }
           }
         },
@@ -106,6 +128,10 @@
             "fr": {
               "name": "sel",
               "note": "facultatif, jusqu’à 1 pincée"
+            },
+            "es": {
+              "name": "sal",
+              "note": "opcional, hasta 1 pizca"
             }
           }
         }
@@ -116,6 +142,9 @@
         },
         "fr": {
           "title": "Génoise"
+        },
+        "es": {
+          "title": "Bizcocho genovés"
         }
       }
     },
@@ -132,6 +161,9 @@
             },
             "fr": {
               "name": "fraises"
+            },
+            "es": {
+              "name": "fresas"
             }
           }
         },
@@ -144,6 +176,9 @@
             },
             "fr": {
               "name": "sucre en poudre"
+            },
+            "es": {
+              "name": "azúcar granulado"
             }
           }
         },
@@ -158,6 +193,10 @@
             "fr": {
               "name": "crème liquide entière",
               "note": "très froide, à peser"
+            },
+            "es": {
+              "name": "nata para montar con toda su grasa",
+              "note": "muy fría, pesada"
             }
           }
         },
@@ -172,6 +211,10 @@
             "fr": {
               "name": "gélatine en poudre 200 Bloom",
               "note": "ou 8 g de gélatine en feuilles de même force (environ 4 feuilles)"
+            },
+            "es": {
+              "name": "gelatina en polvo de 200 Bloom",
+              "note": "u 8 g de gelatina en hojas del mismo poder gelificante (unas 4 hojas)"
             }
           }
         },
@@ -186,6 +229,10 @@
             "fr": {
               "name": "eau très froide",
               "note": "pour la gélatine en poudre"
+            },
+            "es": {
+              "name": "agua muy fría",
+              "note": "para la gelatina en polvo"
             }
           }
         }
@@ -196,6 +243,9 @@
         },
         "fr": {
           "title": "Mousse aux fraises"
+        },
+        "es": {
+          "title": "Mousse de fresa"
         }
       }
     },
@@ -212,6 +262,9 @@
             },
             "fr": {
               "name": "fraises"
+            },
+            "es": {
+              "name": "fresas"
             }
           }
         },
@@ -226,6 +279,10 @@
             "fr": {
               "name": "sucre en poudre",
               "note": "à ajuster selon les fraises"
+            },
+            "es": {
+              "name": "azúcar granulado",
+              "note": "ajusta la cantidad según el dulzor de las fresas"
             }
           }
         },
@@ -240,6 +297,10 @@
             "fr": {
               "name": "gélatine en poudre 200 Bloom",
               "note": "ou 3 g de gélatine en feuilles de même force (environ 1½ feuille)"
+            },
+            "es": {
+              "name": "gelatina en polvo de 200 Bloom",
+              "note": "o 3 g de gelatina en hojas del mismo poder gelificante (aprox. 1½ hojas)"
             }
           }
         },
@@ -254,6 +315,10 @@
             "fr": {
               "name": "eau très froide",
               "note": "pour la gélatine en poudre"
+            },
+            "es": {
+              "name": "agua muy fría",
+              "note": "para la gelatina en polvo"
             }
           }
         }
@@ -264,6 +329,9 @@
         },
         "fr": {
           "title": "Coulis aux fraises"
+        },
+        "es": {
+          "title": "Coulis de fresa"
         }
       }
     }
@@ -300,6 +368,13 @@
                 "Mélangez 8 g de poudre avec 40 g d’eau très froide dans un bol.",
                 "Mélangez 3 g de poudre avec 15 g d’eau très froide dans un autre bol."
               ]
+            },
+            "es": {
+              "title": "Gelatina en polvo",
+              "instructions": [
+                "Mezcla 8 g de gelatina en polvo con 40 g de agua muy fría en un bol.",
+                "Mezcla 3 g de gelatina en polvo con 15 g de agua muy fría en otro bol."
+              ]
             }
           }
         },
@@ -320,6 +395,14 @@
                 "Faites tremper 3 g de feuilles (environ 1½ feuille) dans un second bol d’eau très froide.",
                 "Essorez chaque portion juste avant de l’incorporer aux fruits chauds."
               ]
+            },
+            "es": {
+              "title": "Gelatina en hojas",
+              "instructions": [
+                "Pon en remojo 8 g de gelatina en hojas (unas 4 hojas) en un bol con agua muy fría.",
+                "Pon en remojo 3 g de gelatina en hojas (aprox. 1½ hojas) en otro bol con agua muy fría.",
+                "Escurre cada porción apretándola justo antes de añadirla a la fruta caliente."
+              ]
             }
           }
         }
@@ -334,6 +417,9 @@
             },
             "fr": {
               "label": "Vérifier la gélatine hydratée"
+            },
+            "es": {
+              "label": "Comprueba la gelatina hidratada"
             }
           }
         }
@@ -357,6 +443,15 @@
             "Comptez au moins 20 minutes dès que les deux portions sont dans l’eau froide."
           ],
           "caption": "Hydratez la grande et la petite portion de gélatine dans des bols séparés."
+        },
+        "es": {
+          "title": "Hidrata la gelatina",
+          "wait": "Al menos 20 min en agua fría",
+          "instructions": [
+            "Mantén separados los 8 g para la mousse y los 3 g para el coulis.",
+            "Cuenta al menos 20 minutos desde el momento en que ambas porciones estén en agua fría."
+          ],
+          "caption": "Hidrata la porción grande y la pequeña de gelatina en boles separados."
         }
       }
     },
@@ -398,6 +493,19 @@
             "Versez la pâte dans le moule."
           ],
           "caption": "Incorporez la farine tamisée à l’œuf fouetté avec le sucre, à l’aide d’une spatule."
+        },
+        "es": {
+          "title": "Prepara la masa del bizcocho",
+          "timing": "Bate unos 10 min",
+          "instructions": [
+            "Precalienta el horno a 160 °C con ventilador.",
+            "Engrasa un molde de 18 cm.",
+            "Bate el huevo con el azúcar durante unos 10 minutos.",
+            "Tamiza la harina con la sal, si la usas.",
+            "Incorpora la harina al huevo montado con una espátula y movimientos envolventes.",
+            "Vierte la masa en el molde."
+          ],
+          "caption": "Con una espátula, incorpora la harina tamizada a la mezcla de huevo y azúcar con movimientos envolventes."
         }
       }
     },
@@ -426,6 +534,9 @@
             },
             "fr": {
               "label": "Cuisson du biscuit"
+            },
+            "es": {
+              "label": "Hornea el bizcocho"
             }
           }
         }
@@ -449,6 +560,15 @@
             "Enfournez la génoise pour environ 18 minutes à 160 °C en chaleur tournante."
           ],
           "caption": "Faites cuire la fine génoise dans un moule rond de 18 cm."
+        },
+        "es": {
+          "title": "Hornea el bizcocho",
+          "timing": "Unos 18 min",
+          "heat": "160 °C con ventilador",
+          "instructions": [
+            "Hornea el bizcocho unos 18 minutos a 160 °C con ventilador."
+          ],
+          "caption": "Hornea el bizcocho fino en un molde redondo de 18 cm."
         }
       }
     },
@@ -482,6 +602,15 @@
             "Découpez un disque de 16 cm dans la génoise refroidie."
           ],
           "caption": "Centrez le petit cercle sur la génoise refroidie et découpez un disque de 16 cm."
+        },
+        "es": {
+          "title": "Deja enfriar el bizcocho y corta un disco",
+          "wait": "Espera a que se enfríe antes de cortar",
+          "instructions": [
+            "Deja enfriar el bizcocho sobre una rejilla.",
+            "Recorta un disco de 16 cm del bizcocho frío."
+          ],
+          "caption": "Centra el aro más pequeño sobre el bizcocho frío y recorta un disco de 16 cm."
         }
       }
     },
@@ -512,6 +641,15 @@
             "Chauffez la purée dans une casserole jusqu’au premier bouillon."
           ],
           "caption": "Chauffez la purée de fraises destinée à la mousse jusqu’au premier bouillon."
+        },
+        "es": {
+          "title": "Calienta el puré para la mousse",
+          "heat": "Al fuego · primer hervor",
+          "instructions": [
+            "Tritura 350 g de fresas con 75 g de azúcar.",
+            "Calienta el puré en un cazo justo hasta que rompa a hervir."
+          ],
+          "caption": "Lleva el puré de fresa para la mousse hasta el primer hervor."
         }
       }
     },
@@ -546,6 +684,16 @@
             "Remuez jusqu’à dissolution."
           ],
           "caption": "Hors du feu, faites dissoudre la grande portion de gélatine hydratée dans la purée chaude."
+        },
+        "es": {
+          "title": "Disuelve la gelatina para la mousse",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Retira el cazo del fuego.",
+            "Añade al puré caliente la porción más grande de gelatina hidratada.",
+            "Remueve hasta que se disuelva."
+          ],
+          "caption": "Retira el cazo del fuego e incorpora la porción más grande de gelatina hidratada al puré caliente sin dejar de remover."
         }
       }
     },
@@ -580,6 +728,16 @@
             "Laissez-la revenir à température ambiante avant de l’incorporer à la crème."
           ],
           "caption": "Faites refroidir la purée dans un plat large et peu profond."
+        },
+        "es": {
+          "title": "Deja enfriar el puré",
+          "timing": "Unos 40 min en un plato de 25 cm",
+          "wait": "Hasta que esté a temperatura ambiente",
+          "instructions": [
+            "Vierte el puré en una fuente amplia.",
+            "Deja que se enfríe hasta alcanzar la temperatura ambiente antes de incorporarlo a la nata con movimientos envolventes."
+          ],
+          "caption": "Deja enfriar el puré en una fuente amplia y poco profunda."
         }
       }
     },
@@ -611,6 +769,14 @@
             "Incorporez la purée à température ambiante dans la crème fouettée à la spatule."
           ],
           "caption": "Incorporez délicatement la purée de fraises refroidie à la crème fouettée."
+        },
+        "es": {
+          "title": "Prepara la mousse",
+          "instructions": [
+            "Monta la nata fría aumentando la velocidad poco a poco.",
+            "Incorpora el puré a temperatura ambiente a la nata montada con una espátula y movimientos envolventes."
+          ],
+          "caption": "Incorpora el puré de fresa ya frío a la nata montada con movimientos suaves y envolventes."
         }
       }
     },
@@ -655,6 +821,18 @@
           ],
           "tip": "Servez un éventuel reste de mousse en verrine avec les chutes de génoise.",
           "caption": "Versez la mousse sur la génoise centrée en laissant environ 3 mm en haut pour le coulis."
+        },
+        "es": {
+          "title": "Monta la capa de mousse",
+          "instructions": [
+            "Cubre la base de un aro de repostería de 18 cm con film transparente bien tenso.",
+            "Coloca el aro sobre una superficie plana.",
+            "Forra las paredes con acetato si lo tienes.",
+            "Centra el disco de bizcocho de 16 cm dentro del aro.",
+            "Vierte la mousse dejando unos 3 mm libres hasta el borde para el coulis."
+          ],
+          "tip": "Sirve la mousse sobrante en un vasito con los recortes de bizcocho.",
+          "caption": "Vierte la mousse sobre el bizcocho centrado dejando unos 3 mm libres hasta el borde para el coulis."
         }
       }
     },
@@ -688,6 +866,9 @@
             },
             "fr": {
               "label": "Vérifier la prise de la mousse"
+            },
+            "es": {
+              "label": "Comprueba si ha cuajado la mousse"
             }
           }
         }
@@ -711,6 +892,15 @@
           ],
           "tip": "Préparez le coulis pendant que la mousse prend. Laissez-le refroidir et attendez que la surface de la mousse soit ferme avant de le verser.",
           "caption": "Gardez un espace pour le coulis au-dessus de la mousse pendant la prise au frais."
+        },
+        "es": {
+          "title": "Enfría la mousse hasta que cuaje",
+          "wait": "En la nevera · hasta que esté firme",
+          "instructions": [
+            "Deja la mousse en la nevera durante 2½–3 horas, hasta que la superficie esté lo bastante firme para soportar el peso del coulis."
+          ],
+          "tip": "Prepara y deja enfriar el coulis mientras cuaja la mousse. Espera a que la superficie esté firme antes de verterlo.",
+          "caption": "Deja espacio para el coulis por encima de la mousse mientras cuaja en la nevera."
         }
       }
     },
@@ -742,6 +932,15 @@
             "Portez la purée à ébullition."
           ],
           "caption": "Portez à ébullition la petite portion de purée de fraises destinée au coulis."
+        },
+        "es": {
+          "title": "Calienta el coulis",
+          "heat": "Al fuego · hasta que hierva",
+          "instructions": [
+            "Tritura los 150 g de fresas restantes con los 20 g de azúcar para el coulis.",
+            "Lleva el puré a ebullición."
+          ],
+          "caption": "Lleva a ebullición la porción más pequeña de puré de fresa para el coulis."
         }
       }
     },
@@ -778,6 +977,17 @@
             "Laissez le coulis revenir à température ambiante."
           ],
           "caption": "Dissolvez la petite portion de gélatine dans le coulis chaud hors du feu."
+        },
+        "es": {
+          "title": "Disuelve la gelatina para el coulis",
+          "heat": "Fuera del fuego",
+          "wait": "Hasta que esté a temperatura ambiente",
+          "instructions": [
+            "Retira el puré del fuego.",
+            "Incorpora al puré caliente la porción más pequeña de gelatina hidratada y remueve hasta que se disuelva.",
+            "Deja enfriar el coulis hasta que esté a temperatura ambiente."
+          ],
+          "caption": "Fuera del fuego, incorpora la porción más pequeña de gelatina al coulis caliente sin dejar de remover."
         }
       }
     },
@@ -818,6 +1028,14 @@
             "Laissez-le s’étaler jusqu’aux bords."
           ],
           "caption": "Versez le coulis refroidi au centre de la mousse prise et laissez-le s’étaler jusqu’aux bords."
+        },
+        "es": {
+          "title": "Cubre la mousse cuajada",
+          "instructions": [
+            "Vierte con cuidado el coulis a temperatura ambiente en el centro de la mousse firme.",
+            "Deja que se extienda hasta los bordes."
+          ],
+          "caption": "Vierte el coulis ya frío en el centro de la mousse cuajada y deja que se extienda hasta los bordes."
         }
       }
     },
@@ -860,6 +1078,15 @@
             "Réfrigérez jusqu’au lendemain avant de démouler."
           ],
           "caption": "Gardez le bavarois couvert dans son cercle une nuit au réfrigérateur."
+        },
+        "es": {
+          "title": "Refrigera toda la noche",
+          "wait": "Toda la noche en la nevera",
+          "instructions": [
+            "Cubre la bavaroise con una campana para tartas o un bol invertido.",
+            "Guárdala en la nevera toda la noche antes de desmoldarla."
+          ],
+          "caption": "Deja la bavaroise tapada y dentro del aro en la nevera toda la noche."
         }
       }
     },
@@ -902,6 +1129,15 @@
             "Décollez le rhodoïd si vous en avez utilisé."
           ],
           "caption": "Soulevez le cercle puis décollez le rhodoïd du bavarois bien froid."
+        },
+        "es": {
+          "title": "Desmolda la bavaroise",
+          "instructions": [
+            "Retira el film de la base del aro.",
+            "Levanta el aro para retirarlo.",
+            "Despega el acetato si lo has usado."
+          ],
+          "caption": "Retira el aro y despega la lámina transparente de las capas frías."
         }
       }
     }
@@ -913,6 +1149,9 @@
       },
       "fr": {
         "fridge": "Gardez le bavarois couvert au frais une nuit avant de le servir le lendemain."
+      },
+      "es": {
+        "fridge": "Mantenla tapada toda la noche antes de servirla al día siguiente."
       }
     }
   },
@@ -932,6 +1171,10 @@
       "fr": {
         "credit": "Méthode adaptée de",
         "label": "C’est ma fournée ! · Bavarois aux fraises"
+      },
+      "es": {
+        "credit": "Método adaptado de",
+        "label": "C’est ma fournée ! – Bavaroise de fresa"
       }
     }
   },
@@ -970,6 +1213,24 @@
       "setup": [
         "Prévoyez un moule de 18 cm pour la cuisson, un cercle de 16 cm pour la découpe et un cercle de 18 cm de diamètre sur 4,5 cm de haut pour le montage.",
         "Préchauffez le four à 160 °C en chaleur tournante avant d’enfourner."
+      ]
+    },
+    "es": {
+      "title": "Bavaroise de fresa",
+      "totalTime": "Prepárala el día anterior",
+      "cookingTime": "Unos 18 min para el bizcocho, más el tiempo de calentar las dos mezclas de fruta",
+      "description": "Un bizcocho genovés fino cubierto de mousse de fresa y un coulis de fresa que cuaja en la nevera durante la noche.",
+      "yield": "Una bavaroise de 18 cm (6–8 raciones)",
+      "restTime": "2½–3 h para la mousse y después toda la noche, más el tiempo de enfriado",
+      "allergens": [
+        "Trigo (gluten)",
+        "Huevo",
+        "Leche",
+        "Pescado (si usas gelatina de pescado)"
+      ],
+      "setup": [
+        "Hornea en un molde de 18 cm. Recorta un disco de bizcocho de 16 cm y monta la bavaroise en un aro de 18 cm de diámetro y 4,5 cm de alto.",
+        "Precalienta el horno a 160 °C con ventilador antes de hornear."
       ]
     }
   }

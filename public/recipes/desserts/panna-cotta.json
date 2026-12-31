@@ -15,6 +15,10 @@
         "fr": {
           "label": "Réfrigération",
           "value": "4 h"
+        },
+        "es": {
+          "label": "Refrigeración",
+          "value": "4 h"
         }
       }
     }
@@ -32,6 +36,9 @@
             },
             "fr": {
               "name": "de crème liquide entière"
+            },
+            "es": {
+              "name": "nata para montar"
             }
           }
         },
@@ -44,6 +51,9 @@
             },
             "fr": {
               "name": "de lait"
+            },
+            "es": {
+              "name": "leche"
             }
           }
         },
@@ -62,6 +72,11 @@
               "name": "de gélatine en feuille",
               "unit": "feuille",
               "note": "environ 2 g pour une feuille de qualité or. Vérifiez les indications du paquet pour votre type de gélatine"
+            },
+            "es": {
+              "name": "gelatina en hojas",
+              "unit": "hoja",
+              "note": "unos 2 g por hoja de gelatina de grado oro. Comprueba el grado en el envase"
             }
           }
         },
@@ -77,6 +92,10 @@
             "fr": {
               "name": "d’extrait de vanille",
               "note": "quantité indicative. La recette d’origine ne précise pas de quantité"
+            },
+            "es": {
+              "name": "extracto de vainilla",
+              "note": "cantidad inicial orientativa. La receta original no indica la cantidad"
             }
           }
         }
@@ -86,6 +105,9 @@
           "title": "Panna cotta"
         },
         "fr": {
+          "title": "Panna cotta"
+        },
+        "es": {
           "title": "Panna cotta"
         }
       }
@@ -118,6 +140,15 @@
           ],
           "tip": "Faites chauffer la crème pendant que la gélatine ramollit.",
           "caption": "Plongez la feuille de gélatine dans de l’eau froide pour la ramollir."
+        },
+        "es": {
+          "title": "Hidrata la gelatina",
+          "wait": "Sigue el tiempo indicado en el envase",
+          "instructions": [
+            "Pon la hoja de gelatina en remojo en agua fría el tiempo que indique el envase."
+          ],
+          "tip": "Calienta la nata mientras se ablanda la gelatina.",
+          "caption": "Sumerge la hoja de gelatina en agua fría para que se ablande."
         }
       }
     },
@@ -150,6 +181,15 @@
             "Portez le mélange tout juste à ébullition."
           ],
           "caption": "Repérez les premières bulles sur le bord de la crème."
+        },
+        "es": {
+          "title": "Calienta la nata",
+          "heat": "Justo hasta que rompa a hervir",
+          "instructions": [
+            "Vierte la nata, la leche y la vainilla en un cazo pequeño.",
+            "Calienta la mezcla justo hasta que rompa a hervir."
+          ],
+          "caption": "Fíjate en las primeras burbujas que aparecen en el borde de la nata."
         }
       }
     },
@@ -184,6 +224,16 @@
             "Incorporez la gélatine à la crème chaude en remuant jusqu’à dissolution complète."
           ],
           "caption": "Essorez la gélatine ramollie avant de l’incorporer à la crème chaude hors du feu."
+        },
+        "es": {
+          "title": "Disuelve la gelatina",
+          "heat": "Fuera del fuego",
+          "instructions": [
+            "Retira el cazo del fuego.",
+            "Aprieta la gelatina hidratada para escurrir el exceso de agua.",
+            "Incorpora la gelatina a la nata caliente y remueve hasta que se disuelva por completo."
+          ],
+          "caption": "Escurre la gelatina hidratada antes de incorporarla a la nata caliente fuera del fuego."
         }
       }
     },
@@ -216,6 +266,15 @@
             "Laissez refroidir les ramequins avant de les réfrigérer."
           ],
           "caption": "Versez la crème dans des ramequins individuels pour la laisser refroidir."
+        },
+        "es": {
+          "title": "Deja enfriar la crema en moldes individuales",
+          "wait": "Hasta que se enfríe",
+          "instructions": [
+            "Vierte la crema en moldes individuales.",
+            "Deja que los moldes se enfríen antes de meterlos en la nevera."
+          ],
+          "caption": "Reparte la crema en moldes individuales para que se enfríe."
         }
       }
     },
@@ -243,6 +302,9 @@
             },
             "fr": {
               "label": "Vérifier la prise"
+            },
+            "es": {
+              "label": "Comprueba que haya cuajado"
             }
           }
         }
@@ -266,6 +328,15 @@
             "Réfrigérez les ramequins refroidis pendant environ 4 heures, jusqu’à ce que la panna cotta soit prise."
           ],
           "caption": "Réfrigérez les ramequins refroidis jusqu’à ce que la crème soit prise."
+        },
+        "es": {
+          "title": "Refrigera hasta que cuaje",
+          "timing": "Unas 4 h",
+          "wait": "Hasta que cuaje",
+          "instructions": [
+            "Una vez fríos, deja los moldes en la nevera unas 4 horas, hasta que cuaje la panna cotta."
+          ],
+          "caption": "Mete los moldes ya fríos en la nevera hasta que la crema haya cuajado."
         }
       }
     }
@@ -278,6 +349,9 @@
         },
         "fr": {
           "text": "Le pouvoir gélifiant des feuilles varie selon la marque. Vérifiez sur le paquet la quantité conseillée pour 245 g de liquide."
+        },
+        "es": {
+          "text": "El poder gelificante de las hojas de gelatina varía según la marca. Consulta en el envase la cantidad recomendada para 245 g de líquido."
         }
       }
     }
@@ -305,6 +379,18 @@
       "allergens": [
         "Lait",
         "Poisson si la gélatine est à base de poisson (vérifiez l’étiquette)"
+      ]
+    },
+    "es": {
+      "title": "Panna cotta de vainilla",
+      "restTime": "Hidrata la gelatina según las instrucciones. Deja enfriar la crema y refrigérala unas 4 h.",
+      "description": "Una sencilla panna cotta de nata y leche cuajada con gelatina en hojas.",
+      "setup": [
+        "Usa un cazo pequeño y moldes individuales."
+      ],
+      "allergens": [
+        "Leche",
+        "Pescado si usas gelatina de pescado (consulta el envase)"
       ]
     }
   }

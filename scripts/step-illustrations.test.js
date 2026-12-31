@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 import test from "node:test";
 import { recipes } from "../public/recipes/index.js";
+import { languages } from "../public/src/localization.js";
 
 const publicDirectory = new URL("../public/", import.meta.url);
 
@@ -43,7 +44,7 @@ test("every recipe hero and thumbnail is a 640 × 480 WebP", () => {
   }
 });
 
-test("every numbered step has one distinct 640 × 480 WebP and bilingual captions", () => {
+test("every numbered step has one distinct 640 × 480 WebP and captions in all languages", () => {
   const stepAssetDirectory = new URL("assets/illustrations/steps/", publicDirectory);
   const artworkHashes = new Map();
   const files = [];
@@ -52,7 +53,7 @@ test("every numbered step has one distinct 640 × 480 WebP and bilingual caption
     for (const step of recipe.steps) {
       const assetPath = step.illustration;
       assert.equal(assetPath, `assets/illustrations/steps/${recipe.id}/${step.id}.webp`);
-      assert.ok(step.copy.en.caption?.trim() && step.copy.fr.caption?.trim(), `${assetPath} needs two captions`);
+      for (const language of languages) assert.ok(step.copy[language].caption?.trim(), `${assetPath} needs a caption in ${language}`);
       const hash = createHash("sha256").update(readRecipeImage(assetPath)).digest("hex");
       assert.ok(!artworkHashes.has(hash), `${assetPath} repeats ${artworkHashes.get(hash)}`);
       artworkHashes.set(hash, assetPath);
